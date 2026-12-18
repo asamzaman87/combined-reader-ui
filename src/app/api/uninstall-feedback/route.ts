@@ -35,10 +35,13 @@ export async function POST(request: Request) {
   }
 
   const payload = {
+    // Prefix keeps uninstall rows identifiable in the feedback DB / admin UI.
     feedback: `[Uninstall feedback${extensionSlug ? ` · ${extensionSlug}` : ""}]\n${feedback}`,
     email: email || null,
     browser,
     extension,
+    extensionSlug: extensionSlug || null,
+    source: "uninstall",
   };
 
   try {
