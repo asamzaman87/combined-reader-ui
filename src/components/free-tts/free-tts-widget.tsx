@@ -63,7 +63,7 @@ export default function FreeTtsWidget({
               Free online text-to-speech
             </Typography>
             <Typography variant="body2" color="text.secondary">
-              No account needed. The recommended Microsoft neural voice sends text to Microsoft’s speech service after you agree. You can choose a browser voice instead. Device voices use local speech, and browser voices marked Online may send text to a speech service.
+              No account needed. The recommended Microsoft neural voice sends text to Microsoft’s speech service when you generate audio. You can choose a browser voice instead. Device voices use local speech, and browser voices marked Online may send text to a speech service.
             </Typography>
           </Box>
         )}

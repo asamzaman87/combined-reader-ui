@@ -72,7 +72,7 @@ export default function PdfReader({ compact = false }: { compact?: boolean }) {
     <Stack spacing={2} sx={{ p: { xs: 2, sm: 3 }, border: 1, borderColor: "divider", borderRadius: 2 }}>
       <Typography component="h2" variant="h5">Open a PDF on this device</Typography>
       <Typography variant="body2" color="text.secondary">
-        The file is read in your browser and is not uploaded by this page. If you choose the Microsoft neural voice and agree to online processing, the extracted text you generate is sent to Microsoft’s speech service. Device voices keep playback local. A browser voice marked Online may send the extracted text to its speech service.
+        The file is read in your browser and is not uploaded by this page. If you choose the Microsoft neural voice and generate audio, the extracted text is sent to Microsoft’s speech service. Device voices keep playback local. A browser voice marked Online may send the extracted text to its speech service.
       </Typography>
       <Stack direction={{ xs: "column", sm: "row" }} spacing={1}>
         <Box

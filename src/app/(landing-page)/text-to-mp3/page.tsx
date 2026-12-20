@@ -7,14 +7,14 @@ import FreeTtsWidget from "@/components/free-tts/free-tts-widget";
 export const metadata = pageMetadata(
   "/text-to-mp3",
   "Text to MP3 Online: Free Text to Speech Download | AI Readers",
-  "Convert text to an MP3 online with a Microsoft neural voice. Agree to online processing, generate the audio, listen and download the MP3 file.",
+  "Convert text to an MP3 online with a Microsoft neural voice. Generate the audio, listen and download the MP3 file.",
 );
 
 export default function TextToMp3Page() {
   return (
     <GrowthPage
       title="Text to MP3 online"
-      intro="Paste up to 5,000 characters, choose a Microsoft neural voice, and generate an MP3 that you can play and download. Generation starts only after you agree to send the text to Microsoft’s speech service."
+      intro="Paste up to 5,000 characters, choose a Microsoft neural voice, and generate an MP3 that you can play and download. Selecting “Generate and play” sends the text to Microsoft’s speech service."
       links={[
         { href: "/free-text-to-speech", label: "Free text to speech" },
         { href: "/voice-dialogue", label: "Two-voice dialogue with MP3 download" },
@@ -28,7 +28,6 @@ export default function TextToMp3Page() {
         <Typography component="ol" sx={{ pl: 3 }}>
           <li>Paste your text, or open a .txt file.</li>
           <li>Keep “Microsoft neural voice” selected and choose Ava, Andrew, Emma or Sonia.</li>
-          <li>Check the box that allows the text to be sent to Microsoft’s speech service.</li>
           <li>Select “Generate and play”. The page shows the file size when the MP3 is ready.</li>
           <li>Use the position and speed controls to check the audio, then select “Download MP3”.</li>
         </Typography>

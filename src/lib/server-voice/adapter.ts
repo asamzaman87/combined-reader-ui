@@ -86,7 +86,6 @@ export function escapeSsml(text: string) {
 }
 
 export function validatePreview(body: PreviewRequest): ValidationResult {
-  if (body.consent !== true) return { ok: false, code: "consent_required", status: 403 };
   if (typeof body.text !== "string" || !body.text.trim()) {
     return { ok: false, code: "empty_text", status: 400 };
   }

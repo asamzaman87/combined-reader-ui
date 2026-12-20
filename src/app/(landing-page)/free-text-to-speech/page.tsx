@@ -35,7 +35,7 @@ const FAQS = [
   },
   {
     question: "Is my text private?",
-    answer: "The recommended Microsoft neural voice sends the text you generate to Microsoft’s speech service after you agree. Device voices run locally. Browser voices marked Online may process text remotely. Recorded samples never use the text you enter.",
+    answer: "The recommended Microsoft neural voice sends the text to Microsoft’s speech service when you generate audio. Device voices run locally. Browser voices marked Online may process text remotely. Recorded samples never use the text you enter.",
   },
 ];
 

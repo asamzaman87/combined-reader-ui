@@ -100,7 +100,7 @@ export default function Audiobook() {
     <Stack spacing={2} sx={{ p: { xs: 2, sm: 3 }, border: 1, borderColor: "divider", borderRadius: 2 }}>
       <Typography component="h2" variant="h5">Split text into chapters and listen</Typography>
       <Typography variant="body2" color="text.secondary">
-        Start a line with “Chapter” and a number to create a chapter. Playback uses the recommended Microsoft neural voice after you agree to send the chapter text to Microsoft’s speech service, and the generated chapter can be downloaded as an MP3. Browser voices remain available. Each server request accepts up to 5,000 characters, so split longer chapters before generating them. Reader extensions can also save audio, subject to their download limits.
+        Start a line with “Chapter” and a number to create a chapter. Playback uses the recommended Microsoft neural voice when you generate audio, which sends the chapter text to Microsoft’s speech service, and the generated chapter can be downloaded as an MP3. Browser voices remain available. Each server request accepts up to 5,000 characters, so split longer chapters before generating them. Reader extensions can also save audio, subject to their download limits.
       </Typography>
       <TextField label="Book text" multiline minRows={8} maxRows={16} value={source} onChange={(event) => updateSource(event.target.value.slice(0, 100000))} />
       <FormControlLabel

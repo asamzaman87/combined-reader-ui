@@ -29,7 +29,8 @@ function quota(result = "ok") {
   };
 }
 
-const request = { text: "The last ferry left the island at dusk.", voice: "en-US-AvaMultilingualNeural", consent: true };
+const request = { text: "The last ferry left the island at dusk.", voice: "en-US-AvaMultilingualNeural" };
+assert.equal(adapter.validatePreview(request).ok, true, "generation request needs no separate consent flag");
 let calls = 0;
 const synthesize = async () => {
   calls += 1;
@@ -52,7 +53,6 @@ assert.equal(adapter.serverVoiceEnabled({
 }), false);
 
 const cases = [
-  [{ ...request, consent: false }, "consent_required"],
   [{ ...request, text: "   " }, "empty_text"],
   [{ ...request, text: "a".repeat(5001) }, "text_too_long"],
   [{ ...request, text: "界".repeat(5000) + "界" }, "text_too_long"],
