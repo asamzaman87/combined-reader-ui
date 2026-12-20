@@ -41,8 +41,8 @@ function trackPageView() {
 }
 
 type ToolEvent =
-  | { name: "tool_play_success" }
-  | { name: "tool_error"; reason: "unsupported" | "playback" | "file" | "sample" }
+  | { name: "tool_play_success"; engine?: "device" | "recording" | "server" }
+  | { name: "tool_error"; reason: "unsupported" | "playback" | "file" | "sample" | "disabled" | "quota_exhausted" | "provider_failed" }
   | { name: "provider_selected"; provider: string };
 
 export function trackTool({ name, ...details }: ToolEvent) {

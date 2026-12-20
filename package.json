@@ -15,7 +15,9 @@
     "@mui/icons-material": "^5.15.19",
     "@mui/lab": "5.0.0-alpha.173",
     "@mui/material": "^5.15.19",
+    "jszip": "3.10.1",
     "next": "14.2.3",
+    "pdfjs-dist": "4.8.69",
     "react": "^18",
     "react-dom": "^18"
   },

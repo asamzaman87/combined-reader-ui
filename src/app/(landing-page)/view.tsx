@@ -172,7 +172,7 @@ const HomePage = () => {
             <FeatureTagRow />
           </Stack>
 
-          <Button component={Link} href="/free-text-to-speech#compare">Compare recorded voices</Button>
+          <Button component={Link} href="/compare-voices">Compare recorded voices</Button>
         </Box>
 
         <Box

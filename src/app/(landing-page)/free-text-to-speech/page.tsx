@@ -135,6 +135,18 @@ export default function FreeTextToSpeechPage() {
               <Typography component="li" variant="body2">
                 <Link href="/google-text-to-speech">Google text to speech</Link>
               </Typography>
+              <Typography component="li" variant="body2">
+                <Link href="/compare-voices">Compare recorded voices</Link>
+              </Typography>
+              <Typography component="li" variant="body2">
+                <Link href="/pdf-reader-aloud">Listen to a PDF aloud</Link>
+              </Typography>
+              <Typography component="li" variant="body2">
+                <Link href="/chatgpt-vs-gemini-text-to-speech">ChatGPT vs Gemini text to speech</Link>
+              </Typography>
+              <Typography component="li" variant="body2">
+                <Link href="/voice-dialogue">Two-voice dialogue</Link>
+              </Typography>
             </Stack>
           </Box>
 

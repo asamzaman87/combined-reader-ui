@@ -103,7 +103,7 @@ export default function ExtensionDetail({
             </Typography>
           )}
           <Typography variant="body2" sx={{ mt: 1 }}>
-            <Link component={NextLink} href="/free-text-to-speech#compare">Compare recorded voices</Link>
+            <Link component={NextLink} href={`/compare-voices?a=${extension.slug}&b=${extension.slug === "gpt-reader" ? "gemini-reader" : "gpt-reader"}`}>Compare recorded voices</Link>
             {" · "}
             <Link component={NextLink} href="/free-text-to-speech">Try browser speech</Link>
           </Typography>

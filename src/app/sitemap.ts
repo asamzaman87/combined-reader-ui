@@ -40,5 +40,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     ...extensionPages,
     ...funnelPages,
+    ...[
+      "/compare-voices",
+      "/chatgpt-vs-gemini-text-to-speech",
+      "/pdf-reader-aloud",
+      "/text-to-audiobook",
+      "/epub-reader-aloud",
+      "/claude-vs-chatgpt-read-aloud",
+      "/naturalreader-alternative",
+      "/speechify-alternative",
+      "/voice-dialogue",
+    ].map((route) => ({
+      url: `${SITE_URL}${route}`,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
   ];
 }
