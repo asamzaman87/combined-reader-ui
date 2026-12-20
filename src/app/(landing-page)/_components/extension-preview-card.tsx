@@ -4,7 +4,7 @@ import { type ReaderExtension } from "@/data/extensions";
 import { type ExtensionPreview } from "@/data/homepage-previews";
 import { Box, Card, CardContent, Typography } from "@mui/material";
 import Image from "next/image";
-import { useRouter } from "next/navigation";
+import Link from "next/link";
 import SampleVoices from "./sample-voices";
 import { stopSampleVoice } from "./sample-voice-player";
 import StoreInstallButtons from "./store-install-buttons";
@@ -45,30 +45,11 @@ export default function ExtensionPreviewCard({
   extension: ReaderExtension;
   preview: ExtensionPreview;
 }) {
-  const router = useRouter();
-  const href = `/${extension.slug}`;
-
-  const openDetails = () => {
-    stopSampleVoice();
-    router.push(href);
-  };
-
   return (
     <Card
       variant="outlined"
-      role="link"
-      tabIndex={0}
-      aria-label={`Open ${extension.name} details`}
-      onClick={openDetails}
-      onKeyDown={(event) => {
-        if (event.key === "Enter" || event.key === " ") {
-          event.preventDefault();
-          openDetails();
-        }
-      }}
       sx={{
         height: "100%",
-        cursor: "pointer",
         "&:hover": { borderColor: "primary.main" },
       }}
     >
@@ -132,6 +113,9 @@ export default function ExtensionPreviewCard({
             extensionSlug={extension.slug}
             samples={preview.samples}
           />
+          <Link href={"/" + extension.slug} onClick={stopSampleVoice} style={{ color: "inherit" }}>
+            Explore {extension.name}
+          </Link>
           <StoreInstallButtons extension={extension} />
         </Box>
       </CardContent>

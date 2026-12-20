@@ -1,3 +1,5 @@
+import { trackTool } from "@/app/analytics";
+
 type Listener = (activeId: string | null) => void;
 
 let activeId: string | null = null;
@@ -52,6 +54,10 @@ export function toggleSampleVoice(id: string, src: string) {
     emit();
   };
   next.addEventListener("ended", clearIfCurrent);
-  next.addEventListener("error", clearIfCurrent);
-  void next.play().catch(clearIfCurrent);
+  function failed() {
+    if (audio === next) trackTool({ name: "tool_error", reason: "sample" });
+    clearIfCurrent();
+  }
+  next.addEventListener("error", failed);
+  void next.play().catch(failed);
 }

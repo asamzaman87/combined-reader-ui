@@ -1,6 +1,7 @@
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
+import { trackTool } from "@/app/analytics";
 import type { BrowserVoice } from "./types";
 
 function loadBrowserVoices(): BrowserVoice[] {
@@ -10,15 +11,17 @@ function loadBrowserVoices(): BrowserVoice[] {
 
   return window.speechSynthesis
     .getVoices()
-    .filter((voice) => voice.lang.startsWith("en"))
+    .sort((a, b) => Number(b.default) - Number(a.default) || a.lang.localeCompare(b.lang))
     .map((voice) => ({
       id: voice.voiceURI,
-      name: voice.name,
+      name: voice.name + (voice.localService ? " · Device" : " · Online"),
       lang: voice.lang,
     }));
 }
 
 export function useFreeTts() {
+  const active = useRef<SpeechSynthesisUtterance | null>(null);
+  const [loading, setLoading] = useState(true);
   const [browserVoices, setBrowserVoices] = useState<BrowserVoice[]>([]);
   const [browserVoiceId, setBrowserVoiceId] = useState("");
   const [rate, setRate] = useState(1);
@@ -29,17 +32,28 @@ export function useFreeTts() {
     const syncVoices = () => {
       const voices = loadBrowserVoices();
       setBrowserVoices(voices);
-      setBrowserVoiceId((current) => current || voices[0]?.id || "");
+      if (voices.length) setLoading(false);
+      setBrowserVoiceId(current => voices.some(v => v.id === current) ? current : voices[0]?.id || "");
     };
 
     syncVoices();
+    const timeout = window.setTimeout(() => {
+      syncVoices();
+      setLoading(false);
+    }, 2500);
     window.speechSynthesis?.addEventListener("voiceschanged", syncVoices);
     return () => {
+      clearTimeout(timeout);
+      if (active.current) {
+        active.current = null;
+        window.speechSynthesis?.cancel();
+      }
       window.speechSynthesis?.removeEventListener("voiceschanged", syncVoices);
     };
   }, []);
 
   const stop = useCallback(() => {
+    active.current = null;
     window.speechSynthesis?.cancel();
     setIsSpeaking(false);
   }, []);
@@ -51,7 +65,8 @@ export function useFreeTts() {
         return;
       }
 
-      if (!window.speechSynthesis) {
+      if (!window.speechSynthesis || !window.SpeechSynthesisUtterance) {
+        trackTool({ name: "tool_error", reason: "unsupported" });
         setError("Text-to-speech is not supported in this browser.");
         return;
       }
@@ -65,15 +80,36 @@ export function useFreeTts() {
         utterance.voice = voice;
       }
       utterance.rate = rate;
-      utterance.onstart = () => setIsSpeaking(true);
-      utterance.onend = () => setIsSpeaking(false);
-      utterance.onerror = () => setIsSpeaking(false);
-      window.speechSynthesis.speak(utterance);
+      active.current = utterance;
+      utterance.onstart = () => {
+        if (active.current !== utterance) return;
+        setIsSpeaking(true);
+        trackTool({ name: "tool_play_success" });
+      };
+      utterance.onend = () => {
+        if (active.current !== utterance) return;
+        active.current = null;
+        setIsSpeaking(false);
+      };
+      const fail = () => {
+        if (active.current !== utterance) return;
+        active.current = null;
+        setIsSpeaking(false);
+        setError("Playback failed. Try a device voice, check your audio output or use a shorter passage.");
+        trackTool({ name: "tool_error", reason: "playback" });
+      };
+      utterance.onerror = fail;
+      try {
+        window.speechSynthesis.speak(utterance);
+      } catch {
+        fail();
+      }
     },
     [browserVoiceId, rate, stop],
   );
 
   return {
+    loading,
     browserVoices,
     browserVoiceId,
     setBrowserVoiceId,

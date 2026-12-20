@@ -12,54 +12,52 @@ const funnel = (
   slug: string,
   platformName: string,
   extensionSlug: string,
-  keyword: string,
+  task: string,
 ): SeoFunnelPage => ({
   slug,
   platformName,
   extensionSlug,
-  h1: `${platformName} Text to Speech (Free Online Tool)`,
+  h1: platformName + " text to speech guide",
   intro: [
-    `Looking for ${keyword}? Try our free browser-based text-to-speech tool, then install ${platformName} Reader for natural AI voices, document upload, and downloads.`,
-    `${platformName} Reader is a free browser extension that turns text into natural speech using ${platformName}-powered voices.`,
+    task,
+    "Play the recorded sample to hear the extension. For a quick check with your own text, the browser tool uses the voices available on your device.",
   ],
   benefits: [
-    `Listen to text with ${platformName} Reader's natural AI voices`,
-    "Upload PDFs, docs, and pasted text",
-    "Adjustable speed, pause, and resume controls",
-    "Download audio for offline listening",
-    "Works in Chrome, Firefox, and Edge",
+    "Install the extension for your browser and open it from the toolbar.",
+    "Paste one paragraph first. Remove headings, repeated page numbers and any text you want to skip.",
+    "Choose a voice and listen at normal speed. Check names and numbers before adding a longer passage.",
+    "For offline listening, save a short audio download from the extension and test it before disconnecting.",
   ],
   faqs: [
     {
-      question: `Is ${platformName} text to speech free?`,
-      answer: `Yes. Use the free online text-to-speech tool, then install ${platformName} Reader for the full extension experience.`,
+      question: "What can I use for free?",
+      answer: "Try the browser tool without an account. The extension has a free tier. Check the plan screen for current download limits and any provider sign-in requirements.",
     },
     {
-      question: "Does my text get uploaded?",
-      answer:
-        "The free online tool runs in your browser and does not upload your text. The extension processes content for playback in your workflow.",
+      question: "Which voice am I hearing?",
+      answer: "The samples here are recordings. The browser tool uses system voices, some of which send text to a speech service. The extension uses its own provider.",
     },
     {
-      question: `How do I get ${platformName} Reader?`,
-      answer: `Click the install buttons on this page to add ${platformName} Reader from the Chrome Web Store, Firefox Add-ons, or Microsoft Edge Add-ons.`,
+      question: "How do I listen to a PDF?",
+      answer: "Try selecting a sentence in the document. Import a text-based PDF or paste the sentence into the reader. If the page is a scan, run optical character recognition first and check the result.",
     },
   ],
 });
 
 export const SEO_FUNNEL_PAGES: SeoFunnelPage[] = [
-  funnel("chatgpt-text-to-speech", "ChatGPT", "gpt-reader", "ChatGPT text to speech"),
-  funnel("claude-text-to-speech", "Claude", "claude-reader", "Claude text to speech"),
-  funnel("gemini-text-to-speech", "Gemini", "gemini-reader", "Gemini read aloud"),
-  funnel("google-text-to-speech", "Google", "google-reader", "Google text to speech"),
-  funnel("grok-text-to-speech", "Grok", "grok-reader", "Grok text to speech"),
-  funnel("qwen-text-to-speech", "Qwen", "qwen-reader", "Qwen text to speech"),
-  funnel("pi-text-to-speech", "Pi", "pi-reader", "Pi AI text to speech"),
-  funnel("mistral-text-to-speech", "Mistral", "mistral-reader", "Mistral text to speech"),
+  funnel("chatgpt-text-to-speech", "ChatGPT", "gpt-reader", "Listen to a ChatGPT answer without reading code blocks or citations aloud. Copy the explanation and keep just the sentences you need."),
+  funnel("claude-text-to-speech", "Claude", "claude-reader", "Read a long Claude answer aloud by splitting it at its section headings. Start with the summary and skip any code or reference tables."),
+  funnel("gemini-text-to-speech", "Gemini", "gemini-reader", "Turn Gemini study notes into a short listening exercise. Put the question and answer on separate lines and pause after each question."),
+  funnel("google-text-to-speech", "Google", "google-reader", "Use Google Reader to listen to a PDF with Google AI voices. Try a single column first to check the reading order before importing a whole chapter."),
+  funnel("grok-text-to-speech", "Grok", "grok-reader", "Listen to a Grok discussion as a short dialogue. Add speaker names where the conversation changes and remove repeated usernames."),
+  funnel("qwen-text-to-speech", "Qwen", "qwen-reader", "Use Qwen Reader to rehearse a presentation. Write out abbreviations and listen for a natural pause between slides."),
+  funnel("pi-text-to-speech", "Pi", "pi-reader", "Try Pi Reader with a personal essay. Compare a short sentence with a longer one to find a comfortable speed for the narration."),
+  funnel("mistral-text-to-speech", "Mistral", "mistral-reader", "Read a technical article with Mistral Reader. Expand acronyms and put mathematical symbols into words before starting playback."),
   funnel(
     "clipchamp-text-to-speech",
     "Clipchamp",
     "clipchamp-reader",
-    "Clipchamp text to speech",
+    "Plan a video voiceover with Clipchamp Reader. Time one paragraph against the scene and shorten the script before saving the audio.",
   ),
 ];
 

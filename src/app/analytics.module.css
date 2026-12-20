@@ -30,3 +30,13 @@
   font-weight: 600;
   padding: 10px 14px;
 }
+
+body:has(.prompt) {
+  padding-bottom: 180px;
+}
+@media (max-width: 600px) {
+  .prompt {
+    padding: 12px;
+    font-size: 13px;
+  }
+}

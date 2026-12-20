@@ -16,6 +16,8 @@ import {
 } from "@mui/material";
 import Image from "next/image";
 import NextLink from "next/link";
+import DesktopLink from "@/app/desktop-link";
+import { SEO_FUNNEL_PAGES } from "@/data/seo-funnel-pages";
 import LandingTopBar from "./landing-top-bar";
 import SampleVoices from "./sample-voices";
 
@@ -47,6 +49,7 @@ export default function ExtensionDetail({
 }: {
   extension: ReaderExtension;
 }) {
+  const guide = SEO_FUNNEL_PAGES.find(page => page.extensionSlug === extension.slug);
   const preview = EXTENSION_PREVIEWS[extension.slug];
   const stores = (
     [
@@ -85,7 +88,24 @@ export default function ExtensionDetail({
             style={{ borderRadius: "50%" }}
           />
           <Typography component="h1" variant="h3" color="text.primary">
-            {extension.name}
+            {extension.slug === "google-reader"
+              ? "Google Reader voice extension"
+              : extension.slug === "gemini-reader"
+                ? "Gemini Reader text to speech"
+                : extension.slug === "claude-reader"
+                  ? "Claude Reader read aloud"
+                  : extension.name}
+          </Typography>
+          {extension.slug === "google-reader" && (
+            <Typography variant="body1" color="text.secondary" sx={{ mt: 1 }}>
+              Google Reader here is a voice extension for listening to PDFs, articles and documents.
+              It is not the Google Reader RSS feed service, which Google discontinued in 2013.
+            </Typography>
+          )}
+          <Typography variant="body2" sx={{ mt: 1 }}>
+            <Link component={NextLink} href="/free-text-to-speech#compare">Compare recorded voices</Link>
+            {" · "}
+            <Link component={NextLink} href="/free-text-to-speech">Try browser speech</Link>
           </Typography>
           <Typography variant="h5" color="text.secondary">
             {extension.tagline}
@@ -99,16 +119,21 @@ export default function ExtensionDetail({
                 textAlign="left"
                 py={2}
               >
-                Transform Your Text into Premium, AI-Driven Speech—For Free!
+                Listen with {extension.name}
               </Typography>
               <Typography
                 variant="subtitle2"
                 color="text.secondary"
                 textAlign="left"
               >
-                {extension.longDescription}
+                {extension.shortBlurb} {guide?.intro[0]} Start with the free tier.
+                {["gpt-reader", "google-reader", "claude-reader"].includes(extension.slug)
+                  ? " Free audio downloads are limited to about five minutes. Paid plans support longer downloads."
+                  : " See the extension for current download limits and paid plans."}
+                {guide && <>{" "}<Link component={NextLink} href={"/" + guide.slug}>Read the setup guide</Link></>}
               </Typography>
 
+              <DesktopLink path={"/" + extension.slug} />
               <Box
                 py={3}
                 display="flex"

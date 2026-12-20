@@ -17,6 +17,9 @@ import {
 } from "@mui/material";
 import Image from "next/image";
 import NextLink from "next/link";
+import { EXTENSION_PREVIEWS } from "@/data/homepage-previews";
+import DesktopLink from "@/app/desktop-link";
+import SampleVoices from "./sample-voices";
 import LandingTopBar from "./landing-top-bar";
 
 export default function FunnelPageView({ page }: { page: SeoFunnelPage }) {
@@ -73,11 +76,14 @@ export default function FunnelPageView({ page }: { page: SeoFunnelPage }) {
             ))}
           </Stack>
 
+          <SampleVoices extensionSlug={page.extensionSlug} samples={EXTENSION_PREVIEWS[page.extensionSlug].samples} />
+          <Link component={NextLink} href="/free-text-to-speech">Try your text with browser voices</Link>
+          <DesktopLink path={"/" + page.extensionSlug} />
           <Card variant="outlined" sx={{ p: 3 }}>
             <Typography variant="h5" color="text.primary" gutterBottom>
-              Why use {page.platformName} Reader?
+              How to listen with {page.platformName} Reader
             </Typography>
-            <Stack component="ul" spacing={0.5} sx={{ pl: 3, m: 0 }}>
+            <Stack component="ol" spacing={0.5} sx={{ pl: 3, m: 0 }}>
               {page.benefits.map((benefit) => (
                 <Typography
                   component="li"
@@ -95,7 +101,7 @@ export default function FunnelPageView({ page }: { page: SeoFunnelPage }) {
             <Typography variant="body2" color="text.secondary">
               Also see the dedicated ChatGPT Reader site at{" "}
               <Link
-                href="https://www.gpt-reader.com/free-text-to-speech"
+                href="https://www.gpt-reader.com/help"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -152,7 +158,7 @@ export default function FunnelPageView({ page }: { page: SeoFunnelPage }) {
             <Typography variant="h6" color="text.primary" gutterBottom>
               More platform guides
             </Typography>
-            <Stack component="ul" spacing={0.5} sx={{ pl: 3, m: 0 }}>
+            <Stack component="ol" spacing={0.5} sx={{ pl: 3, m: 0 }}>
               {related.map((item) => (
                 <Typography component="li" key={item.slug} variant="body2">
                   <Link component={NextLink} href={`/${item.slug}`}>

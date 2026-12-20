@@ -14,22 +14,24 @@ import {
   TextField,
   Typography,
 } from "@mui/material";
-import Link from "next/link";
+import { stopSampleVoice } from "@/app/(landing-page)/_components/sample-voice-player";
+import VoiceComparison from "./voice-comparison";
+import { trackTool } from "@/app/analytics";
 import { useState } from "react";
 import type { FreeTtsWidgetProps } from "./types";
 import { useFreeTts } from "./use-free-tts";
 
 const DEFAULT_TEXT =
-  "Welcome to AI Readers free text-to-speech. Paste any text, pick a voice, and listen instantly in your browser.";
+  "The last ferry left the island at dusk. As the lighthouse blinked twice, Nina unfolded the map and found a second route home.";
 
 export default function FreeTtsWidget({
   variant = "full",
-  ctaHref = "/gpt-reader",
-  ctaLabel = "Install a Reader extension for natural AI voices",
   maxChars = 5000,
 }: FreeTtsWidgetProps) {
+  const [fileError, setFileError] = useState("");
   const [text, setText] = useState(DEFAULT_TEXT);
   const {
+    loading,
     browserVoices,
     browserVoiceId,
     setBrowserVoiceId,
@@ -54,11 +56,51 @@ export default function FreeTtsWidget({
               Free online text-to-speech
             </Typography>
             <Typography variant="body2" color="text.secondary">
-              No signup required. Your text stays in your browser.
+              No account needed. Device voices use local speech. Online voices may send text to a speech service.
             </Typography>
           </Box>
         )}
 
+        <Box
+          component="label"
+          sx={{
+            alignSelf: "start",
+            position: "relative",
+            display: "inline-flex",
+            alignItems: "center",
+            px: 2,
+            py: 0.75,
+            border: 1,
+            borderColor: "primary.main",
+            borderRadius: 1,
+            color: "primary.main",
+            cursor: "pointer",
+            fontWeight: 500,
+            "&:focus-within": { outline: "2px solid", outlineColor: "primary.main", outlineOffset: 2 },
+          }}
+        >
+          <span aria-hidden="true">Open a text file</span>
+          <input type="file" accept=".txt,text/plain" aria-label="Open a text file"
+            style={{ position: "absolute", inset: 0, opacity: 0, width: "100%", cursor: "pointer" }}
+            onChange={async event => {
+              const file = event.currentTarget.files?.[0];
+              event.currentTarget.value = "";
+              if (!file) return;
+              try {
+                if (!/\.txt$/i.test(file.name) || file.size > maxChars * 4) throw new Error();
+                const contents = await file.text();
+                if (!contents.trim() || contents.length > maxChars) throw new Error();
+                stop();
+                setFileError("");
+                setText(contents);
+              } catch {
+                setFileError("Choose a nonempty .txt file of up to " + maxChars + " characters.");
+                trackTool({ name: "tool_error", reason: "file" });
+              }
+            }}
+          />
+        </Box>
+        {fileError && <Alert severity="warning">{fileError}</Alert>}
         <TextField
           multiline
           minRows={isCompact ? 4 : 6}
@@ -91,7 +133,7 @@ export default function FreeTtsWidget({
           <Typography variant="caption" color="text.secondary">
             Speed: {rate.toFixed(1)}x
           </Typography>
-          <Slider
+          <Slider aria-label="Playback speed"
             min={0.5}
             max={2}
             step={0.1}
@@ -101,26 +143,22 @@ export default function FreeTtsWidget({
           />
         </Box>
 
+        {!browserVoices.length && (
+          <Typography role="status" variant="body2">
+            {loading ? "Loading voices…" : "No voice list available. Try Play for the system default or enable a speech voice in your device settings."}
+          </Typography>
+        )}
         {error && <Alert severity="warning">{error}</Alert>}
 
         <Stack direction={{ xs: "column", sm: "row" }} spacing={1.5}>
-          <Button variant="contained" disabled={!canSubmit} onClick={() => speak(text)}>
-            {isSpeaking ? "Playing..." : "Play"}
+          <Button variant="contained" disabled={!canSubmit} onClick={() => { stopSampleVoice(); speak(text); }}>
+            {isSpeaking ? "Restart" : "Play"}
           </Button>
           <Button variant="outlined" disabled={!isSpeaking} onClick={stop}>
             Stop
           </Button>
-          <Button variant="outlined" component={Link} href={ctaHref}>
-            Get AI voices
-          </Button>
         </Stack>
-
-        <Alert severity="info">
-          <Typography variant="body2">
-            For natural AI voices inside ChatGPT, Claude, Gemini, and more:{" "}
-            <Link href={ctaHref}>{ctaLabel}</Link>
-          </Typography>
-        </Alert>
+        <VoiceComparison onListen={stop} />
       </Stack>
     </Card>
   );

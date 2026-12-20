@@ -20,6 +20,49 @@ function gtag(...args: unknown[]) {
   (window.dataLayer ??= []).push(arguments);
 }
 
+let enabled = false;
+let lastPage: string | null = null;
+
+function trackPageView() {
+  const page = location.pathname;
+  if (lastPage === page) return;
+  const previous = lastPage;
+  lastPage = page;
+  // The initial config call sends the first page_view.
+  if (previous === null) return;
+  window.setTimeout(() => {
+    if (!enabled || location.pathname !== page) return;
+    gtag("event", "page_view", {
+      page_location: location.origin + page,
+      page_title: document.title,
+      send_to: id,
+    });
+  }, 50);
+}
+
+type ToolEvent =
+  | { name: "tool_play_success" }
+  | { name: "tool_error"; reason: "unsupported" | "playback" | "file" | "sample" }
+  | { name: "provider_selected"; provider: string };
+
+export function trackTool({ name, ...details }: ToolEvent) {
+  if (enabled) gtag("event", name, { ...details, source_path: location.pathname });
+}
+
+function campaignFields() {
+  const params = new URLSearchParams(location.search);
+  const fields: Record<string, string> = {};
+  for (const [key, field] of Object.entries({
+    utm_source: "campaign_source",
+    utm_medium: "campaign_medium",
+    utm_campaign: "campaign_name",
+  })) {
+    const value = params.get(key);
+    if (value && /^[a-z0-9_-]{1,64}$/i.test(value)) fields[field] = value;
+  }
+  return fields;
+}
+
 function startAnalytics() {
   if (document.getElementById(id)) return;
   gtag("consent", "default", {
@@ -30,6 +73,7 @@ function startAnalytics() {
   });
   gtag("js", new Date());
   gtag("config", id, {
+    ...campaignFields(),
     allow_google_signals: false,
     allow_ad_personalization_signals: false,
     page_location: location.origin + location.pathname,
@@ -46,13 +90,16 @@ function trackStore(event: MouseEvent) {
   if (!(event.target instanceof Element)) return;
   const link = event.target.closest("a[href]");
   if (!(link instanceof HTMLAnchorElement)) return;
-  if (/\/reviews\/?$/.test(link.pathname)) return;
   const store = link.hostname;
-  if (!["chromewebstore.google.com", "addons.mozilla.org", "microsoftedge.microsoft.com"].includes(store)) return;
-  const parts = link.pathname.split("/").filter(Boolean);
+  const match = store === "addons.mozilla.org"
+    ? link.pathname.match(/^\/(?:[\w-]+\/)?firefox\/addon\/([\w-]+)\/?$/)
+    : ["chromewebstore.google.com", "microsoftedge.microsoft.com"].includes(store)
+      ? link.pathname.match(/\/detail\/(?:[^/]+\/)?([a-p]{32})\/?$/)
+      : null;
+  if (!match || link.protocol !== "https:") return;
   gtag("event", "store_click", {
     store,
-    listing: parts[parts.length - 1],
+    listing: match[1],
     source_path: location.pathname,
   });
 }
@@ -73,10 +120,20 @@ export default function Analytics() {
 
   useEffect(() => {
     if (choice !== "yes") return;
+    const sensitive = /^\/(appsumo|uninstall|uninstall-feedback|contact|feedback)(\/|$)/.test(path);
+    Reflect.set(window, "ga-disable-" + id, sensitive);
+    if (sensitive) return;
+    enabled = true;
+    const firstLoad = !document.getElementById(id);
     startAnalytics();
+    if (firstLoad) lastPage = location.pathname;
+    else trackPageView();
     document.addEventListener("click", trackStore, true);
-    return () => document.removeEventListener("click", trackStore, true);
-  }, [choice]);
+    return () => {
+      enabled = false;
+      document.removeEventListener("click", trackStore, true);
+    };
+  }, [choice, path]);
 
   function choose(next: Choice) {
     try {
@@ -103,7 +160,7 @@ export default function Analytics() {
   }
   return (
     <aside className={styles.prompt} aria-label="Analytics preferences">
-      <p>Allow Google Analytics cookies to measure visits and extension store clicks?
+      <p>Allow Google Analytics cookies to measure visits, tool use and store clicks?
         {" "}<a href="/privacy-policy">Privacy policy</a></p>
       <div>
         <button onClick={() => choose("no")}>Decline</button>

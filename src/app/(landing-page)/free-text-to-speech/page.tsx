@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/app/page-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
 import {
@@ -34,14 +35,15 @@ const FAQS = [
   },
   {
     question: "Is my text private?",
-    answer: "The online demo uses your browser's built-in speech synthesis locally.",
+    answer: "Device voices run locally. Online voices may process text remotely. Recorded samples never use the text you enter.",
   },
 ];
 
 export const metadata: Metadata = {
-  title: "Free AI Text to Speech Online | AI Readers",
-  description:
+  ...pageMetadata("/free-text-to-speech",
+    "Free AI Text to Speech Online | AI Readers",
     "Free AI text to speech online for any text. Try the browser tool, then install a Reader extension for natural voices on GPT, Claude, Gemini, and more.",
+  ),
 };
 
 const faqJsonLd = {
@@ -77,7 +79,7 @@ export default function FreeTextToSpeechPage() {
             </Typography>
           </Box>
 
-          <FreeTtsWidgetLazy variant="full" ctaHref="/gpt-reader" />
+          <FreeTtsWidgetLazy variant="full" />
 
           <Box>
             <Typography component="h2" variant="h5" color="text.primary" gutterBottom>
