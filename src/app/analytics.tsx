@@ -64,7 +64,7 @@ function campaignFields() {
 }
 
 
-const recentPageViews = new Map<string, number>();
+let lastSentPageView: string | null = null;
 const campaignKeys = ["utm_source", "utm_medium", "utm_campaign"];
 
 function isCollectUrl(url: string) {
@@ -104,10 +104,10 @@ function duplicatePageView(params: URLSearchParams, shared?: URLSearchParams) {
   const name = params.get("en") || shared?.get("en");
   if (name !== "page_view") return false;
   const page = (params.get("dl") || shared?.get("dl") || "").split(/[?#]/)[0];
-  const now = Date.now();
-  const previous = recentPageViews.get(page);
-  recentPageViews.set(page, now);
-  return previous !== undefined && now - previous < 2000;
+  // One page_view per visit to a path. A later return to the same path follows another path first.
+  if (lastSentPageView === page) return true;
+  lastSentPageView = page;
+  return false;
 }
 
 function cleanCollect(url: string, body?: string | null) {
