@@ -20,6 +20,15 @@ export default function PrivacyPolicyPage() {
       </section>
 
       <section>
+        <Typography>
+          <strong>Optional website analytics.</strong> If you allow analytics,
+          this website uses Google Analytics cookies to measure visits, referral
+          sources, page use and clicks to extension stores. Google processes
+          this data, including browser and device information. You can decline
+          or withdraw consent using Analytics settings on this page. We store
+          your preference in this browser. This choice applies to the website
+          only.
+        </Typography>
         <Typography component="h2">2. Scope of This Policy</Typography>
         <Typography>
           This policy applies to information obtained through the AI Readers

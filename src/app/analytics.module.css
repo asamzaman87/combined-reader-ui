@@ -1,0 +1,32 @@
+.prompt, .settings {
+  position: fixed;
+  z-index: 1300;
+  bottom: max(12px, env(safe-area-inset-bottom));
+  left: 12px;
+  max-width: min(370px, calc(100vw - 24px));
+  padding: 16px;
+  background: #fff;
+  color: #16243b;
+  border: 1px solid #c8d1de;
+  border-radius: 14px;
+  box-shadow: 0 4px 24px #12244220;
+  font: 14px/1.5 system-ui, sans-serif;
+}
+.prompt a {
+  color: #1844a3;
+}
+.prompt div {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+.prompt button, .settings {
+  flex: 1;
+  cursor: pointer;
+  border: 1px solid #9eafc4;
+  border-radius: 8px;
+  background: white;
+  color: #16243b;
+  font-weight: 600;
+  padding: 10px 14px;
+}

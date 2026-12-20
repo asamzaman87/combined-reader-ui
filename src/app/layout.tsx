@@ -1,3 +1,4 @@
+import Analytics from "./analytics";
 import { ThemeContextProvider } from "@/components/context/theme-context";
 import { Inter } from "next/font/google";
 import "./globals.css";
@@ -39,6 +40,7 @@ export default async function RootLayout({
       </head>
       <body suppressHydrationWarning className={inter.className}>
         <ThemeContextProvider>{children}</ThemeContextProvider>
+        <Analytics />
       </body>
     </html>
   );
