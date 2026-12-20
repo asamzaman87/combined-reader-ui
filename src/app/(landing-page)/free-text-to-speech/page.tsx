@@ -35,7 +35,7 @@ const FAQS = [
   },
   {
     question: "Is my text private?",
-    answer: "Device voices run locally. Online voices may process text remotely. Recorded samples never use the text you enter.",
+    answer: "The recommended Microsoft neural voice sends the text you generate to Microsoft’s speech service after you agree. Device voices run locally. Browser voices marked Online may process text remotely. Recorded samples never use the text you enter.",
   },
 ];
 
@@ -146,6 +146,9 @@ export default function FreeTextToSpeechPage() {
               </Typography>
               <Typography component="li" variant="body2">
                 <Link href="/voice-dialogue">Two-voice dialogue</Link>
+              </Typography>
+              <Typography component="li" variant="body2">
+                <Link href="/text-to-mp3">Convert text to MP3</Link>
               </Typography>
             </Stack>
           </Box>

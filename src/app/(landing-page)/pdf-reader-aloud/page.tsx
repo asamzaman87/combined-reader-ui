@@ -7,7 +7,7 @@ import PdfReader from "@/components/documents/pdf-reader";
 export const metadata = pageMetadata(
   "/pdf-reader-aloud",
   "Free PDF Reader Aloud: Listen to a PDF Online | AI Readers",
-  "Open a PDF in your browser, choose a page range, check the reading order and listen with a browser voice. Files are processed on your device.",
+  "Open a PDF in your browser, choose a page range, check the reading order and listen with a Microsoft neural voice or a browser voice. Files are read on your device.",
 );
 
 export default function PdfReaderPage() {

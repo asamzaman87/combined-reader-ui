@@ -17,9 +17,10 @@ import {
 import { stopSampleVoice } from "@/app/(landing-page)/_components/sample-voice-player";
 import VoiceComparison from "./voice-comparison";
 import { trackTool } from "@/app/analytics";
-import { useState } from "react";
+import { useCallback, useState } from "react";
 import type { FreeTtsWidgetProps } from "./types";
 import { useFreeTts } from "./use-free-tts";
+import ServerVoiceControls, { useServerVoice } from "./server-voice";
 
 const DEFAULT_TEXT =
   "The last ferry left the island at dusk. As the lighthouse blinked twice, Nina unfolded the map and found a second route home.";
@@ -30,6 +31,7 @@ export default function FreeTtsWidget({
 }: FreeTtsWidgetProps) {
   const [fileError, setFileError] = useState("");
   const [text, setText] = useState(DEFAULT_TEXT);
+  const [engine, setEngine] = useState<"server" | "browser">("server");
   const {
     loading,
     browserVoices,
@@ -42,6 +44,11 @@ export default function FreeTtsWidget({
     speak,
     stop,
   } = useFreeTts();
+  const stopBrowser = useCallback(() => {
+    stop();
+    stopSampleVoice();
+  }, [stop]);
+  const server = useServerVoice(stopBrowser);
 
   const isCompact = variant === "compact";
   const charCount = text.length;
@@ -56,7 +63,7 @@ export default function FreeTtsWidget({
               Free online text-to-speech
             </Typography>
             <Typography variant="body2" color="text.secondary">
-              No account needed. Device voices use local speech. Online voices may send text to a speech service.
+              No account needed. The recommended Microsoft neural voice sends text to Microsoft’s speech service after you agree. You can choose a browser voice instead. Device voices use local speech, and browser voices marked Online may send text to a speech service.
             </Typography>
           </Box>
         )}
@@ -91,6 +98,8 @@ export default function FreeTtsWidget({
                 const contents = await file.text();
                 if (!contents.trim() || contents.length > maxChars) throw new Error();
                 stop();
+                server.stop();
+                server.clearAudio();
                 setFileError("");
                 setText(contents);
               } catch {
@@ -113,52 +122,76 @@ export default function FreeTtsWidget({
         />
 
         <FormControl fullWidth size="small">
-          <InputLabel id="tts-voice-label">Voice</InputLabel>
+          <InputLabel id="tts-engine-label">Speech engine</InputLabel>
           <Select
-            labelId="tts-voice-label"
-            label="Voice"
-            value={browserVoiceId}
-            onChange={(event) => setBrowserVoiceId(event.target.value)}
-            disabled={!browserVoices.length}
+            labelId="tts-engine-label"
+            label="Speech engine"
+            value={engine}
+            onChange={(event) => {
+              stop();
+              stopSampleVoice();
+              server.stop();
+              setEngine(event.target.value as "server" | "browser");
+            }}
           >
-            {browserVoices.map((voice) => (
-              <MenuItem key={voice.id} value={voice.id}>
-                {voice.name} ({voice.lang})
-              </MenuItem>
-            ))}
+            <MenuItem value="server">Microsoft neural voice · Online server voice (recommended)</MenuItem>
+            <MenuItem value="browser">Browser voice · Device or online system voice</MenuItem>
           </Select>
         </FormControl>
 
-        <Box px={1}>
-          <Typography variant="caption" color="text.secondary">
-            Speed: {rate.toFixed(1)}x
-          </Typography>
-          <Slider aria-label="Playback speed"
-            min={0.5}
-            max={2}
-            step={0.1}
-            value={rate}
-            onChange={(_, value) => setRate(value as number)}
-            size="small"
-          />
-        </Box>
+        {engine === "server" ? (
+          <ServerVoiceControls server={server} text={text} />
+        ) : (
+          <>
+            <FormControl fullWidth size="small">
+              <InputLabel id="tts-voice-label">Browser voice</InputLabel>
+              <Select
+                labelId="tts-voice-label"
+                label="Browser voice"
+                value={browserVoiceId}
+                onChange={(event) => setBrowserVoiceId(event.target.value)}
+                disabled={!browserVoices.length}
+              >
+                {browserVoices.map((voice) => (
+                  <MenuItem key={voice.id} value={voice.id}>
+                    {voice.name} ({voice.lang})
+                  </MenuItem>
+                ))}
+              </Select>
+            </FormControl>
 
-        {!browserVoices.length && (
-          <Typography role="status" variant="body2">
-            {loading ? "Loading voices…" : "No voice list available. Try Play for the system default or enable a speech voice in your device settings."}
-          </Typography>
+            <Box px={1}>
+              <Typography variant="caption" color="text.secondary">
+                Voices marked Device use local speech. Voices marked Online may send the text to a speech service. Speed: {rate.toFixed(1)}x
+              </Typography>
+              <Slider aria-label="Playback speed"
+                min={0.5}
+                max={2}
+                step={0.1}
+                value={rate}
+                onChange={(_, value) => setRate(value as number)}
+                size="small"
+              />
+            </Box>
+
+            {!browserVoices.length && (
+              <Typography role="status" variant="body2">
+                {loading ? "Loading voices…" : "No voice list available. Try Play for the system default or enable a speech voice in your device settings."}
+              </Typography>
+            )}
+            {error && <Alert severity="warning">{error}</Alert>}
+
+            <Stack direction={{ xs: "column", sm: "row" }} spacing={1.5}>
+              <Button variant="contained" disabled={!canSubmit} onClick={() => { stopSampleVoice(); server.stop(); speak(text); }}>
+                {isSpeaking ? "Restart" : "Play"}
+              </Button>
+              <Button variant="outlined" disabled={!isSpeaking} onClick={stop}>
+                Stop
+              </Button>
+            </Stack>
+          </>
         )}
-        {error && <Alert severity="warning">{error}</Alert>}
-
-        <Stack direction={{ xs: "column", sm: "row" }} spacing={1.5}>
-          <Button variant="contained" disabled={!canSubmit} onClick={() => { stopSampleVoice(); speak(text); }}>
-            {isSpeaking ? "Restart" : "Play"}
-          </Button>
-          <Button variant="outlined" disabled={!isSpeaking} onClick={stop}>
-            Stop
-          </Button>
-        </Stack>
-        <VoiceComparison onListen={stop} />
+        <VoiceComparison onListen={() => { stop(); server.stop(); }} />
       </Stack>
     </Card>
   );

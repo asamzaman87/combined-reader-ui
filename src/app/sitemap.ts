@@ -44,6 +44,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       "/compare-voices",
       "/chatgpt-vs-gemini-text-to-speech",
       "/pdf-reader-aloud",
+      "/text-to-mp3",
       "/text-to-audiobook",
       "/epub-reader-aloud",
       "/claude-vs-chatgpt-read-aloud",

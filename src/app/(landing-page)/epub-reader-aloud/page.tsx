@@ -6,7 +6,7 @@ import EpubReader from "@/components/documents/epub-reader";
 export const metadata = pageMetadata(
   "/epub-reader-aloud",
   "EPUB Text to Speech: Listen to an EPUB Online | AI Readers",
-  "Open a DRM-free EPUB in your browser, move between chapters and listen with a browser voice. Scripts and external content are removed from the extracted text.",
+  "Open a DRM-free EPUB in your browser, move between chapters and listen with a Microsoft neural voice or a browser voice. Scripts and external content are removed from the extracted text.",
 );
 
 export default function EpubReaderPage() {

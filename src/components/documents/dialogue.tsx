@@ -1,9 +1,10 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Alert, Button, FormControl, InputLabel, MenuItem, Select, Slider, Stack, TextField, Typography } from "@mui/material";
+import { Alert, Button, Checkbox, FormControl, FormControlLabel, InputLabel, Link as MuiLink, MenuItem, Select, Slider, Stack, TextField, Typography } from "@mui/material";
 import Link from "next/link";
 import { trackTool } from "@/app/analytics";
+import { SERVER_VOICES } from "@/components/free-tts/server-voice";
 
 type Line = { speaker: "A" | "B"; text: string };
 
@@ -14,18 +15,36 @@ const INITIAL: Line[] = [
   { speaker: "B", text: "Good idea. Bring the map!" },
 ];
 
+const CONSENT_KEY = "reader-server-voice-consent";
+
 export default function Dialogue() {
   const [lines, setLines] = useState(INITIAL);
+  const [engine, setEngine] = useState<"server" | "browser">("server");
   const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
   const [voiceA, setVoiceA] = useState("");
   const [voiceB, setVoiceB] = useState("");
+  const [serverA, setServerA] = useState<string>(SERVER_VOICES[0].id);
+  const [serverB, setServerB] = useState<string>(SERVER_VOICES[1].id);
+  const [consent, setConsentState] = useState(false);
   const [rate, setRate] = useState(1);
   const [playing, setPlaying] = useState(false);
+  const [generating, setGenerating] = useState(false);
   const [current, setCurrent] = useState(-1);
   const [error, setError] = useState("");
+  const [downloadUrl, setDownloadUrl] = useState("");
+  const [downloadSize, setDownloadSize] = useState(0);
+  const [generatedFor, setGeneratedFor] = useState("");
   const run = useRef(0);
+  const audio = useRef<HTMLAudioElement | null>(null);
+  const request = useRef<AbortController | null>(null);
+  const url = useRef<string | null>(null);
 
   useEffect(() => {
+    try {
+      setConsentState(window.sessionStorage.getItem(CONSENT_KEY) === "yes");
+    } catch {
+      // Session storage can be unavailable.
+    }
     const sync = () => {
       const list = window.speechSynthesis?.getVoices() ?? [];
       setVoices(list);
@@ -37,21 +56,129 @@ export default function Dialogue() {
     };
     sync();
     window.speechSynthesis?.addEventListener("voiceschanged", sync);
+    const element = audio.current;
     return () => {
       run.current += 1;
+      request.current?.abort();
+      element?.pause();
+      if (url.current) URL.revokeObjectURL(url.current);
       window.speechSynthesis?.removeEventListener("voiceschanged", sync);
       window.speechSynthesis?.cancel();
     };
   }, []);
 
+  function setConsent(value: boolean) {
+    setConsentState(value);
+    try {
+      if (value) window.sessionStorage.setItem(CONSENT_KEY, "yes");
+      else window.sessionStorage.removeItem(CONSENT_KEY);
+    } catch {
+      // Session storage can be unavailable.
+    }
+  }
+
+  function clearDownload() {
+    if (url.current) URL.revokeObjectURL(url.current);
+    url.current = null;
+    setDownloadUrl("");
+    setDownloadSize(0);
+    setGeneratedFor("");
+  }
+
   function stop() {
     run.current += 1;
+    request.current?.abort();
+    request.current = null;
     window.speechSynthesis?.cancel();
+    if (audio.current) {
+      audio.current.pause();
+      audio.current.currentTime = 0;
+    }
     setPlaying(false);
+    setGenerating(false);
     setCurrent(-1);
   }
 
-  function play() {
+  const signature = JSON.stringify({ lines, serverA, serverB });
+
+  async function playServer() {
+    const queue = lines.map((line, index) => ({ ...line, index })).filter((line) => line.text.trim());
+    if (!queue.length) {
+      setError("Write at least one speaker line before playing.");
+      return;
+    }
+    if (!consent) {
+      setError("Confirm that these lines can be sent to Microsoft’s speech service before generating audio.");
+      return;
+    }
+    stop();
+    clearDownload();
+    setError("");
+    const token = run.current;
+    const controller = new AbortController();
+    request.current = controller;
+    setGenerating(true);
+    const parts: Blob[] = [];
+    try {
+      for (const line of queue) {
+        if (token !== run.current) return;
+        setCurrent(line.index);
+        const response = await fetch("/api/speech", {
+          method: "POST",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify({
+            text: line.text.trim(),
+            voice: line.speaker === "A" ? serverA : serverB,
+            rate: "1",
+            consent: true,
+          }),
+          signal: controller.signal,
+          cache: "no-store",
+        });
+        if (!response.ok || !(response.headers.get("content-type") || "").includes("audio/mpeg")) {
+          const data = await response.json().catch(() => ({})) as { error?: string };
+          throw new Error(data.error || "provider_failed");
+        }
+        const blob = await response.blob();
+        if (blob.size < 100) throw new Error("invalid_audio");
+        parts.push(blob);
+      }
+      if (token !== run.current) return;
+      const combined = new Blob(parts, { type: "audio/mpeg" });
+      const objectUrl = URL.createObjectURL(combined);
+      url.current = objectUrl;
+      setDownloadUrl(objectUrl);
+      setDownloadSize(combined.size);
+      setGeneratedFor(signature);
+      setCurrent(-1);
+      if (audio.current) {
+        audio.current.src = objectUrl;
+        audio.current.playbackRate = rate;
+        audio.current.load();
+        await audio.current.play().catch(() => {
+          setError("The dialogue audio was generated. Press Play dialogue again to listen.");
+        });
+      }
+    } catch (failure) {
+      if (token !== run.current || (failure as Error)?.name === "AbortError") return;
+      setPlaying(false);
+      setCurrent(-1);
+      const code = (failure as Error)?.message;
+      setError(
+        code === "quota_exhausted" || code === "rate_limited" || code === "busy"
+          ? "The server voice is busy or has reached its limit. Try again later, or choose browser voices."
+          : "The dialogue could not be generated with the server voices. Try again, or choose browser voices.",
+      );
+      trackTool({ name: "tool_error", reason: "provider_failed" });
+    } finally {
+      if (token === run.current) {
+        setGenerating(false);
+        request.current = null;
+      }
+    }
+  }
+
+  function playBrowser() {
     if (!window.speechSynthesis) {
       setError("This browser does not support speech playback.");
       trackTool({ name: "tool_error", reason: "unsupported" });
@@ -105,7 +232,14 @@ export default function Dialogue() {
     next(0);
   }
 
-  const voiceSelect = (label: string, value: string, change: (value: string) => void) => (
+  function replayGenerated() {
+    if (!audio.current || !downloadUrl) return;
+    audio.current.currentTime = 0;
+    audio.current.playbackRate = rate;
+    void audio.current.play();
+  }
+
+  const browserVoiceSelect = (label: string, value: string, change: (value: string) => void) => (
     <FormControl fullWidth size="small">
       <InputLabel id={`${label}-voice`}>{label}</InputLabel>
       <Select labelId={`${label}-voice`} label={label} value={value} onChange={(event) => change(event.target.value)}>
@@ -118,17 +252,64 @@ export default function Dialogue() {
     </FormControl>
   );
 
+  const serverVoiceSelect = (label: string, value: string, change: (value: string) => void) => (
+    <FormControl fullWidth size="small">
+      <InputLabel id={`${label}-server`}>{label}</InputLabel>
+      <Select labelId={`${label}-server`} label={label} value={value} onChange={(event) => change(event.target.value)}>
+        {SERVER_VOICES.map((voice) => (
+          <MenuItem key={voice.id} value={voice.id}>{voice.label}</MenuItem>
+        ))}
+      </Select>
+    </FormControl>
+  );
+
+  const downloadCurrent = Boolean(downloadUrl) && generatedFor === signature;
+  const sameVoice = engine === "server" ? serverA === serverB : Boolean(voiceA && voiceA === voiceB);
+
   return (
     <Stack spacing={2} sx={{ p: { xs: 2, sm: 3 }, border: 1, borderColor: "divider", borderRadius: 2 }}>
       <Typography component="h2" variant="h5">Preview a two-voice dialogue</Typography>
       <Typography variant="body2" color="text.secondary">
-        Each line plays in order with the browser voice assigned to its speaker. These are system voices, not recorded extension voices. This preview does not create a downloadable audio file.
+        Each line plays in order with the voice assigned to its speaker. The recommended Microsoft neural voices are generated by Microsoft’s Augloop speech service and can be downloaded as one MP3. Browser voices remain available. Neither option is a recorded extension voice.
       </Typography>
-      <Stack direction={{ xs: "column", sm: "row" }} spacing={2}>
-        {voiceSelect("Speaker A voice", voiceA, setVoiceA)}
-        {voiceSelect("Speaker B voice", voiceB, setVoiceB)}
-      </Stack>
-      {voiceA && voiceA === voiceB && <Alert severity="info">Both speakers use the same voice. Choose a different voice for Speaker B to hear the change.</Alert>}
+      <FormControl fullWidth size="small">
+        <InputLabel id="dialogue-engine">Speech engine</InputLabel>
+        <Select
+          labelId="dialogue-engine"
+          label="Speech engine"
+          value={engine}
+          onChange={(event) => {
+            stop();
+            setEngine(event.target.value as "server" | "browser");
+          }}
+        >
+          <MenuItem value="server">Microsoft neural voices · Online server voices (recommended)</MenuItem>
+          <MenuItem value="browser">Browser voices · Device or online system voices</MenuItem>
+        </Select>
+      </FormControl>
+      {engine === "server" && (
+        <>
+          <FormControlLabel
+            control={<Checkbox checked={consent} onChange={(event) => setConsent(event.target.checked)} />}
+            label={
+              <Typography variant="body2">
+                I agree to send the dialogue lines I play or download to Microsoft’s speech service to generate audio. <MuiLink href="/privacy-policy">Privacy policy</MuiLink>
+              </Typography>
+            }
+          />
+          <Stack direction={{ xs: "column", sm: "row" }} spacing={2}>
+            {serverVoiceSelect("Speaker A voice", serverA, setServerA)}
+            {serverVoiceSelect("Speaker B voice", serverB, setServerB)}
+          </Stack>
+        </>
+      )}
+      {engine === "browser" && (
+        <Stack direction={{ xs: "column", sm: "row" }} spacing={2}>
+          {browserVoiceSelect("Speaker A voice", voiceA, setVoiceA)}
+          {browserVoiceSelect("Speaker B voice", voiceB, setVoiceB)}
+        </Stack>
+      )}
+      {sameVoice && <Alert severity="info">Both speakers use the same voice. Choose a different voice for Speaker B to hear the change.</Alert>}
       {lines.map((line, index) => (
         <Stack key={index} direction={{ xs: "column", sm: "row" }} spacing={1} sx={{ p: 1, borderRadius: 1, bgcolor: current === index ? "action.selected" : "transparent" }}>
           <FormControl size="small" sx={{ minWidth: 130 }}>
@@ -155,14 +336,63 @@ export default function Dialogue() {
       ))}
       <Button variant="outlined" sx={{ alignSelf: "flex-start" }} disabled={lines.length >= 12} onClick={() => setLines([...lines, { speaker: lines.length % 2 ? "B" : "A", text: "" }])}>Add line</Button>
       <Typography variant="caption">Speed: {rate.toFixed(1)}x</Typography>
-      <Slider aria-label="Playback speed" min={0.5} max={2} step={0.1} value={rate} onChange={(_, value) => setRate(value as number)} />
-      <Stack direction="row" spacing={1}>
-        <Button variant="contained" onClick={play}>{playing ? "Restart dialogue" : "Play dialogue"}</Button>
-        <Button variant="outlined" onClick={stop} disabled={!playing}>Stop</Button>
+      <Slider
+        aria-label="Playback speed"
+        min={0.5}
+        max={2}
+        step={0.1}
+        value={rate}
+        onChange={(_, value) => {
+          setRate(value as number);
+          if (audio.current) audio.current.playbackRate = value as number;
+        }}
+      />
+      <Stack direction="row" spacing={1} flexWrap="wrap" useFlexGap>
+        <Button
+          variant="contained"
+          disabled={generating}
+          onClick={() => {
+            if (engine === "browser") playBrowser();
+            else if (downloadCurrent && !playing) replayGenerated();
+            else void playServer();
+          }}
+        >
+          {generating ? "Generating dialogue…" : playing ? "Restart dialogue" : "Play dialogue"}
+        </Button>
+        {engine === "server" && playing && (
+          <Button variant="outlined" onClick={() => audio.current?.pause()}>Pause</Button>
+        )}
+        <Button variant="outlined" onClick={stop} disabled={!playing && !generating}>Stop</Button>
+        {engine === "server" && (
+          <Button
+            variant="outlined"
+            component="a"
+            href={downloadCurrent ? downloadUrl : undefined}
+            download="voice-dialogue.mp3"
+            disabled={!downloadCurrent}
+          >
+            Download dialogue MP3
+          </Button>
+        )}
       </Stack>
+      {generating && current >= 0 && <Typography role="status" variant="body2">Generating line {current + 1}…</Typography>}
+      {downloadCurrent && <Typography role="status" variant="caption">Dialogue MP3 ready · {downloadSize.toLocaleString()} bytes · audio/mpeg</Typography>}
+      {downloadUrl && !downloadCurrent && <Typography variant="caption">The dialogue changed. Play it again to generate updated audio.</Typography>}
+      {engine === "browser" && <Typography variant="caption">Browser voice playback does not create a downloadable audio file.</Typography>}
       {error && <Alert severity="warning">{error}</Alert>}
+      <audio
+        ref={audio}
+        preload="none"
+        style={{ display: "none" }}
+        onPlay={() => {
+          setPlaying(true);
+          trackTool({ name: "tool_play_success", engine: "server" });
+        }}
+        onPause={() => setPlaying(false)}
+        onEnded={() => setPlaying(false)}
+      />
       <Typography variant="body2">
-        To save audio from an extension, see <Link href="/gpt-reader">ChatGPT Reader</Link>. Compare recordings on <Link href="/compare-voices">the voice comparison page</Link>.
+        Download other passages on the <Link href="/text-to-mp3">text to MP3 page</Link>. To save audio from an extension, see <Link href="/gpt-reader">ChatGPT Reader</Link>. Compare recordings on <Link href="/compare-voices">the voice comparison page</Link>.
       </Typography>
     </Stack>
   );

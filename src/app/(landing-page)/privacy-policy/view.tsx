@@ -102,6 +102,15 @@ export default function PrivacyPolicyPage() {
           purpose of providing the feature you requested and is subject to the
           third-party platform&apos;s own terms and privacy practices.
         </Typography>
+        <Typography sx={{ mt: 2 }}>
+          On this website, the recommended Microsoft neural voice sends the text you
+          choose to generate to Microsoft&apos;s Augloop speech service, only after
+          you agree to that processing. The generated audio is returned to your
+          browser for playback and download. This website does not store the text
+          or generated audio. Choose a browser voice marked Device if you want
+          playback to stay on your device. Browser voices marked Online may also
+          send text to a speech service.
+        </Typography>
         <Typography sx={{ mt: 2, mb: 1 }}>
           <strong>4.4 Limited operational data</strong>
         </Typography>

@@ -1,8 +1,9 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useId, useRef, useState } from "react";
 import { Alert, Button, FormControl, InputLabel, MenuItem, Select, Slider, Stack, Typography } from "@mui/material";
 import { trackTool } from "@/app/analytics";
+import ServerVoiceControls, { useServerVoice } from "@/components/free-tts/server-voice";
 
 type VoiceOption = { id: string; name: string; lang: string; local: boolean };
 
@@ -116,10 +117,52 @@ export default function SpeechControls({
   speech,
   text,
   label = "Play",
+  filename = "speech.mp3",
 }: {
   speech: ReturnType<typeof useDeviceSpeech>;
   text: string;
   label?: string;
+  filename?: string;
+}) {
+  const [engine, setEngine] = useState<"server" | "browser">("server");
+  const engineLabel = useId();
+  const stopDevice = useCallback(() => speech.stop(), [speech]);
+  const server = useServerVoice(stopDevice);
+  const stopServer = server.stop;
+  useEffect(() => {
+    stopServer();
+  }, [text, stopServer]);
+  return (
+    <Stack spacing={1.5}>
+      <FormControl fullWidth size="small">
+        <InputLabel id={engineLabel}>Speech engine</InputLabel>
+        <Select
+          labelId={engineLabel}
+          label="Speech engine"
+          value={engine}
+          onChange={(event) => {
+            speech.stop();
+            server.stop();
+            setEngine(event.target.value as "server" | "browser");
+          }}
+        >
+          <MenuItem value="server">Microsoft neural voice · Online server voice (recommended)</MenuItem>
+          <MenuItem value="browser">Browser voice · Device or online system voice</MenuItem>
+        </Select>
+      </FormControl>
+      {engine === "server" ? <ServerVoiceControls server={server} text={text} filename={filename} /> : <BrowserControls speech={speech} text={text} label={label} />}
+    </Stack>
+  );
+}
+
+function BrowserControls({
+  speech,
+  text,
+  label,
+}: {
+  speech: ReturnType<typeof useDeviceSpeech>;
+  text: string;
+  label: string;
 }) {
   return (
     <Stack spacing={1.5}>

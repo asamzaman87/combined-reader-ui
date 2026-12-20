@@ -6,6 +6,7 @@ export const GROWTH_LINKS = [
   { href: "/free-text-to-speech", label: "Free text to speech" },
   { href: "/compare-voices", label: "Compare voices" },
   { href: "/pdf-reader-aloud", label: "PDF reader aloud" },
+  { href: "/text-to-mp3", label: "Text to MP3" },
   { href: "/epub-reader-aloud", label: "EPUB reader aloud" },
   { href: "/text-to-audiobook", label: "Text to audiobook" },
   { href: "/voice-dialogue", label: "Two-voice dialogue" },

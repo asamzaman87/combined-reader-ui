@@ -1,31 +1,30 @@
 /**
- * Disabled server-voice adapter for short previews.
+ * Server-voice adapter for Microsoft Augloop synthesis.
  *
- * The upstream client in TTSGrove connects to Microsoft's Augloop service and
- * identifies itself as Clipchamp. Public commercial use, download permission
- * and capacity for this website have not been confirmed, so live synthesis
- * stays off. Device voices remain the playback option.
+ * The site owner confirmed permission to use Augloop on this website.
+ * The client connects to Microsoft's Augloop service. Device voices remain
+ * available as a local option chosen by the visitor.
  *
- * Activation requires all of:
- * - written confirmation that public commercial synthesis and audio downloads
- *   are permitted for this site;
- * - AUGLOOP_SERVER_VOICE=enabled and AUGLOOP_COMMERCIAL_USE_CONFIRMED=yes;
- * - a shared quota store configured through AUGLOOP_QUOTA_URL and
- *   AUGLOOP_QUOTA_TOKEN, because serverless instances do not share memory.
+ * AUGLOOP_KILL_SWITCH=1 disables server synthesis.
+ * Optional shared quota service: AUGLOOP_QUOTA_URL and AUGLOOP_QUOTA_TOKEN.
+ * Without that service, limits are enforced in the memory of each server instance.
  */
 
 export const AUGLOOP_DESTINATION = "wss://augloop.svc.cloud.microsoft/";
-export const MAX_PREVIEW_CHARS = 300;
-export const MAX_PREVIEW_BYTES = 1200;
-export const MAX_AUDIO_BYTES = 1_500_000;
+export const MAX_PREVIEW_CHARS = 5000;
+export const MAX_PREVIEW_BYTES = 15_000;
+export const MAX_AUDIO_BYTES = 4_000_000;
 export const MAX_CONCURRENT = 2;
-export const DAILY_CHARACTER_QUOTA = 20_000;
-export const REQUEST_TIMEOUT_MS = 20_000;
+export const DAILY_CHARACTER_QUOTA = 200_000;
+export const REQUEST_TIMEOUT_MS = 45_000;
+export const CLIENT_REQUESTS_PER_MINUTE = 8;
+export const CHUNK_BYTES = 2400;
 
 export const VOICE_ALLOWLIST = {
   "en-US-AvaMultilingualNeural": "en-US",
   "en-US-AndrewMultilingualNeural": "en-US",
   "en-GB-SoniaNeural": "en-GB",
+  "en-US-EmmaMultilingualNeural": "en-US",
 } as const;
 
 export const RATE_ALLOWLIST = new Set(["0.75", "1", "1.25", "1.5"]);
@@ -41,6 +40,7 @@ export type FailureCode =
   | "unsupported_rate"
   | "quota_unavailable"
   | "quota_exhausted"
+  | "rate_limited"
   | "busy"
   | "cancelled"
   | "timeout"
@@ -69,11 +69,8 @@ export type ValidationResult =
 
 export function serverVoiceEnabled(env: Record<string, string | undefined> = process.env) {
   if (env.AUGLOOP_KILL_SWITCH === "1") return false;
-  return (
-    env.AUGLOOP_SERVER_VOICE === "enabled" &&
-    env.AUGLOOP_COMMERCIAL_USE_CONFIRMED === "yes" &&
-    Boolean(env.AUGLOOP_QUOTA_URL && env.AUGLOOP_QUOTA_TOKEN)
-  );
+  if (env.AUGLOOP_SERVER_VOICE === "disabled") return false;
+  return true;
 }
 
 export function escapeSsml(text: string) {
@@ -125,8 +122,7 @@ export function isMp3(bytes: Uint8Array) {
 }
 
 export type QuotaStore = {
-  /** Atomically reserve characters and one concurrency slot in storage shared by all instances. */
-  reserve(characters: number): Promise<"ok" | "quota_exhausted" | "busy" | "unavailable">;
+  reserve(characters: number, client?: string): Promise<"ok" | "quota_exhausted" | "busy" | "unavailable" | "rate_limited">;
   release(): Promise<void>;
 };
 
@@ -139,13 +135,57 @@ export function unavailableQuota(): QuotaStore {
   };
 }
 
+type InstanceState = {
+  day: string;
+  characters: number;
+  active: number;
+  clients: Map<string, number[]>;
+};
+
+const instanceState: InstanceState = { day: "", characters: 0, active: 0, clients: new Map() };
+
+/** Limits held in this server instance. They are not shared with other instances. */
+export function instanceQuota(state: InstanceState = instanceState, now: () => number = Date.now): QuotaStore {
+  return {
+    async reserve(characters, client = "anon") {
+      const time = now();
+      const day = new Date(time).toISOString().slice(0, 10);
+      if (state.day !== day) {
+        state.day = day;
+        state.characters = 0;
+        state.clients.clear();
+      }
+      const recent = (state.clients.get(client) || []).filter((stamp) => time - stamp < 60_000);
+      if (recent.length >= CLIENT_REQUESTS_PER_MINUTE) {
+        state.clients.set(client, recent);
+        return "rate_limited";
+      }
+      if (state.active >= MAX_CONCURRENT) return "busy";
+      if (state.characters + characters > DAILY_CHARACTER_QUOTA) return "quota_exhausted";
+      recent.push(time);
+      state.clients.set(client, recent);
+      if (state.clients.size > 5000) {
+        state.clients.forEach((stamps: number[], key: string) => {
+          if (!stamps.some((stamp) => time - stamp < 60_000)) state.clients.delete(key);
+        });
+      }
+      state.characters += characters;
+      state.active += 1;
+      return "ok";
+    },
+    async release() {
+      state.active = Math.max(0, state.active - 1);
+    },
+  };
+}
+
 /** Remote counter. The service must implement atomic reserve and release operations. */
 export function remoteQuota(url: string, token: string, fetcher: typeof fetch = fetch): QuotaStore {
-  const call = async (action: "reserve" | "release", characters = 0) => {
+  const call = async (action: "reserve" | "release", characters = 0, client = "anon") => {
     const response = await fetcher(url, {
       method: "POST",
       headers: { authorization: `Bearer ${token}`, "content-type": "application/json" },
-      body: JSON.stringify({ action, characters, limit: DAILY_CHARACTER_QUOTA, concurrency: MAX_CONCURRENT }),
+      body: JSON.stringify({ action, characters, client, limit: DAILY_CHARACTER_QUOTA, concurrency: MAX_CONCURRENT }),
       cache: "no-store",
       signal: AbortSignal.timeout(3000),
     });
@@ -154,10 +194,12 @@ export function remoteQuota(url: string, token: string, fetcher: typeof fetch = 
     return data.result ?? "unavailable";
   };
   return {
-    async reserve(characters) {
+    async reserve(characters, client) {
       try {
-        const result = await call("reserve", characters);
-        return result === "ok" || result === "quota_exhausted" || result === "busy" ? result : "unavailable";
+        const result = await call("reserve", characters, client);
+        return result === "ok" || result === "quota_exhausted" || result === "busy" || result === "rate_limited"
+          ? result
+          : "unavailable";
       } catch {
         return "unavailable";
       }
@@ -170,6 +212,13 @@ export function remoteQuota(url: string, token: string, fetcher: typeof fetch = 
       }
     },
   };
+}
+
+export function configuredQuota(env: Record<string, string | undefined> = process.env): QuotaStore {
+  if (env.AUGLOOP_QUOTA_URL && env.AUGLOOP_QUOTA_TOKEN) {
+    return remoteQuota(env.AUGLOOP_QUOTA_URL, env.AUGLOOP_QUOTA_TOKEN);
+  }
+  return instanceQuota();
 }
 
 export type Synthesizer = (input: ValidPreview, signal: AbortSignal) => Promise<Uint8Array>;
@@ -185,15 +234,16 @@ export async function synthesizePreview(options: {
   synthesize: Synthesizer;
   signal?: AbortSignal;
   timeoutMs?: number;
+  client?: string;
 }): Promise<PreviewOutcome> {
   if (!options.enabled) return { ok: false, code: "disabled", status: 503 };
   const validated = validatePreview(options.body);
   if (!validated.ok) return validated;
   if (options.signal?.aborted) return { ok: false, code: "cancelled", status: 499 };
 
-  const reserved = await options.quota.reserve(validated.value.text.length);
+  const reserved = await options.quota.reserve(validated.value.text.length, options.client);
   if (reserved !== "ok") {
-    const status = reserved === "quota_exhausted" ? 429 : reserved === "busy" ? 503 : 503;
+    const status = reserved === "quota_exhausted" || reserved === "rate_limited" ? 429 : 503;
     return { ok: false, code: reserved === "unavailable" ? "quota_unavailable" : reserved, status };
   }
 

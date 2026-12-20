@@ -14,7 +14,7 @@ export default function CodeExample({ source }: { source: string }) {
   return (
     <Stack spacing={2}>
       <Typography variant="body2" color="text.secondary">
-        The text below starts with the fenced code block removed. It uses a browser voice so you can check the prose before moving it to an extension.
+        The text below starts with the fenced code block removed. Listen with the recommended Microsoft neural voice or a browser voice so you can check the prose before moving it to an extension.
       </Typography>
       <TextField label="Text prepared for listening" multiline minRows={4} value={text} onChange={(event) => setText(event.target.value)} />
       <Button variant="outlined" sx={{ alignSelf: "flex-start" }} onClick={() => setText(omitCode(source))}>Remove code blocks again</Button>

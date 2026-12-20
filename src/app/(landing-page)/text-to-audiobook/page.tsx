@@ -7,7 +7,7 @@ import Audiobook from "@/components/documents/audiobook";
 export const metadata = pageMetadata(
   "/text-to-audiobook",
   "Text to Audiobook Free: Turn Chapters into Audio | AI Readers",
-  "Split text into chapters, listen with browser voices and optionally remember your chapter in this browser. See the limits on saving audio files.",
+  "Split text into chapters, listen with Microsoft neural voices or browser voices, download a chapter as MP3, and optionally remember your chapter in this browser.",
 );
 
 export default function AudiobookPage() {

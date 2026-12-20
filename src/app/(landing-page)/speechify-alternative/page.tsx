@@ -49,7 +49,7 @@ export default function SpeechifyAlternativePage() {
             <li>Compare provider recordings: use <Link href="/compare-voices">voice comparison</Link>.</li>
           </ul>
         </Typography>
-        <Typography>The browser player does not sync a library across devices and does not download audio. Extensions have their own free tiers and paid features. If cross-device library sync is important, Speechify’s published subscription includes it.</Typography>
+        <Typography>The online player does not sync a library across devices. Its Microsoft neural voice can generate an MP3 that you can download on the <Link href="/text-to-mp3">text to MP3 page</Link>. Extensions have their own free tiers and paid features. If cross-device library sync is important, Speechify’s published subscription includes it.</Typography>
       </Section>
     </GrowthPage>
   );

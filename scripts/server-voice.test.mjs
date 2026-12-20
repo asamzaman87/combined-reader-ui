@@ -40,8 +40,9 @@ let result = await adapter.synthesizePreview({ body: request, enabled: false, qu
 assert.equal(result.code, "disabled");
 assert.equal(calls, 0);
 
-assert.equal(adapter.serverVoiceEnabled({}), false);
-assert.equal(adapter.serverVoiceEnabled({ AUGLOOP_SERVER_VOICE: "enabled" }), false);
+assert.equal(adapter.serverVoiceEnabled({}), true);
+assert.equal(adapter.serverVoiceEnabled({ AUGLOOP_SERVER_VOICE: "disabled" }), false);
+assert.equal(adapter.serverVoiceEnabled({ AUGLOOP_KILL_SWITCH: "1" }), false);
 assert.equal(adapter.serverVoiceEnabled({
   AUGLOOP_SERVER_VOICE: "enabled",
   AUGLOOP_COMMERCIAL_USE_CONFIRMED: "yes",
@@ -53,8 +54,8 @@ assert.equal(adapter.serverVoiceEnabled({
 const cases = [
   [{ ...request, consent: false }, "consent_required"],
   [{ ...request, text: "   " }, "empty_text"],
-  [{ ...request, text: "a".repeat(301) }, "text_too_long"],
-  [{ ...request, text: "界".repeat(300) + "界" }, "text_too_long"],
+  [{ ...request, text: "a".repeat(5001) }, "text_too_long"],
+  [{ ...request, text: "界".repeat(5000) + "界" }, "text_too_long"],
   [{ ...request, voice: "unknown" }, "unsupported_voice"],
   [{ ...request, locale: "fr-FR" }, "unsupported_locale"],
   [{ ...request, rate: "9" }, "unsupported_rate"],
@@ -134,3 +135,20 @@ assert.equal(concurrent.filter((item) => item.ok).length, 2);
 assert.equal(concurrent.filter((item) => item.code === "busy").length, 1);
 
 console.log("server voice adapter fixture tests passed");
+
+const localQuota = adapter.instanceQuota({ day: "", characters: 0, active: 0, clients: new Map() });
+assert.equal(await localQuota.reserve(10, "client-a"), "ok");
+assert.equal(await localQuota.reserve(10, "client-b"), "ok");
+assert.equal(await localQuota.reserve(10, "client-c"), "busy");
+await localQuota.release();
+assert.equal(await localQuota.reserve(10, "client-c"), "ok");
+for (let i = 0; i < adapter.CLIENT_REQUESTS_PER_MINUTE - 1; i += 1) {
+  await localQuota.release();
+  await localQuota.reserve(1, "client-a");
+}
+await localQuota.release();
+assert.equal(await localQuota.reserve(1, "client-a"), "rate_limited");
+const exhausted = adapter.instanceQuota({ day: new Date().toISOString().slice(0, 10), characters: adapter.DAILY_CHARACTER_QUOTA, active: 0, clients: new Map() });
+assert.equal(await exhausted.reserve(1, "fresh"), "quota_exhausted");
+assert.equal(adapter.configuredQuota({}).reserve instanceof Function, true);
+console.log("server voice quota tests passed");
