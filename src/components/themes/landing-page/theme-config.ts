@@ -326,7 +326,7 @@ export const getLandingPageTheme = (mode: PaletteMode): ThemeOptions => {
                   size: "small",
                 },
                 style: {
-                  height: "2rem", // 32px
+                  minHeight: "2rem", // 32px
                   padding: "0 0.5rem",
                 },
               },
@@ -335,7 +335,7 @@ export const getLandingPageTheme = (mode: PaletteMode): ThemeOptions => {
                   size: "medium",
                 },
                 style: {
-                  height: "2.5rem", // 40px
+                  minHeight: "2.5rem", // 40px
                 },
               },
               {
