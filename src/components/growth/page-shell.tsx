@@ -79,6 +79,10 @@ export const NAV_GROUPS: { label: string; links: { href: string; label: string }
       { href: "/claude-vs-chatgpt-read-aloud", label: "Claude vs ChatGPT" },
       { href: "/naturalreader-alternative", label: "NaturalReader alternative" },
       { href: "/speechify-alternative", label: "Speechify alternative" },
+      { href: "/alternatives", label: "Text to speech alternatives" },
+      { href: "/blog", label: "Blog" },
+      { href: "/help", label: "Help" },
+      { href: "/install", label: "Install a reader extension" },
     ],
   },
 ];

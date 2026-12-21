@@ -1,0 +1,1 @@
+export { translatedProps, translatedProps as translateProps, translateText, translateChildren, localizeHref, languageAlternates, currentLocale, localeActive, prepareLocale, loadDictionary, availableLocales } from "./translate-server";

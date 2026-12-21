@@ -1,7 +1,13 @@
 import Analytics from "./analytics";
 import { ThemeContextProvider } from "@/components/context/theme-context";
 import { Inter } from "next/font/google";
+import { headers } from "next/headers";
+import LanguageSwitcher from "@/components/i18n/language-switcher-server";
+import AlternateLinks from "@/components/i18n/alternate-links";
+import { isLocale, LOCALE_TAGS } from "@/lib/i18n/locales";
 import "./globals.css";
+import "./languages.css";
+import { AppRouterCacheProvider } from "@mui/material-nextjs/v14-appRouter";
 
 export const metadata = {
   metadataBase: new URL("https://www.ai-readers.com"),
@@ -16,10 +22,20 @@ export default async function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const requested = headers().get("x-reader-locale") || "en";
+  const locale = isLocale(requested) ? requested : "en";
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang={LOCALE_TAGS[locale]} dir={locale === "ar" ? "rtl" : "ltr"} suppressHydrationWarning>
+      <head>
+        <AlternateLinks />
+      </head>
       <body suppressHydrationWarning className={inter.className}>
-        <ThemeContextProvider>{children}</ThemeContextProvider>
+        <AppRouterCacheProvider>
+          <ThemeContextProvider>
+          <LanguageSwitcher />
+          {children}
+          </ThemeContextProvider>
+        </AppRouterCacheProvider>
         <Analytics />
       </body>
     </html>

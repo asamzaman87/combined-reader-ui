@@ -302,8 +302,8 @@ export default function ListeningTest({
                     {match && gains[option.key] < 0.999 ? ` · playback volume reduced to ${Math.round(gains[option.key] * 100)}% to match loudness` : ""}
                     {stale ? " · The text changed. Generate again to update this audio." : ""}
                   </Typography>
-                  <Typography variant="caption" color="text.secondary" component="p" dir={direction} lang={lang}>
-                    Transcript: {clip.text}
+                  <Typography variant="caption" color="text.secondary" component="p">
+                    Transcript: <span dir={direction} lang={lang}>{clip.text}</span>
                   </Typography>
                 </>
               ) : (

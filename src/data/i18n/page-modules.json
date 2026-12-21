@@ -1,0 +1,932 @@
+{
+ "/": {
+  "module": "app/(landing-page)/page.tsx",
+  "params": {}
+ },
+ "/free-text-to-speech": {
+  "module": "app/(landing-page)/free-text-to-speech/page.tsx",
+  "params": {}
+ },
+ "/terms-of-use": {
+  "module": "app/(landing-page)/terms-of-use/page.tsx",
+  "params": {}
+ },
+ "/privacy-policy": {
+  "module": "app/(landing-page)/privacy-policy/page.tsx",
+  "params": {}
+ },
+ "/gpt-reader": {
+  "module": "app/(landing-page)/[slug]/page.tsx",
+  "params": {
+   "slug": "gpt-reader"
+  }
+ },
+ "/google-reader": {
+  "module": "app/(landing-page)/[slug]/page.tsx",
+  "params": {
+   "slug": "google-reader"
+  }
+ },
+ "/gemini-reader": {
+  "module": "app/(landing-page)/[slug]/page.tsx",
+  "params": {
+   "slug": "gemini-reader"
+  }
+ },
+ "/claude-reader": {
+  "module": "app/(landing-page)/[slug]/page.tsx",
+  "params": {
+   "slug": "claude-reader"
+  }
+ },
+ "/grok-reader": {
+  "module": "app/(landing-page)/[slug]/page.tsx",
+  "params": {
+   "slug": "grok-reader"
+  }
+ },
+ "/qwen-reader": {
+  "module": "app/(landing-page)/[slug]/page.tsx",
+  "params": {
+   "slug": "qwen-reader"
+  }
+ },
+ "/pi-reader": {
+  "module": "app/(landing-page)/[slug]/page.tsx",
+  "params": {
+   "slug": "pi-reader"
+  }
+ },
+ "/mistral-reader": {
+  "module": "app/(landing-page)/[slug]/page.tsx",
+  "params": {
+   "slug": "mistral-reader"
+  }
+ },
+ "/clipchamp-reader": {
+  "module": "app/(landing-page)/[slug]/page.tsx",
+  "params": {
+   "slug": "clipchamp-reader"
+  }
+ },
+ "/chatgpt-text-to-speech": {
+  "module": "app/(landing-page)/[slug]/page.tsx",
+  "params": {
+   "slug": "chatgpt-text-to-speech"
+  }
+ },
+ "/claude-text-to-speech": {
+  "module": "app/(landing-page)/[slug]/page.tsx",
+  "params": {
+   "slug": "claude-text-to-speech"
+  }
+ },
+ "/gemini-text-to-speech": {
+  "module": "app/(landing-page)/[slug]/page.tsx",
+  "params": {
+   "slug": "gemini-text-to-speech"
+  }
+ },
+ "/google-text-to-speech": {
+  "module": "app/(landing-page)/[slug]/page.tsx",
+  "params": {
+   "slug": "google-text-to-speech"
+  }
+ },
+ "/grok-text-to-speech": {
+  "module": "app/(landing-page)/[slug]/page.tsx",
+  "params": {
+   "slug": "grok-text-to-speech"
+  }
+ },
+ "/qwen-text-to-speech": {
+  "module": "app/(landing-page)/[slug]/page.tsx",
+  "params": {
+   "slug": "qwen-text-to-speech"
+  }
+ },
+ "/pi-text-to-speech": {
+  "module": "app/(landing-page)/[slug]/page.tsx",
+  "params": {
+   "slug": "pi-text-to-speech"
+  }
+ },
+ "/mistral-text-to-speech": {
+  "module": "app/(landing-page)/[slug]/page.tsx",
+  "params": {
+   "slug": "mistral-text-to-speech"
+  }
+ },
+ "/clipchamp-text-to-speech": {
+  "module": "app/(landing-page)/[slug]/page.tsx",
+  "params": {
+   "slug": "clipchamp-text-to-speech"
+  }
+ },
+ "/compare-voices": {
+  "module": "app/(landing-page)/compare-voices/page.tsx",
+  "params": {}
+ },
+ "/chatgpt-vs-gemini-text-to-speech": {
+  "module": "app/(landing-page)/chatgpt-vs-gemini-text-to-speech/page.tsx",
+  "params": {}
+ },
+ "/pdf-reader-aloud": {
+  "module": "app/(landing-page)/pdf-reader-aloud/page.tsx",
+  "params": {}
+ },
+ "/text-to-mp3": {
+  "module": "app/(landing-page)/text-to-mp3/page.tsx",
+  "params": {}
+ },
+ "/text-to-audiobook": {
+  "module": "app/(landing-page)/text-to-audiobook/page.tsx",
+  "params": {}
+ },
+ "/epub-reader-aloud": {
+  "module": "app/(landing-page)/epub-reader-aloud/page.tsx",
+  "params": {}
+ },
+ "/claude-vs-chatgpt-read-aloud": {
+  "module": "app/(landing-page)/claude-vs-chatgpt-read-aloud/page.tsx",
+  "params": {}
+ },
+ "/naturalreader-alternative": {
+  "module": "app/(landing-page)/naturalreader-alternative/page.tsx",
+  "params": {}
+ },
+ "/speechify-alternative": {
+  "module": "app/(landing-page)/speechify-alternative/page.tsx",
+  "params": {}
+ },
+ "/voice-dialogue": {
+  "module": "app/(landing-page)/voice-dialogue/page.tsx",
+  "params": {}
+ },
+ "/languages": {
+  "module": "app/(landing-page)/languages/page.tsx",
+  "params": {}
+ },
+ "/voices": {
+  "module": "app/(landing-page)/voices/page.tsx",
+  "params": {}
+ },
+ "/voice-over-generator": {
+  "module": "app/(landing-page)/voice-over-generator/page.tsx",
+  "params": {}
+ },
+ "/voicemail-greeting-generator": {
+  "module": "app/(landing-page)/voicemail-greeting-generator/page.tsx",
+  "params": {}
+ },
+ "/word-reader-aloud": {
+  "module": "app/(landing-page)/word-reader-aloud/page.tsx",
+  "params": {}
+ },
+ "/youtube-voice-over": {
+  "module": "app/(landing-page)/youtube-voice-over/page.tsx",
+  "params": {}
+ },
+ "/language/afrikaans": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "afrikaans"
+  }
+ },
+ "/language/albanian": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "albanian"
+  }
+ },
+ "/language/amharic": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "amharic"
+  }
+ },
+ "/language/arabic": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "arabic"
+  }
+ },
+ "/language/azerbaijani": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "azerbaijani"
+  }
+ },
+ "/language/bengali": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "bengali"
+  }
+ },
+ "/language/bosnian": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "bosnian"
+  }
+ },
+ "/language/bulgarian": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "bulgarian"
+  }
+ },
+ "/language/burmese": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "burmese"
+  }
+ },
+ "/language/cantonese": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "cantonese"
+  }
+ },
+ "/language/catalan": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "catalan"
+  }
+ },
+ "/language/croatian": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "croatian"
+  }
+ },
+ "/language/czech": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "czech"
+  }
+ },
+ "/language/danish": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "danish"
+  }
+ },
+ "/language/dutch": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "dutch"
+  }
+ },
+ "/language/english": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "english"
+  }
+ },
+ "/language/estonian": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "estonian"
+  }
+ },
+ "/language/filipino": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "filipino"
+  }
+ },
+ "/language/finnish": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "finnish"
+  }
+ },
+ "/language/french": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "french"
+  }
+ },
+ "/language/galician": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "galician"
+  }
+ },
+ "/language/georgian": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "georgian"
+  }
+ },
+ "/language/german": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "german"
+  }
+ },
+ "/language/greek": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "greek"
+  }
+ },
+ "/language/gujarati": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "gujarati"
+  }
+ },
+ "/language/hebrew": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "hebrew"
+  }
+ },
+ "/language/hindi": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "hindi"
+  }
+ },
+ "/language/hungarian": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "hungarian"
+  }
+ },
+ "/language/icelandic": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "icelandic"
+  }
+ },
+ "/language/indonesian": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "indonesian"
+  }
+ },
+ "/language/irish": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "irish"
+  }
+ },
+ "/language/italian": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "italian"
+  }
+ },
+ "/language/japanese": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "japanese"
+  }
+ },
+ "/language/javanese": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "javanese"
+  }
+ },
+ "/language/kannada": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "kannada"
+  }
+ },
+ "/language/kazakh": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "kazakh"
+  }
+ },
+ "/language/khmer": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "khmer"
+  }
+ },
+ "/language/korean": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "korean"
+  }
+ },
+ "/language/lao": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "lao"
+  }
+ },
+ "/language/latvian": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "latvian"
+  }
+ },
+ "/language/lithuanian": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "lithuanian"
+  }
+ },
+ "/language/macedonian": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "macedonian"
+  }
+ },
+ "/language/malay": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "malay"
+  }
+ },
+ "/language/malayalam": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "malayalam"
+  }
+ },
+ "/language/maltese": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "maltese"
+  }
+ },
+ "/language/chinese": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "chinese"
+  }
+ },
+ "/language/marathi": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "marathi"
+  }
+ },
+ "/language/mongolian": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "mongolian"
+  }
+ },
+ "/language/nepali": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "nepali"
+  }
+ },
+ "/language/norwegian": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "norwegian"
+  }
+ },
+ "/language/pashto": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "pashto"
+  }
+ },
+ "/language/persian": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "persian"
+  }
+ },
+ "/language/polish": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "polish"
+  }
+ },
+ "/language/portuguese": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "portuguese"
+  }
+ },
+ "/language/romanian": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "romanian"
+  }
+ },
+ "/language/russian": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "russian"
+  }
+ },
+ "/language/serbian": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "serbian"
+  }
+ },
+ "/language/sinhala": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "sinhala"
+  }
+ },
+ "/language/slovak": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "slovak"
+  }
+ },
+ "/language/slovenian": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "slovenian"
+  }
+ },
+ "/language/somali": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "somali"
+  }
+ },
+ "/language/spanish": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "spanish"
+  }
+ },
+ "/language/sundanese": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "sundanese"
+  }
+ },
+ "/language/swahili": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "swahili"
+  }
+ },
+ "/language/swedish": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "swedish"
+  }
+ },
+ "/language/tamil": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "tamil"
+  }
+ },
+ "/language/telugu": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "telugu"
+  }
+ },
+ "/language/thai": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "thai"
+  }
+ },
+ "/language/turkish": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "turkish"
+  }
+ },
+ "/language/ukrainian": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "ukrainian"
+  }
+ },
+ "/language/urdu": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "urdu"
+  }
+ },
+ "/language/uzbek": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "uzbek"
+  }
+ },
+ "/language/vietnamese": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "vietnamese"
+  }
+ },
+ "/language/welsh": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "welsh"
+  }
+ },
+ "/language/zulu": {
+  "module": "app/(landing-page)/language/[slug]/page.tsx",
+  "params": {
+   "slug": "zulu"
+  }
+ },
+ "/voices/american": {
+  "module": "app/(landing-page)/voices/[slug]/page.tsx",
+  "params": {
+   "slug": "american"
+  }
+ },
+ "/voices/announcer": {
+  "module": "app/(landing-page)/voices/[slug]/page.tsx",
+  "params": {
+   "slug": "announcer"
+  }
+ },
+ "/voices/australian": {
+  "module": "app/(landing-page)/voices/[slug]/page.tsx",
+  "params": {
+   "slug": "australian"
+  }
+ },
+ "/voices/british": {
+  "module": "app/(landing-page)/voices/[slug]/page.tsx",
+  "params": {
+   "slug": "british"
+  }
+ },
+ "/voices/calm": {
+  "module": "app/(landing-page)/voices/[slug]/page.tsx",
+  "params": {
+   "slug": "calm"
+  }
+ },
+ "/voices/character": {
+  "module": "app/(landing-page)/voices/[slug]/page.tsx",
+  "params": {
+   "slug": "character"
+  }
+ },
+ "/voices/deep": {
+  "module": "app/(landing-page)/voices/[slug]/page.tsx",
+  "params": {
+   "slug": "deep"
+  }
+ },
+ "/voices/female": {
+  "module": "app/(landing-page)/voices/[slug]/page.tsx",
+  "params": {
+   "slug": "female"
+  }
+ },
+ "/voices/indian-english": {
+  "module": "app/(landing-page)/voices/[slug]/page.tsx",
+  "params": {
+   "slug": "indian-english"
+  }
+ },
+ "/voices/male": {
+  "module": "app/(landing-page)/voices/[slug]/page.tsx",
+  "params": {
+   "slug": "male"
+  }
+ },
+ "/voices/narrator": {
+  "module": "app/(landing-page)/voices/[slug]/page.tsx",
+  "params": {
+   "slug": "narrator"
+  }
+ },
+ "/voices/scary": {
+  "module": "app/(landing-page)/voices/[slug]/page.tsx",
+  "params": {
+   "slug": "scary"
+  }
+ },
+ "/alternatives": {
+  "module": "app/(landing-page)/alternatives/page.tsx",
+  "params": {}
+ },
+ "/blog": {
+  "module": "app/(landing-page)/blog/page.tsx",
+  "params": {}
+ },
+ "/blog/how-to-convert-text-to-speech": {
+  "module": "app/(landing-page)/blog/how-to-convert-text-to-speech/page.tsx",
+  "params": {}
+ },
+ "/blog/how-to-read-pdf-aloud": {
+  "module": "app/(landing-page)/blog/how-to-read-pdf-aloud/page.tsx",
+  "params": {}
+ },
+ "/blog/text-to-speech-for-students": {
+  "module": "app/(landing-page)/blog/text-to-speech-for-students/page.tsx",
+  "params": {}
+ },
+ "/elevenlabs-alternative": {
+  "module": "app/(landing-page)/elevenlabs-alternative/page.tsx",
+  "params": {}
+ },
+ "/help": {
+  "module": "app/(landing-page)/help/page.tsx",
+  "params": {}
+ },
+ "/help/text-to-speech-not-working": {
+  "module": "app/(landing-page)/help/text-to-speech-not-working/page.tsx",
+  "params": {}
+ },
+ "/install": {
+  "module": "app/(landing-page)/install/page.tsx",
+  "params": {}
+ },
+ "/luvvoice-alternative": {
+  "module": "app/(landing-page)/luvvoice-alternative/page.tsx",
+  "params": {}
+ },
+ "/murf-alternative": {
+  "module": "app/(landing-page)/murf-alternative/page.tsx",
+  "params": {}
+ },
+ "/read-aloud-alternative": {
+  "module": "app/(landing-page)/read-aloud-alternative/page.tsx",
+  "params": {}
+ },
+ "/read-webpages-aloud": {
+  "module": "app/(landing-page)/read-webpages-aloud/page.tsx",
+  "params": {}
+ },
+ "/text-to-speech-chrome-extensions": {
+  "module": "app/(landing-page)/text-to-speech-chrome-extensions/page.tsx",
+  "params": {}
+ },
+ "/ttsmaker-alternative": {
+  "module": "app/(landing-page)/ttsmaker-alternative/page.tsx",
+  "params": {}
+ },
+ "/ttsreader-alternative": {
+  "module": "app/(landing-page)/ttsreader-alternative/page.tsx",
+  "params": {}
+ },
+ "/blog/text-to-speech-on-iphone": {
+  "module": "app/(landing-page)/blog/text-to-speech-on-iphone/page.tsx",
+  "params": {}
+ },
+ "/blog/text-to-speech-on-android": {
+  "module": "app/(landing-page)/blog/text-to-speech-on-android/page.tsx",
+  "params": {}
+ },
+ "/blog/read-aloud-on-mac": {
+  "module": "app/(landing-page)/blog/read-aloud-on-mac/page.tsx",
+  "params": {}
+ },
+ "/blog/edge-read-aloud-vs-extensions": {
+  "module": "app/(landing-page)/blog/edge-read-aloud-vs-extensions/page.tsx",
+  "params": {}
+ },
+ "/blog/chrome-vs-firefox-for-reading": {
+  "module": "app/(landing-page)/blog/chrome-vs-firefox-for-reading/page.tsx",
+  "params": {}
+ },
+ "/blog/local-vs-cloud-voices": {
+  "module": "app/(landing-page)/blog/local-vs-cloud-voices/page.tsx",
+  "params": {}
+ },
+ "/blog/install-system-voices": {
+  "module": "app/(landing-page)/blog/install-system-voices/page.tsx",
+  "params": {}
+ },
+ "/blog/listen-to-long-text": {
+  "module": "app/(landing-page)/blog/listen-to-long-text/page.tsx",
+  "params": {}
+ },
+ "/blog/reading-speed-calculator": {
+  "module": "app/(landing-page)/blog/reading-speed-calculator/page.tsx",
+  "params": {}
+ },
+ "/blog/text-to-speech-pronunciation": {
+  "module": "app/(landing-page)/blog/text-to-speech-pronunciation/page.tsx",
+  "params": {}
+ },
+ "/blog/numbers-dates-and-currency": {
+  "module": "app/(landing-page)/blog/numbers-dates-and-currency/page.tsx",
+  "params": {}
+ },
+ "/blog/bilingual-text-to-speech": {
+  "module": "app/(landing-page)/blog/bilingual-text-to-speech/page.tsx",
+  "params": {}
+ },
+ "/blog/spanish-accents-for-listening": {
+  "module": "app/(landing-page)/blog/spanish-accents-for-listening/page.tsx",
+  "params": {}
+ },
+ "/blog/english-listening-shadowing": {
+  "module": "app/(landing-page)/blog/english-listening-shadowing/page.tsx",
+  "params": {}
+ },
+ "/blog/listen-and-read-with-dyslexia": {
+  "module": "app/(landing-page)/blog/listen-and-read-with-dyslexia/page.tsx",
+  "params": {}
+ },
+ "/blog/proofread-by-listening": {
+  "module": "app/(landing-page)/blog/proofread-by-listening/page.tsx",
+  "params": {}
+ },
+ "/blog/read-research-papers-aloud": {
+  "module": "app/(landing-page)/blog/read-research-papers-aloud/page.tsx",
+  "params": {}
+ },
+ "/blog/listen-to-powerpoint-notes": {
+  "module": "app/(landing-page)/blog/listen-to-powerpoint-notes/page.tsx",
+  "params": {}
+ },
+ "/blog/listen-to-google-docs": {
+  "module": "app/(landing-page)/blog/listen-to-google-docs/page.tsx",
+  "params": {}
+ },
+ "/blog/epub-vs-pdf-for-listening": {
+  "module": "app/(landing-page)/blog/epub-vs-pdf-for-listening/page.tsx",
+  "params": {}
+ },
+ "/blog/find-public-domain-ebooks": {
+  "module": "app/(landing-page)/blog/find-public-domain-ebooks/page.tsx",
+  "params": {}
+ },
+ "/blog/audiobook-chapter-order": {
+  "module": "app/(landing-page)/blog/audiobook-chapter-order/page.tsx",
+  "params": {}
+ },
+ "/blog/mp3-file-size-calculator": {
+  "module": "app/(landing-page)/blog/mp3-file-size-calculator/page.tsx",
+  "params": {}
+ },
+ "/blog/mp3-vs-wav-for-voiceovers": {
+  "module": "app/(landing-page)/blog/mp3-vs-wav-for-voiceovers/page.tsx",
+  "params": {}
+ },
+ "/blog/add-narration-to-capcut": {
+  "module": "app/(landing-page)/blog/add-narration-to-capcut/page.tsx",
+  "params": {}
+ },
+ "/blog/add-voiceover-to-canva": {
+  "module": "app/(landing-page)/blog/add-voiceover-to-canva/page.tsx",
+  "params": {}
+ },
+ "/blog/voiceover-script-length": {
+  "module": "app/(landing-page)/blog/voiceover-script-length/page.tsx",
+  "params": {}
+ },
+ "/blog/make-an-elearning-voiceover": {
+  "module": "app/(landing-page)/blog/make-an-elearning-voiceover/page.tsx",
+  "params": {}
+ },
+ "/blog/podcast-intro-script": {
+  "module": "app/(landing-page)/blog/podcast-intro-script/page.tsx",
+  "params": {}
+ },
+ "/blog/two-voice-language-lessons": {
+  "module": "app/(landing-page)/blog/two-voice-language-lessons/page.tsx",
+  "params": {}
+ },
+ "/blog/full-cast-audiobook-planning": {
+  "module": "app/(landing-page)/blog/full-cast-audiobook-planning/page.tsx",
+  "params": {}
+ },
+ "/blog/business-phone-menu-scripts": {
+  "module": "app/(landing-page)/blog/business-phone-menu-scripts/page.tsx",
+  "params": {}
+ },
+ "/blog/voiceover-usage-rights": {
+  "module": "app/(landing-page)/blog/voiceover-usage-rights/page.tsx",
+  "params": {}
+ },
+ "/blog/compare-ai-voices-fairly": {
+  "module": "app/(landing-page)/blog/compare-ai-voices-fairly/page.tsx",
+  "params": {}
+ },
+ "/blog/natural-vs-expressive-voices": {
+  "module": "app/(landing-page)/blog/natural-vs-expressive-voices/page.tsx",
+  "params": {}
+ },
+ "/blog/choose-a-voice-for-bedtime-stories": {
+  "module": "app/(landing-page)/blog/choose-a-voice-for-bedtime-stories/page.tsx",
+  "params": {}
+ },
+ "/blog/screen-reader-vs-text-to-speech": {
+  "module": "app/(landing-page)/blog/screen-reader-vs-text-to-speech/page.tsx",
+  "params": {}
+ },
+ "/blog/text-to-speech-without-an-account": {
+  "module": "app/(landing-page)/blog/text-to-speech-without-an-account/page.tsx",
+  "params": {}
+ },
+ "/blog/free-tts-download-limits": {
+  "module": "app/(landing-page)/blog/free-tts-download-limits/page.tsx",
+  "params": {}
+ }
+}

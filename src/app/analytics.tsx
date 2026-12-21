@@ -269,7 +269,7 @@ export default function Analytics() {
     if (![domain, "www." + domain].includes(location.hostname)) return;
     // Retain earlier refusals. Never upgrade a visitor to cookie-based measurement.
     if (privacySignal() || optedOut()) return;
-    const sensitive = /^\/(appsumo|uninstall|uninstall-feedback|contact|feedback)(\/|$)/.test(path);
+    const sensitive = /^\/(?:(?:ar|de|es|fr|hi|id|it|ja|ko|nl|pt-br|ru|th|tr|vi|zh-cn|zh-tw)\/)?(appsumo|uninstall|uninstall-feedback|contact|feedback)(\/|$)/.test(path);
     Reflect.set(window, "ga-disable-" + id, sensitive);
     if (sensitive) return;
     enabled = true;

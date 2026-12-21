@@ -265,6 +265,8 @@ export async function synthesizePreview(options: {
   options.signal?.addEventListener("abort", abort, { once: true });
   const timer = setTimeout(() => controller.abort(), options.timeoutMs ?? REQUEST_TIMEOUT_MS);
   try {
+    // The caller can cancel while the quota reservation is pending.
+    if (options.signal?.aborted) return { ok: false, code: "cancelled", status: 499 };
     const audio = await Promise.race([
       options.synthesize(validated.value, controller.signal),
       new Promise<never>((_, reject) => {

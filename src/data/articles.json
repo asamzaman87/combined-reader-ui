@@ -1,0 +1,1416 @@
+[
+  {
+    "slug": "text-to-speech-on-iphone",
+    "path": "/blog/text-to-speech-on-iphone",
+    "group": "Devices and browsers",
+    "title": "How to use text to speech on an iPhone",
+    "description": "You can listen to text on an iPhone with Safari’s Speak Selection, or by opening the web player in Safari and playing text you paste there. Speak Selection reads text that is already on the screen. The web player lets you choose a Microsoft neural voice and download the result as MP3.",
+    "answer": "You can listen to text on an iPhone with Safari’s Speak Selection, or by opening the web player in Safari and playing text you paste there. Speak Selection reads text that is already on the screen. The web player lets you choose a Microsoft neural voice and download the result as MP3.",
+    "exampleTitle": "Exercise: listen to a short notice",
+    "example": "Paste this notice into the web player: “The community garden opens at nine on Saturday. Bring gloves and a water bottle. The tool shed closes at noon.” Play it once at normal speed, then again more slowly if a detail is hard to catch.",
+    "steps": [
+      "Open Settings, then Accessibility, then Spoken Content, and turn on Speak Selection if you want to hear selected text in Safari.",
+      "Select a sentence on a web page and choose Speak from the selection menu.",
+      "For a voice choice and an MP3 download, open the free text to speech page in Safari and paste the notice.",
+      "Choose a voice, generate the audio, and use the audio controls to play it.",
+      "Download the MP3 if you want to keep the file, then find it in the Files app."
+    ],
+    "failure": "The Speak option does not appear after selecting text.",
+    "fix": "Check that Speak Selection is enabled in Spoken Content. If the page blocks text selection, copy the passage into the web player instead.",
+    "partner": {
+      "href": "/free-text-to-speech",
+      "label": "Open the free text to speech player"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/text-to-speech-on-android",
+        "label": "How to use text to speech on Android and save the audio"
+      },
+      {
+        "href": "/blog/read-aloud-on-mac",
+        "label": "How to read an article aloud on a Mac"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "text-to-speech-on-android",
+    "path": "/blog/text-to-speech-on-android",
+    "group": "Devices and browsers",
+    "title": "How to use text to speech on Android and save the audio",
+    "description": "On Android, you can use the speech features included with the device, such as Select to Speak where it is available, or open the text to MP3 page in a mobile browser to generate audio from pasted text. A generated MP3 can be saved to the device and opened from the Files app.",
+    "answer": "On Android, you can use the speech features included with the device, such as Select to Speak where it is available, or open the text to MP3 page in a mobile browser to generate audio from pasted text. A generated MP3 can be saved to the device and opened from the Files app.",
+    "exampleTitle": "Exercise: save a reminder",
+    "example": "Use this reminder: “Collect the parcel from the front desk before five o’clock. Ask for the package addressed to the second-floor office.” Generate it, download the MP3, and play the saved file once from Files to confirm it opens.",
+    "steps": [
+      "Open the text to MP3 page in Chrome on Android.",
+      "Paste the reminder into the text box.",
+      "Choose a voice and generate the audio.",
+      "Play the audio before downloading it.",
+      "Download the MP3 and open the Downloads folder in Files.",
+      "Play the downloaded file to confirm that the saved copy contains the reminder."
+    ],
+    "failure": "The downloaded file is hard to find, or it opens in an app that does not play it.",
+    "fix": "Look in Downloads in the Files app and check that the filename ends in .mp3. If the browser asked where to save it, use the location you selected. Try another audio player if the first app cannot open MP3 files.",
+    "partner": {
+      "href": "/text-to-mp3",
+      "label": "Convert text to an MP3 file"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/text-to-speech-on-iphone",
+        "label": "How to use text to speech on an iPhone"
+      },
+      {
+        "href": "/blog/mp3-file-size-calculator",
+        "label": "MP3 file size calculator for narration"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "read-aloud-on-mac",
+    "path": "/blog/read-aloud-on-mac",
+    "group": "Devices and browsers",
+    "title": "How to read an article aloud on a Mac",
+    "description": "On a Mac, Spoken Content can read selected text with a system voice. A web reader is useful when you want to select only the article body, choose another voice, or save audio. Compare both on the same article and keep the method that reads the text you intended.",
+    "answer": "On a Mac, Spoken Content can read selected text with a system voice. A web reader is useful when you want to select only the article body, choose another voice, or save audio. Compare both on the same article and keep the method that reads the text you intended.",
+    "exampleTitle": "Exercise: compare the same paragraph",
+    "example": "Open an article and select this kind of paragraph: “The ferry timetable changes in winter. The first departure moves from seven to half past seven, and the last boat leaves before sunset.” Listen with the Mac’s spoken content, then paste the same paragraph into a web reader.",
+    "steps": [
+      "Select the paragraph in the article.",
+      "Use the macOS Speak Selection shortcut or the speech option in the context menu, if Spoken Content is enabled.",
+      "Note whether menus, captions or unrelated text were included.",
+      "Paste only the paragraph into the web page reader or free text to speech tool.",
+      "Compare the wording that each method reads, then choose a voice for longer listening."
+    ],
+    "failure": "Playback includes the navigation menu or stops after one sentence.",
+    "fix": "Select only the article text before starting playback. If selection is unreliable, copy the article body into a text box and play that copy.",
+    "partner": {
+      "href": "/read-webpages-aloud",
+      "label": "Read a web page aloud"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/edge-read-aloud-vs-extensions",
+        "label": "When Microsoft Edge Read aloud is enough for a PDF"
+      },
+      {
+        "href": "/blog/install-system-voices",
+        "label": "How to install a missing system voice on Windows or macOS"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "edge-read-aloud-vs-extensions",
+    "path": "/blog/edge-read-aloud-vs-extensions",
+    "group": "Devices and browsers",
+    "title": "When Microsoft Edge Read aloud is enough for a PDF",
+    "description": "Microsoft Edge includes Read aloud for many web pages and PDFs. It can be enough when you want to listen to a PDF that contains selectable text and you do not need to save the audio or move the text into another tool. Use a PDF reader extension or a separate tool when the document needs a different workflow, such as copying selected text or downloading speech.",
+    "answer": "Microsoft Edge includes Read aloud for many web pages and PDFs. It can be enough when you want to listen to a PDF that contains selectable text and you do not need to save the audio or move the text into another tool. Use a PDF reader extension or a separate tool when the document needs a different workflow, such as copying selected text or downloading speech.",
+    "exampleTitle": "Exercise: check one PDF page",
+    "example": "Open a one-page PDF with a heading, two paragraphs and a footer. Start Edge Read aloud and listen for the heading, both paragraphs and the footer. Write down any part that is skipped or read in an unexpected order.",
+    "steps": [
+      "Open the PDF in Microsoft Edge.",
+      "Start Read aloud from the PDF toolbar or the browser menu.",
+      "Listen to the order of headings, paragraphs, columns and page numbers.",
+      "If you need only one section, check whether you can start from selected text.",
+      "If the PDF is scanned and has no selectable text, use a tool that can recognize text, or copy recognized text into a speech tool."
+    ],
+    "failure": "Read aloud skips a page or reads columns in the wrong order.",
+    "fix": "Try selecting the paragraph you need. For a scanned page, check whether the text can be selected. If it cannot, the page may contain an image of text and need text recognition before it can be read.",
+    "partner": {
+      "href": "/pdf-reader-aloud",
+      "label": "Read a PDF aloud"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/read-aloud-on-mac",
+        "label": "How to read an article aloud on a Mac"
+      },
+      {
+        "href": "/blog/epub-vs-pdf-for-listening",
+        "label": "EPUB or PDF for listening: reading order and navigation"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "chrome-vs-firefox-for-reading",
+    "path": "/blog/chrome-vs-firefox-for-reading",
+    "group": "Devices and browsers",
+    "title": "Chrome or Firefox for reading aloud with extensions",
+    "description": "Choose the browser by checking whether the reader extension you want is offered for it, and whether the voices available in that browser suit the text. Chrome and Firefox can both use browser extensions, but an extension’s store listing and available features can differ between browsers. Device voices can also differ by operating system.",
+    "answer": "Choose the browser by checking whether the reader extension you want is offered for it, and whether the voices available in that browser suit the text. Chrome and Firefox can both use browser extensions, but an extension’s store listing and available features can differ between browsers. Device voices can also differ by operating system.",
+    "exampleTitle": "Exercise: compare one extension listing",
+    "example": "Pick one reader from the extension comparison. Open its installation options and note which browsers are listed. Then paste the same two sentences into the reader in each browser you use: “The workshop starts at ten. Please bring the printed handout.” Compare whether the controls and voice choices match what you need.",
+    "steps": [
+      "Choose the reading task: a web page, a PDF, or pasted text.",
+      "Open the comparison of text to speech Chrome extensions and filter by that task.",
+      "Check the store links for Chrome, Firefox or Edge on the installation page.",
+      "Install only the extension intended for the browser you are using.",
+      "Play the same passage and compare the voice list and playback controls."
+    ],
+    "failure": "An extension installed in one browser does not appear in another browser.",
+    "fix": "Extensions are installed separately in each browser. Open the installation page from the browser where you want to use the reader, and follow the store link for that browser.",
+    "partner": {
+      "href": "/text-to-speech-chrome-extensions",
+      "label": "Compare text to speech extensions"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/text-to-speech-without-an-account",
+        "label": "Can I use text to speech without an account?"
+      },
+      {
+        "href": "/blog/edge-read-aloud-vs-extensions",
+        "label": "When Microsoft Edge Read aloud is enough for a PDF"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "local-vs-cloud-voices",
+    "path": "/blog/local-vs-cloud-voices",
+    "group": "Voices and pronunciation",
+    "title": "Local voices and cloud voices: where does the text go?",
+    "description": "A local voice runs on your device and uses the speech engine installed there. A cloud voice sends the text to an online speech service to create audio. Choose a local voice when you want playback without sending the text to an online speech service, and choose an online voice when you want one of the voices offered by that service. Check the privacy information for the tool you use.",
+    "answer": "A local voice runs on your device and uses the speech engine installed there. A cloud voice sends the text to an online speech service to create audio. Choose a local voice when you want playback without sending the text to an online speech service, and choose an online voice when you want one of the voices offered by that service. Check the privacy information for the tool you use.",
+    "exampleTitle": "Exercise: identify the voice source",
+    "example": "Read this sentence with a device voice, then generate it with an online Microsoft voice on the free text to speech page: “The archive closes at four on Friday, and requests submitted later are handled on Monday.” Note which option required a generation request.",
+    "steps": [
+      "Check whether the voice is described as a device or system voice.",
+      "Check whether online generation asks you to generate audio before playback.",
+      "Use a device voice for text you prefer to keep on the device, if a suitable voice is installed.",
+      "Use online generation when you choose a Microsoft neural voice offered by the web tool.",
+      "Read the privacy policy for details about how the service handles submitted text."
+    ],
+    "failure": "A device voice list does not include the language you need.",
+    "fix": "Install the language voice in the operating system if it is available, or use an online voice for that language. The two sources have different voice lists.",
+    "partner": {
+      "href": "/free-text-to-speech",
+      "label": "Try voices in the free text to speech tool"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/install-system-voices",
+        "label": "How to install a missing system voice on Windows or macOS"
+      },
+      {
+        "href": "/blog/text-to-speech-without-an-account",
+        "label": "Can I use text to speech without an account?"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "install-system-voices",
+    "path": "/blog/install-system-voices",
+    "group": "Voices and pronunciation",
+    "title": "How to install a missing system voice on Windows or macOS",
+    "description": "If a browser or reader cannot find a voice for your language, check the speech or language settings of the operating system and add a voice there when one is offered. Restart the browser after installing a voice so it can refresh the list. The names and locations of these settings depend on the operating system version.",
+    "answer": "If a browser or reader cannot find a voice for your language, check the speech or language settings of the operating system and add a voice there when one is offered. Restart the browser after installing a voice so it can refresh the list. The names and locations of these settings depend on the operating system version.",
+    "exampleTitle": "Exercise: check the voice list before and after",
+    "example": "Before changing settings, open a speech tool and write down the voices it lists for the language. After adding a system voice, reopen the browser and compare the list. Test it with: “Please confirm the appointment for Tuesday at eleven.”",
+    "steps": [
+      "On Windows, open the speech settings and look for options to add voices or language features.",
+      "On macOS, open Accessibility settings, then Spoken Content, and look at the system voice options.",
+      "Download a voice for the language if the system offers one.",
+      "Close and reopen the browser.",
+      "Return to the speech tool and select the new voice if it appears."
+    ],
+    "failure": "The new voice still does not appear in the browser.",
+    "fix": "Confirm that the voice finished downloading, restart the browser, and check that the voice belongs to the language of the text. Some web tools use online voices and do not list system voices.",
+    "partner": {
+      "href": "/help/text-to-speech-not-working",
+      "label": "Troubleshoot text to speech"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/local-vs-cloud-voices",
+        "label": "Local voices and cloud voices: where does the text go?"
+      },
+      {
+        "href": "/blog/bilingual-text-to-speech",
+        "label": "How to make bilingual text to speech with separate voice blocks"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "listen-to-long-text",
+    "path": "/blog/listen-to-long-text",
+    "group": "Documents and study",
+    "title": "How to listen to long text without losing your place",
+    "description": "Divide long text at sentence or paragraph boundaries, listen to one part at a time, and keep a short note of the last sentence you finished. Splitting at a boundary avoids cutting a word or sentence in half when a tool limits the amount of text in one request.",
+    "answer": "Divide long text at sentence or paragraph boundaries, listen to one part at a time, and keep a short note of the last sentence you finished. Splitting at a boundary avoids cutting a word or sentence in half when a tool limits the amount of text in one request.",
+    "exampleTitle": "Exercise: split a passage and mark a resume point",
+    "example": "Take three paragraphs about a museum visit. End the first part after a complete sentence, such as “The map room is on the first floor.” Write that sentence in a note labelled “resume after”. Start the next part with the following sentence.",
+    "steps": [
+      "Copy the long text into an editor.",
+      "Check the character limit shown by the speech tool.",
+      "Split the text before that limit, at the end of a sentence or paragraph.",
+      "Generate and listen to the first part.",
+      "Record the final sentence as your resume point.",
+      "Continue with the next part, and keep the parts in numbered order if you download them."
+    ],
+    "failure": "A part ends in the middle of a sentence, or playback resumes at the wrong place.",
+    "fix": "Move the split back to the previous sentence boundary. Use the resume note to find the next sentence, and number downloaded files so their order stays clear.",
+    "partner": {
+      "href": "/text-to-audiobook",
+      "label": "Turn long text into an audiobook"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/audiobook-chapter-order",
+        "label": "How to number audiobook chapters and organize a playlist"
+      },
+      {
+        "href": "/blog/reading-speed-calculator",
+        "label": "Reading speed calculator for listening time"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "reading-speed-calculator",
+    "path": "/blog/reading-speed-calculator",
+    "group": "Documents and study",
+    "title": "Reading speed calculator for listening time",
+    "description": "Estimate listening time by dividing the number of words by the speaking rate in words per minute, then adjust for playback speed. At 150 words per minute, 1,500 words take about 10 minutes at normal speed. At 1.5× speed, the same estimate is about 6 minutes and 40 seconds. These are estimates; pauses and pronunciation change the actual duration.",
+    "answer": "Estimate listening time by dividing the number of words by the speaking rate in words per minute, then adjust for playback speed. At 150 words per minute, 1,500 words take about 10 minutes at normal speed. At 1.5× speed, the same estimate is about 6 minutes and 40 seconds. These are estimates; pauses and pronunciation change the actual duration.",
+    "exampleTitle": "Exercise: estimate a chapter",
+    "example": "Count the words in a chapter. If it has 3,000 words and you assume 150 words per minute, the estimate is 20 minutes at 1×. Enter the same values in the calculator below and compare the result at 0.75× and 1.25×.",
+    "steps": [
+      "Count the words in the text.",
+      "Enter the word count and an assumed speaking rate.",
+      "Choose the playback speed.",
+      "Read the estimated duration.",
+      "Generate a short sample at that speed and compare its duration with your estimate if you need a closer figure."
+    ],
+    "failure": "The estimate differs from the generated audio.",
+    "fix": "The speaking rate is an assumption. Voices, punctuation and pauses change duration. Use a measured sample from the chosen voice to adjust the words-per-minute value.",
+    "partner": {
+      "href": "/text-to-audiobook",
+      "label": "Plan audio for a long text"
+    },
+    "tool": "speed",
+    "related": [
+      {
+        "href": "/blog/listen-to-long-text",
+        "label": "How to listen to long text without losing your place"
+      },
+      {
+        "href": "/blog/voiceover-script-length",
+        "label": "How long should a voiceover script be for 15, 30 or 60 seconds?"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "text-to-speech-pronunciation",
+    "path": "/blog/text-to-speech-pronunciation",
+    "group": "Voices and pronunciation",
+    "title": "How to fix pronunciation of names and acronyms in text to speech",
+    "description": "When a name or acronym is spoken differently from what you intend, change the spelling in a copy of the text so it suggests the intended sound, or write an acronym as separate letters or as the words it represents. Keep the original spelling in the source document and use the edited copy for audio.",
+    "answer": "When a name or acronym is spoken differently from what you intend, change the spelling in a copy of the text so it suggests the intended sound, or write an acronym as separate letters or as the words it represents. Keep the original spelling in the source document and use the edited copy for audio.",
+    "exampleTitle": "Exercise: build a pronunciation list",
+    "example": "Start with “Dr. Nguyen will present the API results for Q3.” Decide whether API should be spoken as letters and whether Q3 should be “quarter three”. Add each change to the editable list below, then apply the replacements to a copy of the sentence.",
+    "steps": [
+      "List the names and acronyms that need checking.",
+      "Write the spoken form you want beside each original form.",
+      "Replace those forms in a copy of the text.",
+      "Generate audio from the edited copy.",
+      "Listen and revise the spoken spelling if it still differs from the intended pronunciation."
+    ],
+    "failure": "A replacement changes a word that should stay unchanged.",
+    "fix": "Match whole words when replacing text, and review the edited copy before generating audio. Keep the original document so you can restore its spelling.",
+    "partner": {
+      "href": "/voices",
+      "label": "Browse the voice library"
+    },
+    "tool": "pronunciation",
+    "related": [
+      {
+        "href": "/blog/numbers-dates-and-currency",
+        "label": "How to write numbers, dates and currency for clear speech"
+      },
+      {
+        "href": "/blog/compare-ai-voices-fairly",
+        "label": "How to compare AI voices fairly"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "numbers-dates-and-currency",
+    "path": "/blog/numbers-dates-and-currency",
+    "group": "Voices and pronunciation",
+    "title": "How to write numbers, dates and currency for clear speech",
+    "description": "Write numbers, dates and amounts in the form you want spoken when digits could be read in more than one way. For example, 03/04 can mean different dates, while “April 3” names the month. “$12.50” can be rewritten as “twelve dollars and fifty cents” if you want that wording.",
+    "answer": "Write numbers, dates and amounts in the form you want spoken when digits could be read in more than one way. For example, 03/04 can mean different dates, while “April 3” names the month. “$12.50” can be rewritten as “twelve dollars and fifty cents” if you want that wording.",
+    "exampleTitle": "Exercise: rewrite an invoice line",
+    "example": "Original: “Invoice 204 is due on 03/04. The balance is $12.50, payable by 16:00.” Rewrite: “Invoice two hundred four is due on April 3. The balance is twelve dollars and fifty cents, payable by four in the afternoon.” Listen to both versions.",
+    "steps": [
+      "Find dates, times, identifiers and currency amounts.",
+      "Decide how each one should be spoken.",
+      "Write ambiguous forms in words in a copy of the text.",
+      "Keep identifiers as digits if you want them read digit by digit, and check the result.",
+      "Generate both versions and compare them."
+    ],
+    "failure": "The rewritten amount changes the meaning.",
+    "fix": "Check the currency and decimal value against the original. “$12.50” is twelve dollars and fifty cents, not twelve dollars and five cents.",
+    "partner": {
+      "href": "/free-text-to-speech",
+      "label": "Listen to both versions"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/text-to-speech-pronunciation",
+        "label": "How to fix pronunciation of names and acronyms in text to speech"
+      },
+      {
+        "href": "/blog/mp3-vs-wav-for-voiceovers",
+        "label": "MP3 or WAV for a voiceover"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "bilingual-text-to-speech",
+    "path": "/blog/bilingual-text-to-speech",
+    "group": "Voices and pronunciation",
+    "title": "How to make bilingual text to speech with separate voice blocks",
+    "description": "Split a two-language lesson into blocks, and assign each block a voice for its language. Generate the blocks separately so each passage uses the voice intended for that language, then arrange the audio in lesson order.",
+    "answer": "Split a two-language lesson into blocks, and assign each block a voice for its language. Generate the blocks separately so each passage uses the voice intended for that language, then arrange the audio in lesson order.",
+    "exampleTitle": "Exercise: separate an English and Spanish exchange",
+    "example": "English block: “How do you say ‘the station is nearby’?” Spanish block: “La estación está cerca.” English block: “Repeat the sentence after the pause.” Put each block in its own text field or generation request.",
+    "steps": [
+      "Mark where the language changes.",
+      "Copy each language into a separate block.",
+      "Choose an English voice for English blocks and a Spanish voice for Spanish blocks.",
+      "Generate each block.",
+      "Play the files in the order of the lesson and check the transitions."
+    ],
+    "failure": "One voice reads both languages, and the second language sounds unclear.",
+    "fix": "Separate the languages into different blocks and select a voice for each language. If a sentence mixes languages, decide which voice should read the mixed words or rewrite the sentence.",
+    "partner": {
+      "href": "/languages",
+      "label": "Choose a language and voice"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/spanish-accents-for-listening",
+        "label": "Mexican and European Spanish voices for listening practice"
+      },
+      {
+        "href": "/blog/two-voice-language-lessons",
+        "label": "How to build a two-voice language lesson"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "spanish-accents-for-listening",
+    "path": "/blog/spanish-accents-for-listening",
+    "group": "Voices and pronunciation",
+    "title": "Mexican and European Spanish voices for listening practice",
+    "description": "To compare Mexican and European Spanish for listening, play the same Spanish passage with a voice from Mexico and a voice from Spain. Keeping the text unchanged lets you focus on the voices. Choose the accent that matches the listening practice you want.",
+    "answer": "To compare Mexican and European Spanish for listening, play the same Spanish passage with a voice from Mexico and a voice from Spain. Keeping the text unchanged lets you focus on the voices. Choose the accent that matches the listening practice you want.",
+    "exampleTitle": "Exercise: compare the same travel sentence",
+    "example": "Use: “Mañana vamos a la estación a las ocho y compramos dos billetes para Sevilla.” Listen with a Spanish (Mexico) voice and a Spanish (Spain) voice. Note differences you hear in rhythm or individual sounds, without assuming that one is more correct.",
+    "steps": [
+      "Open the Spanish language page.",
+      "Load the same sentence for each voice.",
+      "Choose a voice labelled Spanish (Mexico).",
+      "Choose a voice labelled Spanish (Spain).",
+      "Play both readings at the same speed and compare them."
+    ],
+    "failure": "The comparison uses different sentences, so the difference is hard to attribute to the voice.",
+    "fix": "Use identical text and the same playback speed for both voices. Change only the voice.",
+    "partner": {
+      "href": "/language/spanish",
+      "label": "Listen to Spanish voices"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/bilingual-text-to-speech",
+        "label": "How to make bilingual text to speech with separate voice blocks"
+      },
+      {
+        "href": "/blog/english-listening-shadowing",
+        "label": "How to practise English listening by shadowing a short passage"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "english-listening-shadowing",
+    "path": "/blog/english-listening-shadowing",
+    "group": "Documents and study",
+    "title": "How to practise English listening by shadowing a short passage",
+    "description": "Shadowing means listening to a short passage and repeating it aloud while it plays, or immediately after each phrase. Start with a few sentences, use a slower speed if needed, and repeat the passage until you can follow its rhythm.",
+    "answer": "Shadowing means listening to a short passage and repeating it aloud while it plays, or immediately after each phrase. Start with a few sentences, use a slower speed if needed, and repeat the passage until you can follow its rhythm.",
+    "exampleTitle": "Exercise: shadow a short news-style passage",
+    "example": "Use this original passage: “The city library will stay open until eight on Thursday. Visitors can return books at the front desk. A new reading room opens next month on the ground floor.” Play one sentence, repeat it, then try speaking along with the next playback.",
+    "steps": [
+      "Paste the passage into the English language player.",
+      "Choose a voice and start at a comfortable speed.",
+      "Listen to the first sentence without speaking.",
+      "Play it again and repeat the words aloud.",
+      "Continue sentence by sentence, then shadow the full passage.",
+      "Use the repeat or replay controls to practise difficult phrases."
+    ],
+    "failure": "The passage is too fast to repeat.",
+    "fix": "Reduce the playback speed or shorten the passage to one sentence. Increase the speed only after you can follow the words.",
+    "partner": {
+      "href": "/language/english",
+      "label": "Practise with English voices"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/spanish-accents-for-listening",
+        "label": "Mexican and European Spanish voices for listening practice"
+      },
+      {
+        "href": "/blog/listen-and-read-with-dyslexia",
+        "label": "Listening and reading together: adjustments for dyslexia"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "listen-and-read-with-dyslexia",
+    "path": "/blog/listen-and-read-with-dyslexia",
+    "group": "Documents and study",
+    "title": "Listening and reading together: adjustments for dyslexia",
+    "description": "Reading along while listening can help some readers follow text. Adjust the line length, playback pace and repetition to suit the reader. Preferences differ, so try a short passage and change one setting at a time. Text to speech is a reading aid and does not replace individual advice from a teacher or specialist.",
+    "answer": "Reading along while listening can help some readers follow text. Adjust the line length, playback pace and repetition to suit the reader. Preferences differ, so try a short passage and change one setting at a time. Text to speech is a reading aid and does not replace individual advice from a teacher or specialist.",
+    "exampleTitle": "Exercise: adjust a paragraph",
+    "example": "Copy a paragraph into a document and make the lines shorter by narrowing the text area. Play it at normal speed while following the words. If it moves too quickly, lower the speed. Repeat one sentence that was difficult to follow.",
+    "steps": [
+      "Choose a short paragraph with clear sentences.",
+      "Display it with comfortable line length and spacing.",
+      "Play the audio while following the text.",
+      "Adjust the speed if the pace is difficult.",
+      "Repeat a sentence or paragraph when needed.",
+      "Keep the settings that make the passage easier to follow."
+    ],
+    "failure": "The audio and the visible text do not match.",
+    "fix": "Check that the selected text is the same passage shown on screen. Remove menus or footnotes from the selection if they are being read between sentences.",
+    "partner": {
+      "href": "/read-webpages-aloud",
+      "label": "Listen to a web page while reading"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/english-listening-shadowing",
+        "label": "How to practise English listening by shadowing a short passage"
+      },
+      {
+        "href": "/blog/proofread-by-listening",
+        "label": "How to proofread a document by listening to it"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "proofread-by-listening",
+    "path": "/blog/proofread-by-listening",
+    "group": "Documents and study",
+    "title": "How to proofread a document by listening to it",
+    "description": "Listen to a document after reading it on screen to catch missing words, repeated words and awkward sentences. Follow the text while the audio plays, and mark each place where the spoken sentence differs from what you meant to write.",
+    "answer": "Listen to a document after reading it on screen to catch missing words, repeated words and awkward sentences. Follow the text while the audio plays, and mark each place where the spoken sentence differs from what you meant to write.",
+    "exampleTitle": "Exercise: find the missing word",
+    "example": "Read this draft: “Please send the revised agenda to the committee before Friday meeting.” Listen to it. The phrase “before Friday meeting” is missing “the”. Correct it to “before the Friday meeting” and listen again.",
+    "steps": [
+      "Open the document in a reader that can read Word documents or pasted text.",
+      "Play one section at a time.",
+      "Follow the written words as you listen.",
+      "Mark missing, repeated or misplaced words.",
+      "Correct the document and listen to the changed sentences again."
+    ],
+    "failure": "Listening skips a heading or reads a comment that is not part of the final text.",
+    "fix": "Check which content is selected for playback. Include headings if you want to proofread them, and exclude comments if they should not be part of the document.",
+    "partner": {
+      "href": "/word-reader-aloud",
+      "label": "Read a Word document aloud"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/listen-to-google-docs",
+        "label": "How to listen to Google Docs and keep the headings"
+      },
+      {
+        "href": "/blog/read-research-papers-aloud",
+        "label": "How to read a research paper aloud without losing the structure"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "read-research-papers-aloud",
+    "path": "/blog/read-research-papers-aloud",
+    "group": "Documents and study",
+    "title": "How to read a research paper aloud without losing the structure",
+    "description": "Separate the abstract, main sections, equations, tables and references before listening to a research paper. Listen to the abstract and main text first, and handle references and equations separately when reading them continuously would interrupt the argument.",
+    "answer": "Separate the abstract, main sections, equations, tables and references before listening to a research paper. Listen to the abstract and main text first, and handle references and equations separately when reading them continuously would interrupt the argument.",
+    "exampleTitle": "Exercise: prepare one paper section",
+    "example": "Copy the abstract and the first section into a text editor. Move the reference list to a separate section. Replace an equation such as “y = 2x + 3” with “y equals two x plus three” in the listening copy if you want the symbols spoken in words.",
+    "steps": [
+      "Identify the abstract, body, tables, equations and references.",
+      "Copy the sections you want to hear into reading order.",
+      "Set references aside for a separate pass.",
+      "Rewrite equations in spoken words where needed.",
+      "Listen to the prepared text and return to the PDF for figures and layout."
+    ],
+    "failure": "The reader reads page headers, citation numbers and reference entries between paragraphs.",
+    "fix": "Prepare a listening copy that excludes repeated headers and moves citations or references out of the continuous text. Keep the original paper for checking sources.",
+    "partner": {
+      "href": "/pdf-reader-aloud",
+      "label": "Read a research paper PDF aloud"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/epub-vs-pdf-for-listening",
+        "label": "EPUB or PDF for listening: reading order and navigation"
+      },
+      {
+        "href": "/blog/proofread-by-listening",
+        "label": "How to proofread a document by listening to it"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "listen-to-powerpoint-notes",
+    "path": "/blog/listen-to-powerpoint-notes",
+    "group": "Documents and study",
+    "title": "How to listen to PowerPoint speaker notes",
+    "description": "Export or copy the speaker notes as text, then narrate the notes one slide at a time. Keeping each slide’s notes separate makes it easier to match the audio to the slide and to revise one section without changing the others.",
+    "answer": "Export or copy the speaker notes as text, then narrate the notes one slide at a time. Keeping each slide’s notes separate makes it easier to match the audio to the slide and to revise one section without changing the others.",
+    "exampleTitle": "Exercise: narrate notes for two slides",
+    "example": "Slide 1 notes: “Welcome everyone. Today we will review the garden schedule.” Slide 2 notes: “Watering happens on Monday and Thursday. Volunteers sign in at the shed.” Save each as a separate text block and generate audio for each slide.",
+    "steps": [
+      "Open the presentation and view the speaker notes.",
+      "Copy the notes for one slide into a text editor.",
+      "Remove slide numbers or editing comments that should not be spoken.",
+      "Generate narration for that slide.",
+      "Repeat for the next slide and name the files with slide numbers."
+    ],
+    "failure": "The notes include instructions to the presenter that should not be heard by an audience.",
+    "fix": "Edit the listening copy to remove private cues such as “pause for questions” unless you intend to speak them.",
+    "partner": {
+      "href": "/voice-over-generator",
+      "label": "Create narration from slide notes"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/add-voiceover-to-canva",
+        "label": "How to add a voiceover to Canva slides"
+      },
+      {
+        "href": "/blog/listen-to-google-docs",
+        "label": "How to listen to Google Docs and keep the headings"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "listen-to-google-docs",
+    "path": "/blog/listen-to-google-docs",
+    "group": "Documents and study",
+    "title": "How to listen to Google Docs and keep the headings",
+    "description": "To listen to a Google Doc, select the text you want to hear and use a reader that can play selected text, or download the document as a Word file and open it in a Word reader. Keep headings in the selection if you want them spoken as part of the document structure.",
+    "answer": "To listen to a Google Doc, select the text you want to hear and use a reader that can play selected text, or download the document as a Word file and open it in a Word reader. Keep headings in the selection if you want them spoken as part of the document structure.",
+    "exampleTitle": "Exercise: listen to headings and body text",
+    "example": "Create a short document with the heading “Packing list” and the lines “Passport”, “Tickets” and “Charger”. Select the heading and the list together. Listen to check that the heading is read before the items.",
+    "steps": [
+      "Open the Google Doc.",
+      "Select the heading and the paragraphs you want to hear.",
+      "Play the selection with a reader extension that supports selected text, if available.",
+      "Alternatively, download the document as .docx and use the Word reader.",
+      "Check that headings, lists and paragraphs play in the intended order."
+    ],
+    "failure": "Only the paragraph under the cursor plays, and the heading is skipped.",
+    "fix": "Expand the selection to include the heading and all required paragraphs. If the selection cannot include them, copy that section into a text box.",
+    "partner": {
+      "href": "/word-reader-aloud",
+      "label": "Read a downloaded Word document aloud"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/proofread-by-listening",
+        "label": "How to proofread a document by listening to it"
+      },
+      {
+        "href": "/blog/listen-to-powerpoint-notes",
+        "label": "How to listen to PowerPoint speaker notes"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "epub-vs-pdf-for-listening",
+    "path": "/blog/epub-vs-pdf-for-listening",
+    "group": "Documents and study",
+    "title": "EPUB or PDF for listening: reading order and navigation",
+    "description": "An EPUB usually stores text that can reflow, and its chapters can provide navigation. A PDF preserves a fixed page layout, which can affect reading order in columns or complex pages. Compare the same chapter in both formats and choose the one whose text is read in the order you expect.",
+    "answer": "An EPUB usually stores text that can reflow, and its chapters can provide navigation. A PDF preserves a fixed page layout, which can affect reading order in columns or complex pages. Compare the same chapter in both formats and choose the one whose text is read in the order you expect.",
+    "exampleTitle": "Exercise: compare one chapter",
+    "example": "Use a chapter that begins with a title, includes two paragraphs and ends with a short list. Open the EPUB version and the PDF version. Listen to the opening of each and note whether the title, paragraphs and list appear in the same order.",
+    "steps": [
+      "Find the same chapter in EPUB and PDF.",
+      "Open each file in a reader that supports that format.",
+      "Start playback at the chapter title.",
+      "Compare reading order, page numbers and navigation.",
+      "Choose the format that reads the chapter clearly for your purpose."
+    ],
+    "failure": "The PDF reads a footnote or page number in the middle of a sentence.",
+    "fix": "Check the page layout and select the main text if possible. Try the EPUB version when it contains the same chapter as continuous text.",
+    "partner": {
+      "href": "/epub-reader-aloud",
+      "label": "Read an EPUB aloud"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/find-public-domain-ebooks",
+        "label": "How to find public-domain ebooks for listening"
+      },
+      {
+        "href": "/blog/read-research-papers-aloud",
+        "label": "How to read a research paper aloud without losing the structure"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "find-public-domain-ebooks",
+    "path": "/blog/find-public-domain-ebooks",
+    "group": "Documents and study",
+    "title": "How to find public-domain ebooks for listening",
+    "description": "Look for ebooks from sources that state the book’s copyright status and offer an EPUB download. Public-domain status can depend on the country, and a modern edition, translation or introduction may have separate rights. Read the source’s rights statement before downloading or sharing the file.",
+    "answer": "Look for ebooks from sources that state the book’s copyright status and offer an EPUB download. Public-domain status can depend on the country, and a modern edition, translation or introduction may have separate rights. Read the source’s rights statement before downloading or sharing the file.",
+    "exampleTitle": "Exercise: check a book record",
+    "example": "Choose a book record from a public-domain library such as Project Gutenberg. Read the title page information and rights statement. Check whether an EPUB file is available, and note any statement about the edition or region.",
+    "steps": [
+      "Search a library or archive that publishes rights information.",
+      "Open the book’s record and read its copyright or public-domain statement.",
+      "Check whether the statement applies where you intend to use the book.",
+      "Download the EPUB if it is offered and permitted.",
+      "Open it in an EPUB reader and listen to the first chapter."
+    ],
+    "failure": "The book is described as free to download, but its rights for reuse are unclear.",
+    "fix": "Free access and permission to republish are different. If the rights statement does not answer your intended use, do not assume permission; check the source’s terms or use another edition with clear information.",
+    "partner": {
+      "href": "/epub-reader-aloud",
+      "label": "Listen to an EPUB"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/epub-vs-pdf-for-listening",
+        "label": "EPUB or PDF for listening: reading order and navigation"
+      },
+      {
+        "href": "/blog/voiceover-usage-rights",
+        "label": "Voiceover usage rights: downloading audio and permission to publish"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "audiobook-chapter-order",
+    "path": "/blog/audiobook-chapter-order",
+    "group": "Audio files and production",
+    "title": "How to number audiobook chapters and organize a playlist",
+    "description": "Give each chapter file a number with leading zeros, such as 01, 02 and 03, followed by the chapter title. Numbering keeps files in chapter order when a player sorts them by filename. Add the files to a playlist in that order and check the transitions.",
+    "answer": "Give each chapter file a number with leading zeros, such as 01, 02 and 03, followed by the chapter title. Numbering keeps files in chapter order when a player sorts them by filename. Add the files to a playlist in that order and check the transitions.",
+    "exampleTitle": "Exercise: name three chapters",
+    "example": "Name the files “01-arrival.mp3”, “02-the-letter.mp3” and “03-departure.mp3”. If the book has more than nine chapters, use two digits for every chapter so 10 follows 09.",
+    "steps": [
+      "List the chapters in reading order.",
+      "Assign a number to each chapter, using leading zeros.",
+      "Generate or export each chapter as a separate audio file.",
+      "Name each file with its number and title.",
+      "Add the files to a playlist and play the end of one chapter followed by the start of the next."
+    ],
+    "failure": "Chapter 10 plays before chapter 2.",
+    "fix": "Rename files with leading zeros, for example 02 and 10. Check the playlist order if the player sorts by another field, such as title metadata.",
+    "partner": {
+      "href": "/text-to-audiobook",
+      "label": "Create audiobook chapters"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/listen-to-long-text",
+        "label": "How to listen to long text without losing your place"
+      },
+      {
+        "href": "/blog/full-cast-audiobook-planning",
+        "label": "How to plan voices for a full-cast audiobook"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "mp3-file-size-calculator",
+    "path": "/blog/mp3-file-size-calculator",
+    "group": "Audio files and production",
+    "title": "MP3 file size calculator for narration",
+    "description": "Estimate MP3 file size from bitrate and duration. File size in megabytes is approximately bitrate in kilobits per second multiplied by duration in seconds, divided by 8,000. A 10-minute recording at 128 kbps is about 9.6 MB. File metadata can add a small amount.",
+    "answer": "Estimate MP3 file size from bitrate and duration. File size in megabytes is approximately bitrate in kilobits per second multiplied by duration in seconds, divided by 8,000. A 10-minute recording at 128 kbps is about 9.6 MB. File metadata can add a small amount.",
+    "exampleTitle": "Exercise: estimate a narration file",
+    "example": "A narration lasts 25 minutes and is encoded at 96 kbps. Duration is 1,500 seconds. Multiply 96 by 1,500 to get 144,000 kilobits, then divide by 8,000 to get 18 MB.",
+    "steps": [
+      "Enter the duration in minutes and seconds.",
+      "Enter the bitrate in kbps.",
+      "Read the estimated size.",
+      "Compare it with the size of the downloaded file if you have one.",
+      "Remember that variable bitrate audio can differ from a constant-bitrate estimate."
+    ],
+    "failure": "The estimate uses minutes as though they were seconds.",
+    "fix": "Convert minutes to seconds before multiplying. Ten minutes is 600 seconds.",
+    "partner": {
+      "href": "/text-to-mp3",
+      "label": "Create an MP3 from text"
+    },
+    "tool": "filesize",
+    "related": [
+      {
+        "href": "/blog/mp3-vs-wav-for-voiceovers",
+        "label": "MP3 or WAV for a voiceover"
+      },
+      {
+        "href": "/blog/reading-speed-calculator",
+        "label": "Reading speed calculator for listening time"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "mp3-vs-wav-for-voiceovers",
+    "path": "/blog/mp3-vs-wav-for-voiceovers",
+    "group": "Audio files and production",
+    "title": "MP3 or WAV for a voiceover",
+    "description": "MP3 is a compressed format that usually produces smaller files and is widely supported for sharing and playback. WAV commonly stores uncompressed audio and produces larger files, which can be useful when an editing workflow asks for uncompressed audio. Choose the format requested by the destination, and convert only when that destination needs another format.",
+    "answer": "MP3 is a compressed format that usually produces smaller files and is widely supported for sharing and playback. WAV commonly stores uncompressed audio and produces larger files, which can be useful when an editing workflow asks for uncompressed audio. Choose the format requested by the destination, and convert only when that destination needs another format.",
+    "exampleTitle": "Exercise: choose a delivery format",
+    "example": "A video editor’s instructions ask for a WAV file, while a colleague wants a small file to review by email. Prepare WAV for the editor if required, and use MP3 for the review copy if that format is accepted.",
+    "steps": [
+      "Check the format requested by the editor, platform or recipient.",
+      "Keep the original generated audio.",
+      "Use MP3 when a smaller, widely playable file is suitable.",
+      "Use WAV when the destination requests uncompressed audio.",
+      "Convert a copy if needed, and listen to the converted file before delivery."
+    ],
+    "failure": "Converting an MP3 to WAV is expected to restore detail lost during compression.",
+    "fix": "Converting MP3 to WAV changes the container and encoding, but it does not restore audio information removed by MP3 compression. Start from the highest-quality source available.",
+    "partner": {
+      "href": "/text-to-mp3",
+      "label": "Download narration as MP3"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/mp3-file-size-calculator",
+        "label": "MP3 file size calculator for narration"
+      },
+      {
+        "href": "/blog/add-narration-to-capcut",
+        "label": "How to add generated narration to a CapCut timeline"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "add-narration-to-capcut",
+    "path": "/blog/add-narration-to-capcut",
+    "group": "Audio files and production",
+    "title": "How to add generated narration to a CapCut timeline",
+    "description": "Generate the narration as an audio file, import that file into CapCut, and place it on an audio track beneath the video. Move the clip so the narration starts with the matching scene, and trim silence at the beginning or end if needed. Menu names can differ between CapCut versions.",
+    "answer": "Generate the narration as an audio file, import that file into CapCut, and place it on an audio track beneath the video. Move the clip so the narration starts with the matching scene, and trim silence at the beginning or end if needed. Menu names can differ between CapCut versions.",
+    "exampleTitle": "Exercise: align one sentence with a scene",
+    "example": "Narration: “The path turns left after the wooden bridge.” Place the audio so this sentence begins when the bridge appears. Play the section and adjust the clip position if the words arrive early or late.",
+    "steps": [
+      "Write the narration and generate an audio file.",
+      "Download the audio to your device.",
+      "Open the CapCut project and import the audio file.",
+      "Drag the audio onto the timeline below the video.",
+      "Align the narration with the scene and trim unwanted silence.",
+      "Preview the section before exporting the video."
+    ],
+    "failure": "The narration is out of sync with the picture.",
+    "fix": "Move the audio clip along the timeline, or split the narration into shorter clips for individual scenes. Check that the video preview starts from the intended point.",
+    "partner": {
+      "href": "/youtube-voice-over",
+      "label": "Create narration for a video"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/add-voiceover-to-canva",
+        "label": "How to add a voiceover to Canva slides"
+      },
+      {
+        "href": "/blog/voiceover-script-length",
+        "label": "How long should a voiceover script be for 15, 30 or 60 seconds?"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "add-voiceover-to-canva",
+    "path": "/blog/add-voiceover-to-canva",
+    "group": "Audio files and production",
+    "title": "How to add a voiceover to Canva slides",
+    "description": "Create the narration as an audio file, upload it to Canva, and add it to the design’s timeline. Adjust slide durations so each slide remains visible while its narration plays. The available audio controls depend on the Canva design type and version.",
+    "answer": "Create the narration as an audio file, upload it to Canva, and add it to the design’s timeline. Adjust slide durations so each slide remains visible while its narration plays. The available audio controls depend on the Canva design type and version.",
+    "exampleTitle": "Exercise: time narration to three slides",
+    "example": "Write one sentence for each slide: “Welcome to the open day.” “The tour starts in the main hall.” “Questions follow the tour.” Generate the narration, then set each slide to stay on screen for at least as long as its sentence.",
+    "steps": [
+      "Write narration for each slide.",
+      "Generate and download the audio.",
+      "Upload the audio file to the Canva project.",
+      "Add it to the timeline.",
+      "Adjust slide timing to match the spoken sections.",
+      "Preview the presentation from the beginning."
+    ],
+    "failure": "A slide changes before its narration finishes.",
+    "fix": "Increase that slide’s duration or shorten its narration. Preview again to check the transition to the next slide.",
+    "partner": {
+      "href": "/voice-over-generator",
+      "label": "Generate a voiceover"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/listen-to-powerpoint-notes",
+        "label": "How to listen to PowerPoint speaker notes"
+      },
+      {
+        "href": "/blog/add-narration-to-capcut",
+        "label": "How to add generated narration to a CapCut timeline"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "voiceover-script-length",
+    "path": "/blog/voiceover-script-length",
+    "group": "Audio files and production",
+    "title": "How long should a voiceover script be for 15, 30 or 60 seconds?",
+    "description": "Estimate script length from speaking rate. At about 150 words per minute, 15 seconds holds roughly 35 to 40 words, 30 seconds about 75 words, and 60 seconds about 150 words. Leave room for pauses, and check the duration by generating the script with the chosen voice.",
+    "answer": "Estimate script length from speaking rate. At about 150 words per minute, 15 seconds holds roughly 35 to 40 words, 30 seconds about 75 words, and 60 seconds about 150 words. Leave room for pauses, and check the duration by generating the script with the chosen voice.",
+    "exampleTitle": "Exercise: shorten a 15-second script",
+    "example": "Draft: “Our neighborhood repair café opens this Saturday at the community hall. Bring a small household item that needs attention, and volunteers will help you look at it.” Count the words. If the audio exceeds 15 seconds, remove details that are not essential.",
+    "steps": [
+      "Choose the target duration.",
+      "Estimate the word count from the speaking rate.",
+      "Write the script within that estimate.",
+      "Generate audio with the intended voice and speed.",
+      "Check the duration and revise the wording or pauses."
+    ],
+    "failure": "The script fits the word estimate but the audio is longer than the time slot.",
+    "fix": "Pauses, names and slower delivery add time. Shorten the script or adjust pacing, then generate it again and check the duration.",
+    "partner": {
+      "href": "/voice-over-generator",
+      "label": "Generate and time a voiceover"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/reading-speed-calculator",
+        "label": "Reading speed calculator for listening time"
+      },
+      {
+        "href": "/blog/make-an-elearning-voiceover",
+        "label": "How to make an e-learning voiceover with short cues"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "make-an-elearning-voiceover",
+    "path": "/blog/make-an-elearning-voiceover",
+    "group": "Audio files and production",
+    "title": "How to make an e-learning voiceover with short cues",
+    "description": "Divide tutorial instructions into short cues, with one action in each cue. Narrate each cue separately or with clear pauses so learners can follow the steps on screen. Match each cue to the screen or slide it describes.",
+    "answer": "Divide tutorial instructions into short cues, with one action in each cue. Narrate each cue separately or with clear pauses so learners can follow the steps on screen. Match each cue to the screen or slide it describes.",
+    "exampleTitle": "Exercise: split an instruction",
+    "example": "Original: “Open the file menu, choose export, select PDF, and save the file in the course folder.” Cues: “Open the File menu.” “Choose Export.” “Select PDF.” “Save the file in the course folder.”",
+    "steps": [
+      "List the actions the learner must complete.",
+      "Write one action per cue.",
+      "Use the same names that appear on the screen.",
+      "Generate narration for the cues.",
+      "Place each cue beside the matching step and preview the lesson."
+    ],
+    "failure": "The narration names a button differently from the screen.",
+    "fix": "Change the script to use the label shown in the interface. If the interface changes, update the cue before publishing the lesson.",
+    "partner": {
+      "href": "/voice-over-generator",
+      "label": "Create tutorial narration"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/voiceover-script-length",
+        "label": "How long should a voiceover script be for 15, 30 or 60 seconds?"
+      },
+      {
+        "href": "/blog/podcast-intro-script",
+        "label": "How to write a podcast intro and outro"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "podcast-intro-script",
+    "path": "/blog/podcast-intro-script",
+    "group": "Audio files and production",
+    "title": "How to write a podcast intro and outro",
+    "description": "A podcast intro can name the show, say what the episode covers, and lead into the first segment. An outro can close the topic and tell listeners what happens next. Keep reusable lines separate from episode-specific details so you can update each episode without rewriting the whole script.",
+    "answer": "A podcast intro can name the show, say what the episode covers, and lead into the first segment. An outro can close the topic and tell listeners what happens next. Keep reusable lines separate from episode-specific details so you can update each episode without rewriting the whole script.",
+    "exampleTitle": "Exercise: write an intro for a fictional show",
+    "example": "Intro: “You’re listening to Garden Notes, where we talk about small growing spaces. Today, we plan a balcony herb box and choose three plants for a sunny corner.” Outro: “That’s all for this episode of Garden Notes. Next time, we’ll look at watering a balcony garden.”",
+    "steps": [
+      "Write the show name in one sentence.",
+      "Add one sentence about the episode topic.",
+      "Write a closing sentence that ends the episode.",
+      "Add the next step only if there is one to mention.",
+      "Generate the intro with an announcer-style voice and listen for names and pacing."
+    ],
+    "failure": "The intro includes details from a previous episode.",
+    "fix": "Keep episode-specific sentences in a separate part of the script and replace them for each new episode. Reuse only the lines that remain accurate.",
+    "partner": {
+      "href": "/voices/announcer",
+      "label": "Hear an announcer voice"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/make-an-elearning-voiceover",
+        "label": "How to make an e-learning voiceover with short cues"
+      },
+      {
+        "href": "/blog/business-phone-menu-scripts",
+        "label": "How to write a business phone menu script"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "two-voice-language-lessons",
+    "path": "/blog/two-voice-language-lessons",
+    "group": "Audio files and production",
+    "title": "How to build a two-voice language lesson",
+    "description": "Write a question for one speaker and a response for the other, assign a different voice to each speaker, and leave a pause where the learner should answer. Play the dialogue in order and check that the question and response remain easy to distinguish.",
+    "answer": "Write a question for one speaker and a response for the other, assign a different voice to each speaker, and leave a pause where the learner should answer. Play the dialogue in order and check that the question and response remain easy to distinguish.",
+    "exampleTitle": "Exercise: question and response",
+    "example": "Speaker A: “Where is the post office?” Pause. Speaker B: “It is across from the station.” Speaker A: “Thank you. Is it open today?” Speaker B: “Yes, it is open until five.”",
+    "steps": [
+      "Write alternating question and response lines.",
+      "Label each line with its speaker.",
+      "Assign one voice to each speaker.",
+      "Add a pause after a question if learners should answer before hearing the response.",
+      "Preview the lines in speaking order."
+    ],
+    "failure": "Both speakers use the same voice, so the change of speaker is unclear.",
+    "fix": "Assign different voices to the two speakers and check the assignment on every line before generating the dialogue.",
+    "partner": {
+      "href": "/voice-dialogue",
+      "label": "Edit a two-voice dialogue"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/full-cast-audiobook-planning",
+        "label": "How to plan voices for a full-cast audiobook"
+      },
+      {
+        "href": "/blog/bilingual-text-to-speech",
+        "label": "How to make bilingual text to speech with separate voice blocks"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "full-cast-audiobook-planning",
+    "path": "/blog/full-cast-audiobook-planning",
+    "group": "Audio files and production",
+    "title": "How to plan voices for a full-cast audiobook",
+    "description": "Make a voice assignment sheet that lists each character, the voice assigned to that character, and the scenes where the character speaks. Use the sheet whenever you prepare a scene so the same character keeps the same voice across the audiobook.",
+    "answer": "Make a voice assignment sheet that lists each character, the voice assigned to that character, and the scenes where the character speaks. Use the sheet whenever you prepare a scene so the same character keeps the same voice across the audiobook.",
+    "exampleTitle": "Exercise: assign a small cast",
+    "example": "Create a sheet with three rows: Narrator — calm voice — all chapters; Mina — first character voice — chapters 1 and 3; Jon — second character voice — chapters 2 and 3. Mark dialogue lines with the character name before assigning audio.",
+    "steps": [
+      "List the narrator and every speaking character.",
+      "Choose a voice for each role.",
+      "Record the assignments in a sheet.",
+      "Label dialogue lines by character.",
+      "Check each scene against the sheet before generating audio.",
+      "Keep the sheet with the chapter files for later revisions."
+    ],
+    "failure": "A character’s voice changes between chapters.",
+    "fix": "Compare the chapter with the assignment sheet and regenerate the affected lines with the assigned voice. Update the sheet if you intentionally change the cast.",
+    "partner": {
+      "href": "/voice-dialogue",
+      "label": "Plan dialogue voices"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/audiobook-chapter-order",
+        "label": "How to number audiobook chapters and organize a playlist"
+      },
+      {
+        "href": "/blog/two-voice-language-lessons",
+        "label": "How to build a two-voice language lesson"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "business-phone-menu-scripts",
+    "path": "/blog/business-phone-menu-scripts",
+    "group": "Audio files and production",
+    "title": "How to write a business phone menu script",
+    "description": "Write a phone menu that gives a short greeting, lists a few options, and states the key or extension for each option. Put the destination before or directly beside its number, and read the script aloud to check that callers can follow it.",
+    "answer": "Write a phone menu that gives a short greeting, lists a few options, and states the key or extension for each option. Put the destination before or directly beside its number, and read the script aloud to check that callers can follow it.",
+    "exampleTitle": "Exercise: write a three-option menu",
+    "example": "“Thank you for calling North Street Repairs. For opening hours, press 1. For repairs, press 2. To speak with reception, press 0.”",
+    "steps": [
+      "Write a greeting that names the business.",
+      "List the options callers need most.",
+      "Give each option one key or extension number.",
+      "Write numbers in a form that is clear when spoken.",
+      "Generate the greeting and listen to the order of options and numbers."
+    ],
+    "failure": "The menu offers too many choices before the caller hears the relevant option.",
+    "fix": "Group related choices and keep the first menu short. Move detailed options into a second menu if needed.",
+    "partner": {
+      "href": "/voicemail-greeting-generator",
+      "label": "Create a voicemail or phone greeting"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/podcast-intro-script",
+        "label": "How to write a podcast intro and outro"
+      },
+      {
+        "href": "/blog/numbers-dates-and-currency",
+        "label": "How to write numbers, dates and currency for clear speech"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "voiceover-usage-rights",
+    "path": "/blog/voiceover-usage-rights",
+    "group": "Audio files and production",
+    "title": "Voiceover usage rights: downloading audio and permission to publish",
+    "description": "Being able to download an audio file does not by itself establish permission to publish it in every context. Usage rights depend on the terms of the voice service, the rights in the script, and where the audio will be used. Check the applicable terms before publishing, and keep a record of the source and terms you relied on.",
+    "answer": "Being able to download an audio file does not by itself establish permission to publish it in every context. Usage rights depend on the terms of the voice service, the rights in the script, and where the audio will be used. Check the applicable terms before publishing, and keep a record of the source and terms you relied on.",
+    "exampleTitle": "Exercise: review a planned use",
+    "example": "You generated narration for a training video and plan to post the video publicly. List the script’s author, the voice service used, and the intended publication. Check the service terms for that use and confirm that you may use the script.",
+    "steps": [
+      "Identify who wrote the script and whether you may use it.",
+      "Identify the service and voice used to create the audio.",
+      "Read the terms that apply to generated audio and publication.",
+      "Check any restrictions for commercial use or redistribution.",
+      "Keep the downloaded file together with notes about the intended use."
+    ],
+    "failure": "The file downloaded successfully, so publication is assumed to be allowed.",
+    "fix": "Download availability describes access to a file. It does not answer rights questions. Review the terms and permissions for the specific use.",
+    "partner": {
+      "href": "/voice-over-generator",
+      "label": "Create a voiceover"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/find-public-domain-ebooks",
+        "label": "How to find public-domain ebooks for listening"
+      },
+      {
+        "href": "/blog/compare-ai-voices-fairly",
+        "label": "How to compare AI voices fairly"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "compare-ai-voices-fairly",
+    "path": "/blog/compare-ai-voices-fairly",
+    "group": "Voices and pronunciation",
+    "title": "How to compare AI voices fairly",
+    "description": "Compare voices with the same script, the same playback speed and similar loudness. If one sample is faster or louder, it can seem different for reasons unrelated to the voice. Listen for pronunciation, pacing and suitability for the text.",
+    "answer": "Compare voices with the same script, the same playback speed and similar loudness. If one sample is faster or louder, it can seem different for reasons unrelated to the voice. Listen for pronunciation, pacing and suitability for the text.",
+    "exampleTitle": "Exercise: compare two voices on one script",
+    "example": "Use: “Please leave your completed form at the reception desk by Thursday afternoon. Staff will contact you if any information is missing.” Play it with two voices at the same speed. Match playback loudness if the player offers that option.",
+    "steps": [
+      "Choose one original script.",
+      "Select the voices to compare.",
+      "Use the same speed for each voice.",
+      "Match loudness during playback where possible.",
+      "Listen to each sample and note pronunciation and pacing.",
+      "Choose the voice that suits the purpose of the script."
+    ],
+    "failure": "One sample sounds better because it is louder.",
+    "fix": "Reduce the louder sample’s playback volume or use loudness matching, then listen again.",
+    "partner": {
+      "href": "/compare-voices",
+      "label": "Compare voices"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/natural-vs-expressive-voices",
+        "label": "Natural and expressive voices: conversational or presentational delivery"
+      },
+      {
+        "href": "/blog/text-to-speech-pronunciation",
+        "label": "How to fix pronunciation of names and acronyms in text to speech"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "natural-vs-expressive-voices",
+    "path": "/blog/natural-vs-expressive-voices",
+    "group": "Voices and pronunciation",
+    "title": "Natural and expressive voices: conversational or presentational delivery",
+    "description": "Choose delivery based on the text and audience. Conversational delivery can suit dialogue, explanations and informal messages. Presentational delivery can suit announcements and introductions. Listen to the same script in the available voices or styles before deciding, because labels do not guarantee how a particular passage will sound.",
+    "answer": "Choose delivery based on the text and audience. Conversational delivery can suit dialogue, explanations and informal messages. Presentational delivery can suit announcements and introductions. Listen to the same script in the available voices or styles before deciding, because labels do not guarantee how a particular passage will sound.",
+    "exampleTitle": "Exercise: hear one script in two deliveries",
+    "example": "Script: “Welcome to the afternoon session. We will begin with a short overview, followed by time for questions.” Listen with a conversational voice and with a voice intended for announcements. Decide which delivery fits the setting.",
+    "steps": [
+      "Write a short script for the intended setting.",
+      "Choose a conversational voice and a presentational voice or style, if available.",
+      "Generate both with the same text and speed.",
+      "Compare emphasis, pace and tone.",
+      "Select the delivery that matches the audience and purpose."
+    ],
+    "failure": "An expressive style exaggerates a sentence that should sound calm.",
+    "fix": "Try the default delivery or another voice, and simplify punctuation that encourages strong emphasis.",
+    "partner": {
+      "href": "/voices",
+      "label": "Explore available voices"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/compare-ai-voices-fairly",
+        "label": "How to compare AI voices fairly"
+      },
+      {
+        "href": "/blog/choose-a-voice-for-bedtime-stories",
+        "label": "How to choose a voice for a bedtime story"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "choose-a-voice-for-bedtime-stories",
+    "path": "/blog/choose-a-voice-for-bedtime-stories",
+    "group": "Voices and pronunciation",
+    "title": "How to choose a voice for a bedtime story",
+    "description": "Choose a bedtime story voice by listening to a short passage at a gentle pace. Check that the voice remains comfortable across several sentences and that character lines are understandable. A calm voice and a slower speed can suit quiet listening, but the listener’s preference decides.",
+    "answer": "Choose a bedtime story voice by listening to a short passage at a gentle pace. Check that the voice remains comfortable across several sentences and that character lines are understandable. A calm voice and a slower speed can suit quiet listening, but the listener’s preference decides.",
+    "exampleTitle": "Exercise: narrate a short original story",
+    "example": "“Mina set the small blue lantern beside the window. Outside, the rain tapped softly on the roof. She opened her book, read one more page, and watched the lantern glow until her eyes felt sleepy.” Play it with a calm voice at normal speed and at 0.75×.",
+    "steps": [
+      "Choose a short story passage.",
+      "Select a calm voice.",
+      "Generate the passage at normal speed.",
+      "Generate it again at a slower speed.",
+      "Listen for clear words and a comfortable pace.",
+      "Ask the listener which version they prefer."
+    ],
+    "failure": "The slower version stretches words so much that sentences are hard to follow.",
+    "fix": "Return to a speed closer to normal, or choose a different calm voice. Keep pauses at sentence endings.",
+    "partner": {
+      "href": "/voices/calm",
+      "label": "Listen to calm voices"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/natural-vs-expressive-voices",
+        "label": "Natural and expressive voices: conversational or presentational delivery"
+      },
+      {
+        "href": "/blog/full-cast-audiobook-planning",
+        "label": "How to plan voices for a full-cast audiobook"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "screen-reader-vs-text-to-speech",
+    "path": "/blog/screen-reader-vs-text-to-speech",
+    "group": "Devices and browsers",
+    "title": "Screen reader or text to speech: navigation and continuous reading",
+    "description": "A screen reader provides spoken access to interface controls, navigation and content, and is designed for people who use speech to operate a device. A text to speech reader focuses on reading selected content aloud, often continuously. Someone who needs to navigate the interface by speech may need a screen reader, while someone who wants to listen to an article may use a text to speech reader.",
+    "answer": "A screen reader provides spoken access to interface controls, navigation and content, and is designed for people who use speech to operate a device. A text to speech reader focuses on reading selected content aloud, often continuously. Someone who needs to navigate the interface by speech may need a screen reader, while someone who wants to listen to an article may use a text to speech reader.",
+    "exampleTitle": "Exercise: compare two tasks",
+    "example": "Task one: move through buttons and links on a page and hear their names. Task two: listen to an article from its first paragraph to its last. Note which task requires interface navigation and which requires continuous reading of content.",
+    "steps": [
+      "Identify whether you need to operate the interface or listen to content.",
+      "For interface navigation, review the screen reader built into the device.",
+      "For continuous reading, select the content and use a text to speech reader.",
+      "Check keyboard controls and spoken feedback for the task.",
+      "Use the accessibility settings appropriate to the user’s needs."
+    ],
+    "failure": "A read-aloud tool reads the article but does not announce buttons or form controls.",
+    "fix": "That behavior fits continuous content reading. Use a screen reader when you need spoken information about controls and navigation.",
+    "partner": {
+      "href": "/read-webpages-aloud",
+      "label": "Read web page content aloud"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/listen-and-read-with-dyslexia",
+        "label": "Listening and reading together: adjustments for dyslexia"
+      },
+      {
+        "href": "/blog/chrome-vs-firefox-for-reading",
+        "label": "Chrome or Firefox for reading aloud with extensions"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "text-to-speech-without-an-account",
+    "path": "/blog/text-to-speech-without-an-account",
+    "group": "Devices and browsers",
+    "title": "Can I use text to speech without an account?",
+    "description": "Some web text to speech tools and browser extensions can be used without creating an account, while other features may require sign-in. Check the tool’s page and installation instructions for the feature you need. Requirements can differ between playback, downloads and account-specific features.",
+    "answer": "Some web text to speech tools and browser extensions can be used without creating an account, while other features may require sign-in. Check the tool’s page and installation instructions for the feature you need. Requirements can differ between playback, downloads and account-specific features.",
+    "exampleTitle": "Exercise: map the requirement for one task",
+    "example": "Write down the task: “Listen to a pasted paragraph” or “Download an MP3”. Open the relevant tool and note whether it asks you to sign in before that action. Record the result for the web tool and for any extension you compare.",
+    "steps": [
+      "Choose the task you want to complete.",
+      "Open the web tool or extension installation page.",
+      "Check whether sign-in is requested for playback or download.",
+      "If an account is required, read what the account is used for before deciding to create one.",
+      "Use the installation guide to compare extension options."
+    ],
+    "failure": "A tool works without sign-in for playback but asks for sign-in for another feature.",
+    "fix": "Treat each feature separately. Check the requirement for the download or saved feature you intend to use.",
+    "partner": {
+      "href": "/install",
+      "label": "See installation options"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/free-tts-download-limits",
+        "label": "Free text to speech download limits: characters and duration"
+      },
+      {
+        "href": "/blog/chrome-vs-firefox-for-reading",
+        "label": "Chrome or Firefox for reading aloud with extensions"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  },
+  {
+    "slug": "free-tts-download-limits",
+    "path": "/blog/free-tts-download-limits",
+    "group": "Audio files and production",
+    "title": "Free text to speech download limits: characters and duration",
+    "description": "Free speech tools can limit the number of characters in one request, the duration of downloadable audio, or the number of requests in a period. Check the limit displayed by the tool you use. If text exceeds a request limit, divide it at sentence boundaries and generate separate parts.",
+    "answer": "Free speech tools can limit the number of characters in one request, the duration of downloadable audio, or the number of requests in a period. Check the limit displayed by the tool you use. If text exceeds a request limit, divide it at sentence boundaries and generate separate parts.",
+    "exampleTitle": "Exercise: work out how to divide text",
+    "example": "Suppose a tool accepts up to 5,000 characters per request and your text has 12,000 characters. You need at least three parts. Split at paragraph endings so each part stays within 5,000 characters. If downloads also have a duration limit, check the duration of each generated part.",
+    "steps": [
+      "Read the character limit shown beside the text field.",
+      "Check any stated limit on download duration or requests.",
+      "Count the characters in your text.",
+      "Divide long text into parts within the limit.",
+      "Generate each part and check whether its download is available.",
+      "If a quota message appears, follow the message and try again later if it asks you to wait."
+    ],
+    "failure": "A part is within the character limit but cannot be downloaded for the full duration.",
+    "fix": "Character limits and duration limits are separate. Shorten the part further if the download duration is limited, and keep the parts numbered.",
+    "partner": {
+      "href": "/text-to-mp3",
+      "label": "Generate and download MP3 audio"
+    },
+    "tool": "",
+    "related": [
+      {
+        "href": "/blog/listen-to-long-text",
+        "label": "How to listen to long text without losing your place"
+      },
+      {
+        "href": "/blog/text-to-speech-without-an-account",
+        "label": "Can I use text to speech without an account?"
+      }
+    ],
+    "date": "2026-12-21",
+    "author": "AI Readers editorial team"
+  }
+]

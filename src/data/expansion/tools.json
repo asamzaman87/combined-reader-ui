@@ -896,9 +896,9 @@
  },
  {
   "url": "https://www.gpt-reader.com/chatgpt-language-test",
-  "title": "ChatGPT Language Test: Check Pronunciation in 26 Languages | GPT Reader",
-  "description": "Test ChatGPT pronunciation in 26 languages with copyable prompts, original sample replies and a replay checklist for listening to each answer.",
-  "h1": "Test ChatGPT pronunciation across 26 languages",
+  "title": "ChatGPT Language Test: Check Pronunciation in 75 Languages | GPT Reader",
+  "description": "Test ChatGPT pronunciation in 75 languages with copyable prompts, original sample replies and a replay checklist for listening to each answer.",
+  "h1": "Test ChatGPT pronunciation across 75 languages",
   "intro": "Choose a language, copy a prompt into ChatGPT, and listen to the reply with GPT Reader. Use the sample replies and replay checklist to check names, numbers and sounds that are easy to mispronounce.",
   "sections": [
    {
@@ -981,7 +981,7 @@
   "faqs": [
    {
     "question": "How many languages can I test?",
-    "answer": "The test bench includes 26 languages, each with a prompt and an original sample reply."
+    "answer": "The test bench includes 75 languages, each with a prompt and an original sample reply."
    },
    {
     "question": "Does the test give a pronunciation score?",
@@ -1076,7 +1076,7 @@
    },
    {
     "question": "Can I test pronunciation in several languages?",
-    "answer": "Use the ChatGPT language test bench, which has prompts and sample replies for 26 languages."
+    "answer": "Use the ChatGPT language test bench, which has prompts and sample replies for 75 languages."
    }
   ],
   "links": [

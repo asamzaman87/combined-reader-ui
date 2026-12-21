@@ -6,7 +6,9 @@ import DirectoryFilter, { type DirectoryItem } from "@/components/expansion/dire
 import { ContentSections, pathOf, type ToolContent } from "@/components/expansion/content-sections";
 import { VOICE_CATALOG } from "@/lib/server-voice/voice-catalog";
 import { LANGUAGE_VOICES } from "@/data/expansion/language-voices";
-import languages from "@/data/expansion/ai-languages.json";
+import { AI_LANGUAGES as languages, AI_LANG_TAGS } from "@/data/expansion/all-languages";
+import fs from "node:fs";
+import path from "node:path";
 import tools from "@/data/expansion/tools.json";
 
 const content = (tools as ToolContent[]).find((item) => pathOf(item.url) === "/languages")!;
@@ -14,7 +16,20 @@ const content = (tools as ToolContent[]).find((item) => pathOf(item.url) === "/l
 export const metadata = pageMetadata("/languages", content.title, content.description);
 
 const SCRIPTS: Record<string, string> = {
-  arabic: "Arabic", persian: "Arabic", urdu: "Arabic",
+  arabic: "Arabic", persian: "Arabic", urdu: "Arabic", pashto: "Arabic",
+  hebrew: "Hebrew",
+  amharic: "Ethiopic",
+  burmese: "Myanmar",
+  georgian: "Georgian",
+  greek: "Greek",
+  gujarati: "Gujarati",
+  kannada: "Kannada",
+  khmer: "Khmer",
+  lao: "Lao",
+  malayalam: "Malayalam",
+  sinhala: "Sinhala",
+  bulgarian: "Cyrillic", kazakh: "Cyrillic", macedonian: "Cyrillic", mongolian: "Cyrillic", serbian: "Cyrillic",
+  marathi: "Devanagari", nepali: "Devanagari",
   bengali: "Bengali",
   cantonese: "Chinese characters", chinese: "Chinese characters",
   hindi: "Devanagari",
@@ -30,7 +45,12 @@ const TAGS: Record<string, string> = {
   arabic: "ar", bengali: "bn", cantonese: "yue", chinese: "zh", hindi: "hi", japanese: "ja",
   korean: "ko", persian: "fa", russian: "ru", tamil: "ta", telugu: "te", thai: "th",
   ukrainian: "uk", urdu: "ur",
+  ...AI_LANG_TAGS,
 };
+
+function hasSample(file: string) {
+  return fs.existsSync(path.join(process.cwd(), "public", file));
+}
 
 export default function LanguagesPage() {
   const items: DirectoryItem[] = [];
@@ -40,20 +60,21 @@ export default function LanguagesPage() {
       const voice = VOICE_CATALOG.find((item) => item.id === id);
       if (!voice || seen.has(voice.locale)) continue;
       seen.add(voice.locale);
+      const samplePath = `/voice-samples/languages/${language.slug}--${id.replace(/[^a-z0-9]+/gi, "-")}.mp3`;
       items.push({
         id: `${language.slug}-${voice.locale}`,
         title: `${language.languageName} · ${voice.localeName}`,
         href: `/language/${language.slug}`,
-        details: `${voice.locale} · ${language.nativeName} · voices: ${LANGUAGE_VOICES[language.slug].filter((item) => item.startsWith(voice.locale)).map((item) => VOICE_CATALOG.find((entry) => entry.id === item)?.name).join(", ")}`,
+        details: `${voice.locale} · ${language.nativeName} · voices: ${LANGUAGE_VOICES[language.slug].filter((item) => item.startsWith(voice.locale)).map((item) => VOICE_CATALOG.find((entry) => entry.id === item)?.name).join(", ")}${language.added ? " · live generation on the language page" : ""}`,
         language: language.languageName,
         accent: voice.localeName.replace(/^.*\((.*)\)$/, "$1"),
-        script: SCRIPTS[language.slug] || "Latin",
-        sample: {
-          src: `/voice-samples/languages/${language.slug}--${id.replace(/[^a-z0-9]+/gi, "-")}.mp3`,
+        script: SCRIPTS[language.slug] || language.script || "Latin",
+        ...(hasSample(samplePath) ? { sample: {
+          src: samplePath,
           text: language.samples[0].text,
           lang: TAGS[language.slug],
-          dir: language.direction === "rtl" ? "rtl" : "ltr",
-        },
+          dir: language.direction === "rtl" ? "rtl" as const : "ltr" as const,
+        } } : {}),
         action: { href: `/free-text-to-speech?voice=${encodeURIComponent(id)}`, label: `Use ${voice.name} in the free text to speech tool` },
       });
     }
@@ -83,11 +104,11 @@ export default function LanguagesPage() {
     >
       <Section title="Language directory">
         <Typography>
-          Every locale below can generate speech on this site with Microsoft neural voices. Each sample plays the first passage from that language’s guide. Audio loads when you press play.
+          The directory lists {languages.length} languages that can generate speech on this site with Microsoft neural voices. Where a recorded sample is published, it plays the first passage from that language’s guide, and audio loads when you press play. Languages without a recorded clip offer live generation on their language page. Search by language name, or filter by script.
         </Typography>
         <DirectoryFilter items={items} kind="languages" />
       </Section>
-      <Section title="Language guides">
+      <Section title={`Language guides (${languages.length})`}>
         <Box component="ul" sx={{ columns: { xs: 2, sm: 3, md: 4 }, m: 0, pl: 3 }}>
           {languages.map((language) => (
             <li key={language.slug}>

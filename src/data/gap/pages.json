@@ -1,0 +1,1108 @@
+[
+  {
+    "path": "/alternatives",
+    "title": "Text to Speech Alternatives: Choose by Task | AI Readers",
+    "description": "Choose a text to speech alternative for documents, articles, MP3 files, narration or languages. See when to keep Speechify, NaturalReader, Read Aloud, TTSReader, TTSMaker, ElevenLabs, Luvvoice or Murf.",
+    "h1": "Choose a text to speech alternative by task",
+    "intro": "Start with the job you need done: listen to a document, read an article in the browser, save an MP3, prepare narration, or hear another language. Each comparison below says who should choose the reader on this site and who should keep the tool they already use.",
+    "crumb": "Alternatives",
+    "action": { "href": "/free-text-to-speech", "label": "Try the free text to speech player" },
+    "sections": [
+      {
+        "title": "Find the comparison for your task",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Text to speech alternatives by task",
+            "headers": ["Your task", "Comparison", "Choose the alternative when", "Keep the other tool when"],
+            "rows": [
+              ["Listen on the web or a phone", "[Speechify alternative](/speechify-alternative)", "You want to paste text into a browser player without an account", "You want to stay in Speechify’s own web or phone workflow"],
+              ["Read a PDF", "[NaturalReader alternative](/naturalreader-alternative)", "You want to open a selectable PDF and check its text before listening", "You rely on NaturalReader’s document features or its OCR workflow"],
+              ["Read an article on a web page", "[Read Aloud alternative](/read-aloud-alternative)", "You want to paste or select article text and leave menus out", "You prefer the Read Aloud extension’s automatic page reading"],
+              ["Return to a long passage", "[TTSReader alternative](/ttsreader-alternative)", "You want to split long text into chapters and listen to each part", "You want TTSReader’s player and its saved position on the same device"],
+              ["Save speech as MP3", "[TTSMaker alternative](/ttsmaker-alternative)", "You want an MP3 made with a Microsoft neural voice on this site", "You want TTSMaker’s voice choices or its download terms"],
+              ["Prepare narration for editing", "[ElevenLabs alternative](/elevenlabs-alternative)", "You need a straightforward reading of a script or a reader extension", "You need a voice studio for editing a narration project"],
+              ["Listen in more than one language", "[Luvvoice alternative](/luvvoice-alternative)", "You want regional voice samples and a choice of language pages", "You prefer Luvvoice’s language presets and interface"],
+              ["Fit narration to a video", "[Murf alternative](/murf-alternative)", "You want to draft and time a short narration before exporting audio", "You want Murf’s studio for arranging narration with a production"]
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Tools you can use on this site",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "[Free text to speech](/free-text-to-speech) plays pasted text with Microsoft neural voices or browser voices.",
+              "[PDF reader aloud](/pdf-reader-aloud) opens a PDF and lets you review the extracted text.",
+              "[Read web pages aloud](/read-webpages-aloud) cleans an article before playback.",
+              "[Text to MP3](/text-to-mp3) downloads generated speech as an MP3.",
+              "[Compare voices](/compare-voices) plays recorded samples from the nine reader extensions. This directory compares tasks; the voice page compares recordings."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "ChatGPT text to speech alternatives",
+        "blocks": [
+          { "type": "p", "text": "If you listen to answers inside ChatGPT, the [GPT Reader comparison directory](https://www.gpt-reader.com/blog/gpt-reader-vs-other-text-to-speech-tools) covers ChatGPT-focused alternatives." }
+        ]
+      }
+    ],
+    "faqs": [
+      { "question": "Which alternative should I try first?", "answer": "Choose the row that matches your task. For pasted text, start with the free text to speech player. For a PDF, start with the PDF reader." },
+      { "question": "Do these comparisons rank the tools?", "answer": "No. Each page describes the task each option suits and the reasons someone may prefer to keep the other tool." },
+      { "question": "Where can I hear the extension voices?", "answer": "Open Compare voices to play recorded samples from two reader extensions side by side." }
+    ],
+    "links": [
+      { "href": "/compare-voices", "label": "Compare recorded extension voices" },
+      { "href": "/blog", "label": "Text to speech guides" },
+      { "href": "/text-to-speech-chrome-extensions", "label": "Compare text to speech Chrome extensions" },
+      { "href": "https://www.gpt-reader.com/blog/gpt-reader-vs-other-text-to-speech-tools", "label": "ChatGPT text to speech alternatives on GPT Reader" }
+    ]
+  },
+  {
+    "path": "/blog",
+    "title": "Text to Speech Guides and Comparisons | AI Readers Blog",
+    "description": "Browse text to speech guides for converting text, reading PDFs and studying, plus guides to nine reader extensions and comparisons of ChatGPT, Gemini and Claude voices.",
+    "h1": "Text to speech guides and comparisons",
+    "intro": "Find a guide by the task in front of you: convert text into speech, listen to a PDF, study with audio, install a reader, or compare voices from different providers.",
+    "crumb": "Blog",
+    "action": { "href": "/blog/how-to-convert-text-to-speech", "label": "Read how to convert text to speech" },
+    "sections": [
+      {
+        "title": "Guides by task",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "[How to convert text to speech](/blog/how-to-convert-text-to-speech): rewrite dates, lists and pauses before generating audio.",
+              "[How to read a PDF aloud](/blog/how-to-read-pdf-aloud): handle selectable text, two-column pages and scanned pages.",
+              "[Text to speech for students](/blog/text-to-speech-for-students): listen to a handout, an EPUB chapter or review notes.",
+              "[Read web pages aloud](/read-webpages-aloud): remove menus from an article and listen to the selected text.",
+              "[Text to speech is not working](/help/text-to-speech-not-working): check silent voices, generation errors and blocked playback."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Guides for the nine reader extensions",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "[ChatGPT text to speech guide](/chatgpt-text-to-speech) for ChatGPT Reader on chatgpt.com.",
+              "[Google text to speech guide](/google-text-to-speech) for Google Reader with PDFs and web pages.",
+              "[Gemini text to speech guide](/gemini-text-to-speech) for Gemini Reader on gemini.google.com.",
+              "[Claude text to speech guide](/claude-text-to-speech) for Claude Reader on claude.ai.",
+              "[Grok text to speech guide](/grok-text-to-speech) for Grok Reader on grok.com.",
+              "[Qwen text to speech guide](/qwen-text-to-speech) for Qwen Reader on chat.qwen.ai.",
+              "[Pi text to speech guide](/pi-text-to-speech) for Pi Reader on pi.ai.",
+              "[Mistral text to speech guide](/mistral-text-to-speech) for Mistral Reader on chat.mistral.ai.",
+              "[Clipchamp text to speech guide](/clipchamp-text-to-speech) for Clipchamp Reader on app.clipchamp.com."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Provider comparisons",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "[ChatGPT vs Gemini text to speech](/chatgpt-vs-gemini-text-to-speech)",
+              "[Claude vs ChatGPT read aloud](/claude-vs-chatgpt-read-aloud)",
+              "[Compare recorded extension voices](/compare-voices)",
+              "[Text to speech alternatives](/alternatives), including Speechify, NaturalReader, Read Aloud, TTSReader, TTSMaker, ElevenLabs, Luvvoice and Murf"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Installation and help",
+        "blocks": [
+          { "type": "p", "text": "Use the [installation guide](/install) to choose a reader and browser. The [help center](/help) groups questions about websites, providers, stores, permissions, accounts, downloads and privacy." }
+        ]
+      }
+    ],
+    "faqs": [
+      { "question": "Which guide should I open for a scanned PDF?", "answer": "The guide to reading a PDF aloud explains scanned pages and optical character recognition, and links to the PDF reader." },
+      { "question": "Where do I compare extensions before installing?", "answer": "Use the Chrome extension comparison to filter the nine readers, or Compare voices to hear their recorded samples." }
+    ],
+    "links": [
+      { "href": "/help", "label": "Help center" },
+      { "href": "/alternatives", "label": "Text to speech alternatives" },
+      { "href": "/install", "label": "Install a reader extension" }
+    ]
+  },
+  {
+    "path": "/blog/how-to-convert-text-to-speech",
+    "title": "How to Convert Text to Speech: Dates, Lists and Pauses | AI Readers",
+    "description": "Rewrite dates, lists and missing pauses before converting text to speech. Listen to the text before and after each rewrite, then download the audio as MP3.",
+    "h1": "How to convert text to speech with clearer dates, lists and pauses",
+    "intro": "Text that is easy to read on a screen can sound unclear when spoken. Prepare three kinds of text for listening: an ambiguous date, a bulleted list and a sentence without pauses. Play the original and the rewritten version, then save the version you prefer.",
+    "parent": { "href": "/blog", "label": "Blog" },
+    "crumb": "Convert text to speech",
+    "tool": "conversion",
+    "action": { "href": "/text-to-mp3", "label": "Convert text to an MP3" },
+    "sections": [
+      {
+        "title": "Rewrite a date",
+        "blocks": [
+          { "type": "p", "text": "Before: “The ferry leaves on 03/04 at 6:40.” The numbers 03/04 can mean March 4 or April 3, depending on the date format the reader expects." },
+          { "type": "p", "text": "After: “The ferry leaves on the third of April at six forty.” Writing the date in words removes the ambiguity." },
+          { "type": "audio", "src": "/voice-samples/library/en-us-jennyneural.mp3", "label": "Microsoft neural voice sample: Jenny, English (United States). This is a published voice sample, separate from the date example." }
+        ]
+      },
+      {
+        "title": "Turn a list into a sentence",
+        "blocks": [
+          { "type": "pre", "text": "Before:\nBring:\n- ticket\n- map\n- coat" },
+          { "type": "p", "text": "After: “Bring a ticket, a map and a coat.” A sentence avoids speaking list symbols and gives the items a natural sequence." }
+        ]
+      },
+      {
+        "title": "Add pauses",
+        "blocks": [
+          { "type": "p", "text": "Before: “Nina checked the map then she chose the second route and walked home”." },
+          { "type": "p", "text": "After: “Nina checked the map. Then she chose the second route, and walked home.” Full stops and commas mark places where the listener can follow a change of idea." },
+          { "type": "audio", "src": "/voice-samples/library/en-gb-sonianeural.mp3", "label": "Microsoft neural voice sample: Sonia, English (United Kingdom). This is a published voice sample." }
+        ]
+      },
+      {
+        "title": "Convert and download",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              "Choose an example above and play the text before rewriting with a browser voice.",
+              "Play the rewritten text with a Microsoft neural voice or a browser voice.",
+              "Edit the rewritten text if a name or number still sounds unclear.",
+              "Download the audio, or open [text to MP3](/text-to-mp3) to save speech.mp3.",
+              "To use a reader extension instead, choose one from the [extension comparison](/text-to-speech-chrome-extensions)."
+            ]
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      { "question": "Should I change every date before converting text?", "answer": "Change a date when its numeric form could be understood in more than one way. Listen to the result to check how it is spoken." },
+      { "question": "Can I download the converted speech?", "answer": "Yes. The Microsoft neural voice controls can download an MP3. The text to MP3 page also saves generated speech as speech.mp3." },
+      { "question": "Are the voice samples recordings of these examples?", "answer": "No. They are published samples of Microsoft neural voices. Use the playback buttons in the editor to hear the example text." }
+    ],
+    "links": [
+      { "href": "/blog", "label": "All text to speech guides" },
+      { "href": "/text-to-mp3", "label": "Text to MP3" },
+      { "href": "/free-text-to-speech", "label": "Free text to speech" },
+      { "href": "https://www.gpt-reader.com/blog/how-to-convert-text-to-speech", "label": "Convert ChatGPT text to speech on GPT Reader" }
+    ]
+  },
+  {
+    "path": "/blog/how-to-read-pdf-aloud",
+    "title": "How to Read a PDF Aloud: Selectable, Two-Column and Scanned Pages | AI Readers",
+    "description": "Learn how to read selectable PDFs, two-column PDFs and scanned pages aloud. Check reading order, use optical character recognition for scans, and choose a PDF reader.",
+    "h1": "How to read a PDF aloud",
+    "intro": "A PDF can contain selectable text, columns that are stored in an awkward order, or a picture of a page. Open the sample that matches your document, check the extracted text, and listen only after the reading order is right.",
+    "parent": { "href": "/blog", "label": "Blog" },
+    "crumb": "Read a PDF aloud",
+    "action": { "href": "/pdf-reader-aloud", "label": "Open the PDF reader" },
+    "sections": [
+      {
+        "title": "Three kinds of PDF",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "PDF samples and what to check",
+            "headers": ["PDF type", "Sample", "What to check"],
+            "rows": [
+              ["Selectable text", "[reading-sample.pdf](/reading-sample.pdf)", "The preview begins with “The last ferry” and includes the paragraph about Nina. Delete the practice instructions if you do not want them read."],
+              ["Two columns", "[two-column-sample.pdf](/two-column-sample.pdf)", "Check whether the preview reads down one column before the next. Rearrange the text if the columns are interleaved."],
+              ["Scanned page", "[scanned-sample.pdf](/scanned-sample.pdf)", "If no selectable text is found, run optical character recognition and check the recognized words."]
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Read a selectable PDF",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              "Open the [PDF reader](/pdf-reader-aloud).",
+              "Choose a PDF from your device, or load the sample PDF.",
+              "Select the page range you want.",
+              "Read the preview and remove text you do not want spoken.",
+              "Choose a voice and play the text."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Fix the order of two columns",
+        "blocks": [
+          { "type": "p", "text": "PDF text can be extracted in the order stored in the file. If a two-column page was stored row by row, the preview can jump between the left and right columns." },
+          { "type": "p", "text": "Copy the preview into a text editor, place the left column before the right column, and play the reordered text. The [Google text to speech guide](/google-text-to-speech) shows a column-order example." }
+        ]
+      },
+      {
+        "title": "Make a scanned page readable",
+        "blocks": [
+          { "type": "p", "text": "A scanned page is an image. Optical character recognition, or OCR, converts the image into text that can be selected and read aloud." },
+          {
+            "type": "steps",
+            "items": [
+              "Use an OCR tool you trust to create a searchable copy of the scan.",
+              "Open the searchable copy in the PDF reader.",
+              "Compare names, numbers and punctuation with the image.",
+              "Correct mistakes in the preview before listening."
+            ]
+          },
+          { "type": "p", "text": "If the document contains private information, check how the OCR tool handles uploaded files before you use it." }
+        ]
+      },
+      {
+        "title": "Choose a reader",
+        "blocks": [
+          { "type": "p", "text": "Use the browser PDF reader for a file on your device. [Google Reader](/google-reader) reads PDFs and documents in its extension. If you currently use NaturalReader for documents, see the [NaturalReader alternative](/naturalreader-alternative)." }
+        ]
+      }
+    ],
+    "faqs": [
+      { "question": "Why does my scanned PDF say that no text was found?", "answer": "The page may contain an image without a text layer. Create a searchable copy with OCR, then open that copy." },
+      { "question": "Can I listen to part of a PDF?", "answer": "Yes. Choose a page range in the PDF reader and edit the preview before playback." },
+      { "question": "Can password-protected PDFs be opened?", "answer": "Password-protected files cannot be opened in the PDF reader on this site. Use an unlocked copy that you are allowed to read." }
+    ],
+    "links": [
+      { "href": "/blog", "label": "All text to speech guides" },
+      { "href": "/pdf-reader-aloud", "label": "PDF reader aloud" },
+      { "href": "/naturalreader-alternative", "label": "NaturalReader alternative" },
+      { "href": "/help", "label": "Help center" },
+      { "href": "https://www.gpt-reader.com/blog/how-to-read-pdf-aloud", "label": "Read a PDF aloud with ChatGPT on GPT Reader" }
+    ]
+  },
+  {
+    "path": "/blog/text-to-speech-for-students",
+    "title": "Text to Speech for Students: Handouts, EPUB Chapters and Notes | AI Readers",
+    "description": "Use text to speech for a course handout, an EPUB chapter and review notes. Check accessible text, choose a playback speed and follow a study checklist.",
+    "h1": "Text to speech for students",
+    "intro": "Listen to study material in three forms: a course handout saved as a PDF, a chapter from an EPUB, and short notes for review. Check that the text is readable, choose a comfortable speed, and return to any passage you want to review.",
+    "parent": { "href": "/blog", "label": "Blog" },
+    "crumb": "Text to speech for students",
+    "action": { "href": "/epub-reader-aloud", "label": "Listen to an EPUB chapter" },
+    "sections": [
+      {
+        "title": "A course handout",
+        "blocks": [
+          { "type": "p", "text": "Open [reading-sample.pdf](/reading-sample.pdf) in the [PDF reader](/pdf-reader-aloud). The sample contains the heading “The last ferry” and the paragraph “The last ferry left the island at dusk. As the lighthouse blinked twice, Nina unfolded the map and found a second route home.”" },
+          { "type": "p", "text": "The sample also contains practice instructions. Remove them from the preview if they are not part of what you want to study. If a handout is a scan, follow the [PDF guide](/blog/how-to-read-pdf-aloud)." }
+        ]
+      },
+      {
+        "title": "An EPUB chapter",
+        "blocks": [
+          { "type": "p", "text": "Download [sample-book.epub](/sample-book.epub) and open it in the [EPUB reader](/epub-reader-aloud). Choose one chapter, check its text, and listen to that chapter before moving to the next." },
+          { "type": "p", "text": "Use an EPUB you are allowed to read. Some EPUB files have restrictions that prevent them from being opened." }
+        ]
+      },
+      {
+        "title": "Review notes",
+        "blocks": [
+          { "type": "pre", "text": "Review notes: ferry routes\n\n1. The last ferry left at dusk.\n2. Nina found a second route on the map.\n3. The lighthouse blinked twice." },
+          { "type": "p", "text": "Paste the notes into [free text to speech](/free-text-to-speech). Numbered points give each fact its own line, which makes it easier to pause between them." }
+        ]
+      },
+      {
+        "title": "Playback speed",
+        "blocks": [
+          { "type": "p", "text": "The browser voice controls let you adjust playback speed. Start at normal speed for unfamiliar material, slow down for difficult passages, and use a faster speed only if you can still follow the words." },
+          { "type": "p", "text": "Reader extensions have their own speed controls and limits. Check the extension you use for its available speeds." }
+        ]
+      },
+      {
+        "title": "Study checklist",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Confirm that you can select the text, or use OCR for a scan.",
+              "Check the order of columns, headings and lists.",
+              "Choose one section or chapter to listen to.",
+              "Set a speed that lets you follow the material.",
+              "Write down terms you want to check after listening.",
+              "Replay the section that contains those terms."
+            ]
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      { "question": "Can I listen to lecture notes?", "answer": "Yes. Paste notes into the free text to speech player, or open a document in the matching reader." },
+      { "question": "What if my textbook is a scanned PDF?", "answer": "A scan needs optical character recognition before its text can be read aloud. Check the recognized text against the page." },
+      { "question": "Can listening replace reading the material?", "answer": "Listening is one way to review. Keep the text available so you can check names, figures and references." }
+    ],
+    "links": [
+      { "href": "/blog", "label": "All text to speech guides" },
+      { "href": "/epub-reader-aloud", "label": "EPUB reader aloud" },
+      { "href": "/pdf-reader-aloud", "label": "PDF reader aloud" },
+      { "href": "https://www.gpt-reader.com/blog/text-to-speech-for-students", "label": "Text to speech for students on GPT Reader" }
+    ]
+  },
+  {
+    "path": "/elevenlabs-alternative",
+    "title": "ElevenLabs Alternative for Narration and Reading Aloud | AI Readers",
+    "description": "Compare ElevenLabs with a browser text to speech tool and reader extensions for one narration. Check editing, voices, export and when a voice studio is the better fit.",
+    "h1": "ElevenLabs alternative for narration and reading aloud",
+    "intro": "Choose a browser text to speech tool or a reader extension if you want to hear a script or save straightforward narration. Keep ElevenLabs if your project needs the editing and voice options of its voice studio. Compare both approaches with the same short narration.",
+    "crumb": "ElevenLabs alternative",
+    "action": { "href": "/voice-over-generator", "label": "Create a narration" },
+    "sections": [
+      {
+        "title": "Who should choose each option",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Choose the [voice over generator](/voice-over-generator) if you want to turn a short script into narration with a Microsoft neural voice and download the audio.",
+              "Choose a [reader extension](/text-to-speech-chrome-extensions) if you want to listen to text inside a provider website or from a document.",
+              "Keep [ElevenLabs](https://elevenlabs.io/text-to-speech) if you want to produce narration in its text to speech studio and use the voice and editing options available there."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "One narration, two workflows",
+        "blocks": [
+          { "type": "pre", "text": "Welcome to the harbour walk. Our tour starts at the old pier and follows the waterfront. Look for the lighthouse on your left as we reach the bend." },
+          {
+            "type": "steps",
+            "items": [
+              "Paste the narration into the voice over generator on this site.",
+              "Choose a Microsoft neural voice and generate the audio.",
+              "Listen for the pronunciation of “harbour” and the pause before “Look for the lighthouse”.",
+              "If a word needs a change, edit the script and generate it again.",
+              "Download the audio for your project.",
+              "To compare, use the same script in ElevenLabs and check the editing controls and export options offered there."
+            ]
+          },
+          { "type": "audio", "src": "/voice-samples/styles/narrator--en-us-christopherneural.mp3", "label": "Microsoft neural narrator sample: Christopher, English (United States)" }
+        ]
+      },
+      {
+        "title": "Feature comparison",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Narration workflows",
+            "headers": ["Feature", "AI Readers voice over generator", "Reader extensions", "ElevenLabs"],
+            "rows": [
+              ["Input", "A narration script entered on the page", "Text, selections or documents, depending on the extension", "Text entered in ElevenLabs text to speech"],
+              ["Voices", "Microsoft neural voices", "Voices from the selected reader’s provider", "Voices offered by ElevenLabs"],
+              ["Editing", "Edit the script and generate the narration again", "Edit the text before playback", "Use the editing options in the ElevenLabs studio"],
+              ["Export", "Download the generated audio", "Download audio from the extension, subject to its limits", "Use the export options offered by ElevenLabs"]
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Practical limitations",
+        "blocks": [
+          { "type": "p", "text": "The voice over generator creates audio from the script you enter. Changing the wording means editing the script and generating again. Reader extensions read with the voice selected for that passage. Check each product’s current terms before using audio in a published project." }
+        ]
+      },
+      {
+        "title": "Reasons to keep ElevenLabs",
+        "blocks": [
+          { "type": "p", "text": "Keep ElevenLabs if your narration belongs to a larger voice project that you edit in its studio, or if you prefer a voice available there. A studio workflow can suit production work that needs more than playback and a downloaded file." }
+        ]
+      }
+    ],
+    "faqs": [
+      { "question": "Can I make narration without installing an extension?", "answer": "Yes. Use the voice over generator on this site and enter your script." },
+      { "question": "Can I edit a word after generating audio?", "answer": "Edit the script and generate the audio again. Listen to the new file before using it." },
+      { "question": "Which reader extension suits narration?", "answer": "Clipchamp Reader creates narration audio from text and can download it as MP3. Compare the other extensions on the extension comparison page." }
+    ],
+    "links": [
+      { "href": "/alternatives", "label": "Text to speech alternatives" },
+      { "href": "/voice-over-generator", "label": "Voice over generator" },
+      { "href": "/clipchamp-reader", "label": "Clipchamp Reader" },
+      { "href": "https://www.gpt-reader.com/chatgpt-elevenlabs-alternative", "label": "ElevenLabs alternative for ChatGPT answers" }
+    ]
+  },
+  {
+    "path": "/help",
+    "title": "AI Readers Help: Installation, Playback, Downloads and Privacy",
+    "description": "Find help for the AI Readers website and reader extensions: installation, browser stores, permissions, provider accounts, audio downloads, playback problems and privacy.",
+    "h1": "AI Readers help",
+    "intro": "Choose the topic that matches where the problem happened. The website tools and the browser extensions have separate steps, so start with the place where you were listening.",
+    "crumb": "Help",
+    "action": { "href": "/help/text-to-speech-not-working", "label": "Fix text to speech that is not working" },
+    "sections": [
+      {
+        "title": "Help by topic",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Help topics",
+            "headers": ["Topic", "Where to go"],
+            "rows": [
+              ["Website tools", "[Free text to speech](/free-text-to-speech), [PDF reader](/pdf-reader-aloud), [EPUB reader](/epub-reader-aloud) and [text to MP3](/text-to-mp3)"],
+              ["Provider websites", "[Nine reader extensions](/text-to-speech-chrome-extensions), with the site where each extension runs"],
+              ["Browser stores", "[Install a reader](/install) and choose Chrome, Firefox or Microsoft Edge"],
+              ["Permissions", "Review the permissions shown by the browser during installation. Microphone questions for transcription are covered in [GPT Reader microphone help](https://www.gpt-reader.com/help/microphone-permission)."],
+              ["Accounts", "The extension comparison lists the sign-in details for each reader."],
+              ["Downloads", "[Text to MP3](/text-to-mp3). Free extension downloads are limited to about five minutes, and paid plans support longer downloads."],
+              ["Privacy", "[Privacy policy](/privacy-policy)"],
+              ["Playback problems", "[Text to speech is not working](/help/text-to-speech-not-working)"]
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Provider guides",
+        "blocks": [
+          {
+            "type": "links",
+            "items": [
+              { "href": "/gpt-reader", "label": "ChatGPT Reader" },
+              { "href": "/google-reader", "label": "Google Reader" },
+              { "href": "/gemini-reader", "label": "Gemini Reader" },
+              { "href": "/claude-reader", "label": "Claude Reader" },
+              { "href": "/grok-reader", "label": "Grok Reader" },
+              { "href": "/qwen-reader", "label": "Qwen Reader" },
+              { "href": "/pi-reader", "label": "Pi Reader" },
+              { "href": "/mistral-reader", "label": "Mistral Reader" },
+              { "href": "/clipchamp-reader", "label": "Clipchamp Reader" }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Speech to text",
+        "blocks": [
+          { "type": "p", "text": "For dictation and transcription of recordings, use [GPT Reader transcription](https://www.gpt-reader.com/transcribe-audio-chrome). If transcription fails, see [transcription troubleshooting](https://www.gpt-reader.com/help/transcription-not-working)." }
+        ]
+      }
+    ],
+    "faqs": [
+      { "question": "Do I need an account to use the website player?", "answer": "The free text to speech tool on this site does not need an account." },
+      { "question": "Where do I install an extension?", "answer": "Open the installation guide, choose a reader and a browser, and follow the link to that store listing." },
+      { "question": "Where can I report a problem?", "answer": "Check the troubleshooting guide first. The privacy policy explains how information is handled on this site." }
+    ],
+    "links": [
+      { "href": "/install", "label": "Install a reader extension" },
+      { "href": "/free-text-to-speech", "label": "Free text to speech" },
+      { "href": "/blog", "label": "Text to speech guides" },
+      { "href": "https://www.gpt-reader.com/help", "label": "GPT Reader help" }
+    ]
+  },
+  {
+    "path": "/help/text-to-speech-not-working",
+    "title": "Text to Speech Not Working: Fix Playback and Generation | AI Readers",
+    "description": "Troubleshoot text to speech that is silent or fails to generate. Check device voices, Microsoft voice generation, blocked playback, offline use and provider sign-in.",
+    "h1": "Text to speech is not working",
+    "intro": "First identify whether you were using a tool on this website or a reader extension. Then check the cause that matches what you saw: no sound, a generation error, playback that would not start, no connection, or a provider session that needs sign-in.",
+    "parent": { "href": "/help", "label": "Help" },
+    "crumb": "Text to speech not working",
+    "action": { "href": "/free-text-to-speech", "label": "Try the free text to speech player" },
+    "sections": [
+      {
+        "title": "Website tools",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Website playback problems",
+            "headers": ["Problem", "What to try"],
+            "rows": [
+              ["A device voice is silent", "Check the device volume and audio output. Choose another browser voice. Voices marked Device use local speech."],
+              ["No browser voices appear", "Reload the page and wait for the voice list. If the list stays empty, try Microsoft neural voice instead."],
+              ["Microsoft generation fails", "Check your internet connection, try a shorter passage, and generate again. Microsoft neural voices are online server voices."],
+              ["Playback is blocked", "Press the play button directly. If the browser blocks audio, allow sound for the site and try again."],
+              ["You are offline", "An online voice needs a connection. A voice marked Device may work without one if it is installed on your device."]
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Reader extensions",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Extension playback problems",
+            "headers": ["Problem", "What to try"],
+            "rows": [
+              ["The extension asks you to sign in", "Sign in to the provider named by the extension. ChatGPT Reader asks for ChatGPT sign-in, and Claude Reader asks for Claude sign-in."],
+              ["A usage limit is reported", "Wait and try again later. Some extensions suggest signing in to another provider account when a limit is reached."],
+              ["Playback stops", "Refresh the provider page, check that you are signed in, and retry a shorter passage."],
+              ["The extension is missing from Edge", "Google Reader has no Edge listing in this catalog. Use Chrome or Firefox, or choose an extension with an Edge listing."],
+              ["A document has no text", "A scanned PDF needs optical character recognition before it can be read aloud."]
+            ]
+          }
+        ]
+      },
+      {
+        "title": "If the provider is unavailable",
+        "blocks": [
+          { "type": "p", "text": "Paste the text into the [free text to speech player](/free-text-to-speech). It uses Microsoft neural voices or browser voices and does not need a provider account." }
+        ]
+      }
+    ],
+    "faqs": [
+      { "question": "Why can I hear a recording but not generated speech?", "answer": "Check which speech engine is selected. A Microsoft neural voice needs a connection, while a device voice depends on voices installed in the browser or system." },
+      { "question": "Does the extension use the same voices as the website?", "answer": "The website uses Microsoft neural voices or browser voices. Each extension uses voices from its own provider." },
+      { "question": "What should I do if transcription is not working?", "answer": "Transcription is handled by GPT Reader. See its transcription troubleshooting guide." }
+    ],
+    "links": [
+      { "href": "/help", "label": "Help center" },
+      { "href": "/free-text-to-speech", "label": "Free text to speech" },
+      { "href": "/install", "label": "Install a reader extension" },
+      { "href": "https://www.gpt-reader.com/help/read-aloud-not-working", "label": "ChatGPT read aloud not working" }
+    ]
+  },
+  {
+    "path": "/install",
+    "title": "Install a Text to Speech Reader Extension for Chrome, Firefox or Edge | AI Readers",
+    "description": "Choose one of nine reader extensions and install it in Chrome, Firefox or Microsoft Edge. Review permissions, sign in to the provider and play your first passage.",
+    "h1": "Install a text to speech reader extension",
+    "intro": "Choose the reader whose voices or provider you want, then choose your browser. The selector opens the matching store listing and lists the steps from installation to first playback.",
+    "crumb": "Install",
+    "tool": "install",
+    "action": { "href": "/text-to-speech-chrome-extensions", "label": "Compare the nine reader extensions" },
+    "sections": [
+      {
+        "title": "Choose a provider",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "[ChatGPT Reader](/gpt-reader) runs on chatgpt.com.",
+              "[Google Reader](/google-reader) reads web pages and documents.",
+              "[Gemini Reader](/gemini-reader) runs on gemini.google.com.",
+              "[Claude Reader](/claude-reader) runs on claude.ai.",
+              "[Grok Reader](/grok-reader) runs on grok.com.",
+              "[Qwen Reader](/qwen-reader) runs on chat.qwen.ai.",
+              "[Pi Reader](/pi-reader) runs on pi.ai.",
+              "[Mistral Reader](/mistral-reader) runs on chat.mistral.ai.",
+              "[Clipchamp Reader](/clipchamp-reader) runs on app.clipchamp.com."
+            ]
+          },
+          { "type": "p", "text": "Hear recorded samples on [Compare voices](/compare-voices) before choosing." }
+        ]
+      },
+      {
+        "title": "Unsupported combinations",
+        "blocks": [
+          { "type": "p", "text": "Google Reader has Chrome and Firefox listings, and this catalog has no Edge listing for it. On Microsoft Edge, choose another reader, such as Gemini Reader." },
+          { "type": "p", "text": "The extensions install in desktop browsers. On a phone or tablet, use the [free text to speech player](/free-text-to-speech) in the browser." }
+        ]
+      },
+      {
+        "title": "Permissions and accounts",
+        "blocks": [
+          { "type": "p", "text": "The browser shows the permissions requested by an extension before installation. Review them and continue if you agree. Sign-in requirements differ by reader and are listed in the selector and on each reader’s page." }
+        ]
+      }
+    ],
+    "faqs": [
+      { "question": "Can I install a reader on my phone?", "answer": "These extensions install in desktop browsers. Use the website player on a phone or tablet." },
+      { "question": "Which readers work in Microsoft Edge?", "answer": "ChatGPT Reader, Gemini Reader, Claude Reader, Grok Reader, Qwen Reader, Pi Reader, Mistral Reader and Clipchamp Reader have Edge listings. Google Reader does not have one in this catalog." },
+      { "question": "Do I need to install an extension to listen?", "answer": "No. The free text to speech player reads pasted text in the browser." }
+    ],
+    "links": [
+      { "href": "/help", "label": "Help center" },
+      { "href": "/text-to-speech-chrome-extensions", "label": "Compare text to speech Chrome extensions" },
+      { "href": "/help/text-to-speech-not-working", "label": "Text to speech not working" },
+      { "href": "https://www.gpt-reader.com/install", "label": "Install GPT Reader" }
+    ]
+  },
+  {
+    "path": "/luvvoice-alternative",
+    "title": "Luvvoice Alternative for Multilingual Text to Speech | AI Readers",
+    "description": "Compare Luvvoice with AI Readers for a bilingual passage. Listen to regional Spanish and Urdu voices, separate interface language from speech language, and download MP3 audio.",
+    "h1": "Luvvoice alternative for multilingual text to speech",
+    "intro": "Choose AI Readers if you want language pages with regional voice samples and MP3 downloads from Microsoft neural voices. Keep Luvvoice if you prefer its language presets and interface. Use a bilingual passage to see how each language is handled.",
+    "crumb": "Luvvoice alternative",
+    "action": { "href": "/languages", "label": "Choose a language" },
+    "sections": [
+      {
+        "title": "Who should choose each option",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Choose AI Readers to compare regional voices for a language, such as Spanish voices for Mexico and Spain, and to generate MP3 audio from your text.",
+              "Keep [Luvvoice](https://luvvoice.com/) if its language presets and voice selection suit the text you want to convert."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A bilingual passage",
+        "blocks": [
+          { "type": "pre", "text": "English: The library is closed on Sundays.\nSpanish: La biblioteca está cerrada los domingos." },
+          { "type": "p", "text": "Generate the English line with an English voice and the Spanish line with a Spanish voice. A voice is intended for the language it is listed under, so separating the lines lets you choose the matching voice for each." },
+          { "type": "audio", "src": "/voice-samples/languages/spanish--es-MX-BeatrizNeural.mp3", "label": "Spanish voice sample: Beatriz, Mexico" },
+          { "type": "audio", "src": "/voice-samples/languages/spanish--es-ES-AbrilNeural.mp3", "label": "Spanish voice sample: Abril, Spain" },
+          { "type": "pre", "text": "السلام علیکم! ہماری ملاقات کل شام 5:30 بجے لاہور کے گلبرگ میں ہوگی۔", "dir": "rtl", "lang": "ur" },
+          { "type": "audio", "src": "/voice-samples/languages/urdu--ur-PK-UzmaNeural.mp3", "label": "Urdu voice sample: Uzma, Pakistan" },
+          { "type": "p", "text": "Open the [Spanish language page](/language/spanish) or the [Urdu language page](/language/urdu) to hear more regional voices." }
+        ]
+      },
+      {
+        "title": "Interface language and speech language",
+        "blocks": [
+          { "type": "p", "text": "The language of a website’s menus and buttons is separate from the language spoken by a voice. Changing the interface language does not by itself choose the language of the speech. Select a voice for the language of your text." }
+        ]
+      },
+      {
+        "title": "Feature comparison",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Multilingual text to speech",
+            "headers": ["Feature", "AI Readers", "Luvvoice"],
+            "rows": [
+              ["Languages", "[75 language pages](/languages) with voice samples", "Languages offered by Luvvoice"],
+              ["Regional voices", "Samples grouped by region, such as Mexico and Spain for Spanish", "Voices and presets offered by Luvvoice"],
+              ["Output", "MP3 from the text to MP3 tool", "Output options offered by Luvvoice"],
+              ["Account", "The website player does not need an account", "Check Luvvoice for its account requirements"]
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Practical limitations",
+        "blocks": [
+          { "type": "p", "text": "Recorded clips on extension pages are English samples and do not show how that extension reads another language. Test a short passage in the language you need. Mixed-language text may need to be split so each part uses a suitable voice." }
+        ]
+      },
+      {
+        "title": "Reasons to keep Luvvoice",
+        "blocks": [
+          { "type": "p", "text": "Keep Luvvoice if you already use its language presets and are satisfied with how it reads your text. Check its current download and usage terms for your project." }
+        ]
+      }
+    ],
+    "faqs": [
+      { "question": "Can I hear Spanish voices from different regions?", "answer": "Yes. The Spanish language page includes samples for Mexico and Spain." },
+      { "question": "Does changing the website language change the voice?", "answer": "The interface language and the speech language are separate. Choose a voice that matches the language of the text." },
+      { "question": "Can I download multilingual speech as MP3?", "answer": "The text to MP3 tool downloads speech generated with a Microsoft neural voice as an MP3." }
+    ],
+    "links": [
+      { "href": "/alternatives", "label": "Text to speech alternatives" },
+      { "href": "/languages", "label": "Text to speech languages" },
+      { "href": "/text-to-mp3", "label": "Text to MP3" },
+      { "href": "https://www.gpt-reader.com/chatgpt-luvvoice-alternative", "label": "Luvvoice alternative for bilingual ChatGPT conversations" }
+    ]
+  },
+  {
+    "path": "/murf-alternative",
+    "title": "Murf Alternative for Short Narration and Voice Overs | AI Readers",
+    "description": "Compare Murf with AI Readers for a 15-second narration. Revise a script to fit the time, export audio, and see when Murf’s studio editing is the better choice.",
+    "h1": "Murf alternative for short narration",
+    "intro": "Choose AI Readers to draft a short narration, estimate its length and download the audio. Keep Murf if you want to edit narration as part of a production in its studio. Start with a narration intended to last about 15 seconds.",
+    "crumb": "Murf alternative",
+    "tool": "timing",
+    "action": { "href": "/youtube-voice-over", "label": "Prepare a YouTube voice over" },
+    "sections": [
+      {
+        "title": "Who should choose each option",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Choose the [voice over generator](/voice-over-generator) or [YouTube voice over](/youtube-voice-over) page to prepare a short script and download narration.",
+              "Keep [Murf](https://murf.ai/text-to-speech) if you want its studio tools for editing narration within a production."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A 15-second narration and a shorter revision",
+        "blocks": [
+          { "type": "p", "text": "Original: “Welcome to the harbour walk. Our tour starts at the old pier and follows the waterfront for fifteen minutes. Look for the lighthouse on your left as we reach the bend.”" },
+          { "type": "p", "text": "Shorter revision: “Welcome to the harbour walk. We start at the old pier. Look left for the lighthouse at the bend.”" },
+          { "type": "p", "text": "Paste each version into the timing worksheet. The estimate uses about 2.5 spoken words per second. Generate and listen to the audio to check the actual duration." }
+        ]
+      },
+      {
+        "title": "Feature comparison",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Short narration workflows",
+            "headers": ["Feature", "AI Readers", "Murf"],
+            "rows": [
+              ["Script", "Edit the narration text on the page", "Prepare narration in Murf"],
+              ["Timing", "Word count and estimated duration in the worksheet", "Timing tools offered in the Murf studio"],
+              ["Voices", "Microsoft neural voices", "Voices offered by Murf"],
+              ["Editing", "Revise the script and generate again", "Studio editing offered by Murf"],
+              ["Export", "Download generated audio", "Export options offered by Murf"]
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Practical limitations",
+        "blocks": [
+          { "type": "p", "text": "The worksheet estimates duration from word count. Pauses, names and speaking speed change the actual length. The tools on this site generate narration from text; they do not arrange audio on a video timeline." }
+        ]
+      },
+      {
+        "title": "Reasons to keep Murf",
+        "blocks": [
+          { "type": "p", "text": "Keep Murf if your narration needs to be edited together with other parts of a production, or if you prefer a voice available in Murf." }
+        ]
+      }
+    ],
+    "faqs": [
+      { "question": "How long will my narration be?", "answer": "The worksheet estimates duration from the number of words. Listen to the generated audio for the actual length." },
+      { "question": "Can I download the timing worksheet?", "answer": "Yes. Download it as a CSV file containing the script, word count, estimate and target." },
+      { "question": "Can I prepare narration for a video?", "answer": "Use the YouTube voice over page to prepare narration for scenes and download the audio." }
+    ],
+    "links": [
+      { "href": "/alternatives", "label": "Text to speech alternatives" },
+      { "href": "/youtube-voice-over", "label": "YouTube voice over" },
+      { "href": "/voice-over-generator", "label": "Voice over generator" },
+      { "href": "https://www.gpt-reader.com/chatgpt-murf-alternative", "label": "Murf alternative for a ChatGPT storyboard" }
+    ]
+  },
+  {
+    "path": "/read-aloud-alternative",
+    "title": "Read Aloud Extension Alternative for Web Pages | AI Readers",
+    "description": "Compare the Read Aloud browser extension with AI Readers and Google Reader for an article that contains menus. Check text extraction, keyboard controls and permissions.",
+    "h1": "Read Aloud extension alternative for web pages",
+    "intro": "Choose the article reader on this site if you want to paste an article, remove its menus and listen to the text you select. Choose Google Reader to read selected text on a web page from the context menu. Keep the Read Aloud extension if you prefer how it reads pages automatically.",
+    "crumb": "Read Aloud alternative",
+    "action": { "href": "/read-webpages-aloud", "label": "Open the article reader" },
+    "sections": [
+      {
+        "title": "Who should choose each option",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Choose [read web pages aloud](/read-webpages-aloud) to clean an article in the browser and play only the text you want.",
+              "Choose [Google Reader](/google-reader) to select text on a web page and use “Read Aloud Using Google Reader” from the context menu.",
+              "Keep the [Read Aloud extension](https://readaloud.app/) if you want it to read the page you have open using its own controls."
+            ]
+          },
+          { "type": "p", "text": "Read Aloud here means the third-party browser extension from readaloud.app. It is separate from the read aloud control that ChatGPT provides for its own replies." }
+        ]
+      },
+      {
+        "title": "An article with menus",
+        "blocks": [
+          { "type": "pre", "text": "Home · News · Contact · Subscribe\n\nThe last ferry\n\nThe last ferry left the island at dusk. As the lighthouse blinked twice, Nina unfolded the map and found a second route home.\n\nRelated stories · Privacy · Cookie settings" },
+          { "type": "p", "text": "If the menu lines are included, they are spoken along with the article. In the article reader, remove the sample menu lines or select the article paragraphs. On a web page, select only the article text before opening the Google Reader context menu." }
+        ]
+      },
+      {
+        "title": "Feature comparison",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Reading web pages aloud",
+            "headers": ["Feature", "Article reader on AI Readers", "Google Reader", "Read Aloud extension"],
+            "rows": [
+              ["Getting the text", "Paste the article or select part of the pasted text", "Select text on the page and use the context menu", "Reads text from the page using the extension"],
+              ["Menus", "Remove sample menu lines or select the article", "Leave menus out of the selection", "Depends on the text the extension reads from the page"],
+              ["Keyboard", "Controls can be reached with the keyboard", "Context menu and extension controls", "Keyboard controls offered by the extension"],
+              ["Installation", "No installation", "Chrome or Firefox extension", "Browser extension"],
+              ["Permissions", "Runs as a page on this site", "Review permissions during installation", "Review permissions during installation"]
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Practical limitations",
+        "blocks": [
+          { "type": "p", "text": "The article reader works with text you paste. It does not fetch a web address. Google Reader has no Microsoft Edge listing in this catalog." }
+        ]
+      },
+      {
+        "title": "Reasons to keep the Read Aloud extension",
+        "blocks": [
+          { "type": "p", "text": "Keep Read Aloud if you like starting playback on the page you are viewing and its controls fit your reading routine. Check its store listing for supported browsers and permissions." }
+        ]
+      }
+    ],
+    "faqs": [
+      { "question": "Is Read Aloud the same as ChatGPT’s read aloud feature?", "answer": "No. Read Aloud is a third-party browser extension. ChatGPT’s read aloud control plays replies inside ChatGPT." },
+      { "question": "Can the article reader open a link?", "answer": "No. Copy the article text and paste it into the reader." },
+      { "question": "How do I avoid hearing navigation menus?", "answer": "Select only the article paragraphs, or remove the menu lines before playback." }
+    ],
+    "links": [
+      { "href": "/alternatives", "label": "Text to speech alternatives" },
+      { "href": "/read-webpages-aloud", "label": "Read web pages aloud" },
+      { "href": "/google-reader", "label": "Google Reader" },
+      { "href": "https://www.gpt-reader.com/chatgpt-read-aloud-alternative", "label": "Read Aloud alternative for ChatGPT answers" }
+    ]
+  },
+  {
+    "path": "/read-webpages-aloud",
+    "title": "Read Web Pages Aloud: Listen to an Article Online | AI Readers",
+    "description": "Paste an article, remove navigation menus or select the paragraphs you want, and listen with a Microsoft neural voice or a browser voice. Includes context-menu steps for Google Reader.",
+    "h1": "Read web pages aloud",
+    "intro": "Paste the text of a web article into the reader below. Remove the menus, or select the part you want to hear, then play it. You can also select text directly on a page and send it to Google Reader from the context menu.",
+    "crumb": "Read web pages aloud",
+    "tool": "article",
+    "action": { "href": "/google-reader", "label": "See Google Reader for web pages" },
+    "sections": [
+      {
+        "title": "Listen to the article without the menus",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              "Copy the article from the web page and paste it into “Article with menus”.",
+              "Select the paragraphs you want and choose “Use selected text”, or choose “Remove sample menu lines” for the example.",
+              "Check “Text to read aloud”.",
+              "Choose a Microsoft neural voice or a browser voice and press play.",
+              "Download the audio if you want to listen later."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Use the context menu on a web page",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              "Install [Google Reader](/google-reader) for Chrome or Firefox.",
+              "Open the article and select the text you want to hear, leaving out navigation and related links.",
+              "Right-click the selection and choose “Read Aloud Using Google Reader”, or “Send selected text to Google Reader” to edit it first.",
+              "Choose a voice and play the selection."
+            ]
+          },
+          { "type": "p", "text": "Other reader extensions also offer context-menu options for selected text. See the [extension comparison](/text-to-speech-chrome-extensions)." }
+        ]
+      },
+      {
+        "title": "Web addresses",
+        "blocks": [
+          { "type": "p", "text": "The article reader uses the text you paste. It does not download a page from a web address. Copy the article text from your browser." }
+        ]
+      }
+    ],
+    "faqs": [
+      { "question": "Can I paste a URL?", "answer": "The reader does not fetch pages from URLs. Paste the article text instead." },
+      { "question": "Can I listen to only one paragraph?", "answer": "Yes. Select that paragraph in the article box and choose Use selected text." },
+      { "question": "Which extension reads selected text on web pages?", "answer": "Google Reader reads selected text through the context menu on web pages." }
+    ],
+    "links": [
+      { "href": "/google-reader", "label": "Google Reader" },
+      { "href": "/blog", "label": "Text to speech guides" },
+      { "href": "/read-aloud-alternative", "label": "Read Aloud extension alternative" },
+      { "href": "https://www.gpt-reader.com/read-webpages-aloud", "label": "Read web pages aloud with GPT Reader" }
+    ]
+  },
+  {
+    "path": "/text-to-speech-chrome-extensions",
+    "title": "Text to Speech Chrome Extensions: Compare Free AI Voice Readers | AI Readers",
+    "description": "Compare nine free text to speech Chrome extensions with AI voices. Filter by browser, PDF support and transcription, and check accounts, voices, documents and download limits.",
+    "h1": "Compare text to speech Chrome extensions",
+    "intro": "Compare nine reader extensions in one table, whether you are looking for a free text to speech Chrome extension, the best fit for a task, or an extension with AI voices. Filter by browser or task, then open the reader you want to install. To hear recorded voices, use Compare voices.",
+    "crumb": "Text to speech Chrome extensions",
+    "tool": "extensions",
+    "action": { "href": "/install", "label": "Choose an extension to install" },
+    "sections": [
+      {
+        "title": "Free, best and AI voice extensions",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Free: each extension has a free tier. Free audio downloads are limited to about five minutes, and paid plans support longer downloads. The website player works without an extension.",
+              "Best fit: choose by the site where you read, the documents you open and the browser you use. Google Reader reads web pages and documents. ChatGPT Reader includes transcription.",
+              "AI voices: each extension uses voices from its provider. Play the recordings on [Compare voices](/compare-voices)."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Other Chrome extensions",
+        "blocks": [
+          { "type": "p", "text": "If you are comparing other text to speech extensions, see the [Read Aloud extension alternative](/read-aloud-alternative), [Speechify alternative](/speechify-alternative) and [NaturalReader alternative](/naturalreader-alternative). The [alternatives directory](/alternatives) lists comparisons by task." }
+        ]
+      }
+    ],
+    "faqs": [
+      { "question": "Which extensions work in Microsoft Edge?", "answer": "Eight of the nine extensions have Edge listings. Google Reader has Chrome and Firefox listings." },
+      { "question": "Which extension includes transcription?", "answer": "ChatGPT Reader includes transcription and runs on chatgpt.com." },
+      { "question": "Do filters create separate pages?", "answer": "No. Filters change the table on this page and leave the address unchanged." },
+      { "question": "Can I listen without installing anything?", "answer": "Yes. Use the free text to speech player on this site." }
+    ],
+    "links": [
+      { "href": "/compare-voices", "label": "Compare recorded extension voices" },
+      { "href": "/install", "label": "Install a reader extension" },
+      { "href": "/alternatives", "label": "Text to speech alternatives" },
+      { "href": "https://www.gpt-reader.com/blog/best-text-to-speech-chrome-extensions", "label": "Text to speech Chrome extensions for ChatGPT" }
+    ]
+  },
+  {
+    "path": "/ttsmaker-alternative",
+    "title": "TTSMaker Alternative for Text to MP3 Downloads | AI Readers",
+    "description": "Compare TTSMaker with the AI Readers text to MP3 tool using a 30-second script. Follow the MP3 download steps and check duration, usage limits and licensing.",
+    "h1": "TTSMaker alternative for text to MP3",
+    "intro": "Choose the text to MP3 tool on this site if you want to turn a script into an MP3 with a Microsoft neural voice. Keep TTSMaker if you prefer its voices or download options. Follow the steps with a script of about 30 seconds.",
+    "crumb": "TTSMaker alternative",
+    "action": { "href": "/text-to-mp3", "label": "Convert text to MP3" },
+    "sections": [
+      {
+        "title": "Who should choose each option",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Choose [text to MP3](/text-to-mp3) to generate and download speech.mp3 from text you enter.",
+              "Keep [TTSMaker](https://ttsmaker.com/) if its voice selection and download workflow suit your script."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A 30-second script",
+        "blocks": [
+          { "type": "pre", "text": "Welcome to the harbour walk. Our tour starts at the old pier and follows the waterfront for fifteen minutes. Look for the lighthouse on your left as we reach the bend. At the end of the path, the ferry terminal is on your right. Please keep to the marked walkway, and ask a guide if you need help finding the return bus. Thank you for joining us today." },
+          {
+            "type": "steps",
+            "items": [
+              "Open text to MP3 and paste the script.",
+              "Choose a Microsoft neural voice.",
+              "Generate the speech and listen to it.",
+              "Download the file, which is saved as speech.mp3.",
+              "Play the downloaded file to check its length and pronunciation."
+            ]
+          },
+          { "type": "p", "text": "The script has about 75 words. At about 2.5 words per second, that is roughly 30 seconds. The generated audio determines the actual length." }
+        ]
+      },
+      {
+        "title": "Feature comparison",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Text to MP3 workflows",
+            "headers": ["Feature", "AI Readers text to MP3", "TTSMaker"],
+            "rows": [
+              ["Input", "Text entered on the page", "Text entered in TTSMaker"],
+              ["Voices", "Microsoft neural voices", "Voices offered by TTSMaker"],
+              ["Download", "MP3 file named speech.mp3", "Download formats offered by TTSMaker"],
+              ["Limits", "Check the tool for limits on the length of text", "Check TTSMaker for its usage limits"],
+              ["Usage rights", "Check the terms that apply to generated audio", "Check TTSMaker’s licensing terms"]
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Duration, quotas and licensing",
+        "blocks": [
+          { "type": "p", "text": "Longer scripts produce longer audio and may reach a length limit. Split a long script into sections if needed. Before publishing generated audio, review the terms of the service that produced it. Free audio downloads from the reader extensions are limited to about five minutes." }
+        ]
+      },
+      {
+        "title": "Reasons to keep TTSMaker",
+        "blocks": [
+          { "type": "p", "text": "Keep TTSMaker if you prefer one of its voices, need a language or format it offers, or rely on its licensing terms for your use." }
+        ]
+      }
+    ],
+    "faqs": [
+      { "question": "What file does the text to MP3 tool download?", "answer": "It downloads an MP3 named speech.mp3." },
+      { "question": "Can I use the MP3 in a public project?", "answer": "Check the terms that apply to the generated audio before publishing it." },
+      { "question": "How do I estimate the length of a script?", "answer": "Divide the word count by about 2.5 to estimate seconds, then listen to the audio to confirm." }
+    ],
+    "links": [
+      { "href": "/alternatives", "label": "Text to speech alternatives" },
+      { "href": "/text-to-mp3", "label": "Text to MP3" },
+      { "href": "/blog/how-to-convert-text-to-speech", "label": "How to convert text to speech" },
+      { "href": "https://www.gpt-reader.com/chatgpt-ttsmaker-alternative", "label": "TTSMaker alternative for ChatGPT replies" }
+    ]
+  },
+  {
+    "path": "/ttsreader-alternative",
+    "title": "TTSReader Alternative for Long Text and Audiobooks | AI Readers",
+    "description": "Compare TTSReader with AI Readers for listening to long text. Resume from a chapter, check browser voice availability, and understand local storage and recovery on the same device.",
+    "h1": "TTSReader alternative for long text",
+    "intro": "Choose the audiobook tool on this site if you want to divide long text into chapters and listen to one chapter at a time. Keep TTSReader if you prefer its player for returning to a long passage. Use chapter breaks to find your place again.",
+    "crumb": "TTSReader alternative",
+    "action": { "href": "/text-to-audiobook", "label": "Turn chapters into an audiobook" },
+    "sections": [
+      {
+        "title": "Who should choose each option",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Choose [text to audiobook](/text-to-audiobook) to split long text into chapters and listen chapter by chapter.",
+              "Keep [TTSReader](https://ttsreader.com/player/) if its player and the way it remembers your place suit long listening sessions."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Resume a long passage",
+        "blocks": [
+          { "type": "pre", "text": "Chapter 1: The Torn Corner\nElio found the map beneath a loose floorboard in the mapmaker’s shop.\n\nChapter 2: The River Road\nAt dawn, Elio followed the river road north, carrying the map in his coat.\n\nChapter 3: The Marked Bridge\nThe bridge stood where the carter had said, its arch cracked and covered in moss." },
+          {
+            "type": "steps",
+            "items": [
+              "Paste the text into the audiobook tool and separate it at the chapter headings.",
+              "Listen to one chapter.",
+              "Note the chapter and paragraph where you stop.",
+              "When you return, open that chapter and start from the noted paragraph."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Feature comparison",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Listening to long text",
+            "headers": ["Feature", "AI Readers audiobook tool", "TTSReader"],
+            "rows": [
+              ["Long text", "Divide text into chapters", "Listen in the TTSReader player"],
+              ["Finding your place", "Return to a chapter and paragraph", "Use the position kept by TTSReader"],
+              ["Voices", "Microsoft neural voices or browser voices", "Voices available in TTSReader"],
+              ["Storage", "Keep a copy of your text and your stopping point", "Text kept by TTSReader in the browser on the same device"]
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Browser voices, local storage and recovery",
+        "blocks": [
+          { "type": "p", "text": "Browser voices differ between devices and browsers. If a voice you used before is missing, choose another voice from the list or use a Microsoft neural voice." },
+          { "type": "p", "text": "Text stored locally in a browser stays on that device and browser. Clearing browser data can remove it, and it is not available on another device. Keep your own copy of long text so you can paste it again." }
+        ]
+      },
+      {
+        "title": "Practical limitations",
+        "blocks": [
+          { "type": "p", "text": "Chapter divisions help you restart near where you stopped, but you still need to note the paragraph. Very long chapters can be divided into smaller sections." }
+        ]
+      },
+      {
+        "title": "Reasons to keep TTSReader",
+        "blocks": [
+          { "type": "p", "text": "Keep TTSReader if you regularly continue long passages in its player and its saved text and position meet your needs on the device you use." }
+        ]
+      }
+    ],
+    "faqs": [
+      { "question": "How can I resume long text?", "answer": "Split it into chapters, note where you stopped, and restart from that chapter and paragraph." },
+      { "question": "Will saved text appear on another computer?", "answer": "Text stored locally in a browser remains on that device and browser. Keep a separate copy to use elsewhere." },
+      { "question": "Can I listen to an EPUB?", "answer": "Yes. Open it in the EPUB reader and choose a chapter." }
+    ],
+    "links": [
+      { "href": "/alternatives", "label": "Text to speech alternatives" },
+      { "href": "/text-to-audiobook", "label": "Text to audiobook" },
+      { "href": "/epub-reader-aloud", "label": "EPUB reader aloud" },
+      { "href": "https://www.gpt-reader.com/chatgpt-ttsreader-alternative", "label": "TTSReader alternative for long ChatGPT answers" }
+    ]
+  }
+]

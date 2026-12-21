@@ -913,3 +913,158 @@ Object.assign(AI_REVIEW, {
     answer: "No. You can paste text into the extension and download the narration as an audio file without building a video project.",
   }),
 });
+
+function addGapSections(path: string, sections: ReviewSection[]) {
+  AI_REVIEW[path] = [...(AI_REVIEW[path] || []), ...sections];
+}
+
+addGapSections("/chatgpt-vs-gemini-text-to-speech", [
+  {
+    title: "Who should choose ChatGPT Reader or Gemini Reader",
+    blocks: [
+      { type: "list", items: [
+        "Choose ChatGPT Reader if you listen to answers on chatgpt.com, want MP3, AAC or Opus downloads, or also need transcription.",
+        "Choose Gemini Reader if you listen on gemini.google.com and want to choose English voices labelled for the US, the UK or Australia.",
+      ] },
+      { type: "p", text: "The published clips above differ in length and wording, so they are not matched recordings of one passage. To compare the voices on the same words, paste the matched passage above into both extensions." },
+      { type: "p", text: "If you want to move text from Gemini to ChatGPT Reader, follow [switch from Gemini to ChatGPT Reader](https://www.gpt-reader.com/switch-from-gemini-to-chatgpt-reader). It explains which settings do not transfer." },
+      { type: "links", items: [
+        { href: "/compare-voices", label: "Compare recorded voices" },
+        { href: "/gemini-reader", label: "Gemini Reader" },
+      ] },
+    ],
+  },
+]);
+
+addGapSections("/claude-vs-chatgpt-read-aloud", [
+  {
+    title: "Who should choose Claude Reader or ChatGPT Reader",
+    blocks: [
+      { type: "list", items: [
+        "Choose Claude Reader if your explanations are written on claude.ai and you want to listen to them there.",
+        "Choose ChatGPT Reader if your answers are on chatgpt.com, or if you want to download audio as MP3, AAC or Opus.",
+      ] },
+      { type: "p", text: "To listen to a Claude explanation with ChatGPT Reader, follow [switch from Claude to ChatGPT Reader](https://www.gpt-reader.com/switch-from-claude-to-chatgpt-reader). It shows how to remove code and citations and copy the text manually." },
+      { type: "links", items: [
+        { href: "/compare-voices", label: "Compare recorded voices" },
+        { href: "/claude-reader", label: "Claude Reader" },
+      ] },
+    ],
+  },
+]);
+
+addGapSections("/compare-voices", [
+  {
+    title: "Compare alternatives and browser support",
+    blocks: [
+      { type: "p", text: "This page compares recorded voices. To choose a tool by task, such as reading a PDF or saving an MP3, use the [text to speech alternatives](/alternatives) directory. To check which reader extensions support your browser, filter the [text to speech Chrome extensions](/text-to-speech-chrome-extensions) table." },
+    ],
+  },
+]);
+
+addGapSections("/naturalreader-alternative", [
+  {
+    title: "Who should choose AI Readers or NaturalReader",
+    blocks: [
+      { type: "list", items: [
+        "Choose the PDF reader on this site if your PDF has selectable text and you want to check the extracted text before listening.",
+        "Keep [NaturalReader](https://www.naturalreaders.com/online/) if you use its document reader or need its OCR for scanned pages.",
+      ] },
+    ],
+  },
+  {
+    title: "A selectable PDF and a scanned page",
+    blocks: [
+      { type: "table", caption: "PDF samples", headers: ["Sample", "Contents", "Text extraction"], rows: [
+        ["[reading-sample.pdf](/reading-sample.pdf)", "One page with selectable text, titled “The last ferry”", "The PDF reader extracts the text and shows it in the preview."],
+        ["[scanned-sample.pdf](/scanned-sample.pdf)", "An image of a page with no selectable text", "The PDF reader reports that no selectable text was found. The page needs optical character recognition first."],
+        ["[two-column-sample.pdf](/two-column-sample.pdf)", "Two columns", "Check the preview for the order of the columns."],
+      ] },
+      { type: "table", caption: "Text extraction, OCR and cost", headers: ["Feature", "AI Readers PDF reader", "NaturalReader"], rows: [
+        ["Text extraction from selectable PDFs", "Available in the browser", "Available for supported documents"],
+        ["OCR for scanned pages", "Not included; use OCR elsewhere first", "Included in paid plans; the free plan does not include OCR"],
+        ["MP3 conversion", "[Text to MP3](/text-to-mp3) downloads speech.mp3", "The free plan cannot convert to MP3"],
+      ] },
+      { type: "p", text: "The plan details above come from NaturalReader’s published articles cited on this page. See the [PDF reading guide](/blog/how-to-read-pdf-aloud) for steps with each sample." },
+    ],
+  },
+  {
+    title: "Reasons to keep NaturalReader",
+    blocks: [
+      { type: "p", text: "Keep NaturalReader if you regularly read scanned documents and use its OCR, or if you keep your documents in its reader." },
+    ],
+  },
+  {
+    title: "Questions about NaturalReader and PDFs",
+    blocks: [
+      { type: "list", items: [
+        "Can this PDF reader read a scan? It needs selectable text. Convert the scan with OCR first.",
+        "Which NaturalReader features have a cost? Its published articles list OCR with paid plans and say the free plan cannot convert to MP3.",
+        "Where can I compare other tools? Open the [alternatives directory](/alternatives).",
+      ] },
+    ],
+  },
+]);
+
+addGapSections("/pdf-reader-aloud", [
+  {
+    title: "PDF troubleshooting and sample files",
+    blocks: [
+      { type: "p", text: "If the text is out of order or a page has no text, follow the [guide to reading a PDF aloud](/blog/how-to-read-pdf-aloud). It covers selectable, two-column and scanned pages." },
+      { type: "links", items: [
+        { href: "/reading-sample.pdf", label: "Sample PDF with selectable text" },
+        { href: "/two-column-sample.pdf", label: "Two-column sample PDF" },
+        { href: "/scanned-sample.pdf", label: "Scanned sample PDF" },
+        { href: "/help", label: "Help center" },
+        { href: "/naturalreader-alternative", label: "NaturalReader alternative" },
+      ] },
+    ],
+  },
+]);
+
+addGapSections("/speechify-alternative", [
+  {
+    title: "Who should choose AI Readers or Speechify",
+    blocks: [
+      { type: "list", items: [
+        "Choose the player on this page if you want to listen to pasted text in a browser on a computer or phone without an account.",
+        "Keep [Speechify](https://speechify.com/web/) if you use its web app and other apps for a library of reading material.",
+      ] },
+    ],
+  },
+  {
+    title: "Listening on the web and on a phone",
+    blocks: [
+      { type: "pre", text: "The last ferry left the island at dusk. As the lighthouse blinked twice, Nina unfolded the map and found a second route home. At the top of the hill, Nina saw the lights of the village and followed the path down toward the bridge." },
+      { type: "steps", items: [
+        "Paste the passage into the player at the top of this page.",
+        "Press Play for the first playback.",
+        "Change the voice or speed and play it again.",
+        "On a phone, open this page in the phone’s browser and repeat the steps.",
+      ] },
+      { type: "table", caption: "First playback and browser support", headers: ["Item", "AI Readers", "Speechify"], rows: [
+        ["First playback", "Paste text into the player and press Play", "Add text in Speechify and start playback"],
+        ["Desktop browser", "Player on this site; reader extensions for Chrome, Firefox and Edge", "Speechify web app"],
+        ["Phone", "Player in the phone’s browser", "Speechify apps"],
+        ["Reader extensions", "[Compare the nine extensions](/text-to-speech-chrome-extensions)", "Speechify extensions"],
+      ] },
+      { type: "p", text: "Reader extensions install in desktop browsers. On a phone, use the player on this site." },
+    ],
+  },
+  {
+    title: "Reasons to keep Speechify",
+    blocks: [
+      { type: "p", text: "Keep Speechify if you rely on its library across its apps, or if you prefer its voices and reading features." },
+    ],
+  },
+  {
+    title: "Questions about Speechify and browser listening",
+    blocks: [
+      { type: "list", items: [
+        "Can I listen on a phone? Yes. Open the player in the phone’s browser.",
+        "Do I need an extension? No. The player works on this website.",
+        "Where are other comparisons? See the [alternatives directory](/alternatives).",
+      ] },
+    ],
+  },
+]);

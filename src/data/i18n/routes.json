@@ -1,0 +1,722 @@
+[
+ {
+  "path": "/",
+  "file": "home"
+ },
+ {
+  "path": "/free-text-to-speech",
+  "file": "free-text-to-speech"
+ },
+ {
+  "path": "/terms-of-use",
+  "file": "terms-of-use"
+ },
+ {
+  "path": "/privacy-policy",
+  "file": "privacy-policy"
+ },
+ {
+  "path": "/gpt-reader",
+  "file": "gpt-reader"
+ },
+ {
+  "path": "/google-reader",
+  "file": "google-reader"
+ },
+ {
+  "path": "/gemini-reader",
+  "file": "gemini-reader"
+ },
+ {
+  "path": "/claude-reader",
+  "file": "claude-reader"
+ },
+ {
+  "path": "/grok-reader",
+  "file": "grok-reader"
+ },
+ {
+  "path": "/qwen-reader",
+  "file": "qwen-reader"
+ },
+ {
+  "path": "/pi-reader",
+  "file": "pi-reader"
+ },
+ {
+  "path": "/mistral-reader",
+  "file": "mistral-reader"
+ },
+ {
+  "path": "/clipchamp-reader",
+  "file": "clipchamp-reader"
+ },
+ {
+  "path": "/chatgpt-text-to-speech",
+  "file": "chatgpt-text-to-speech"
+ },
+ {
+  "path": "/claude-text-to-speech",
+  "file": "claude-text-to-speech"
+ },
+ {
+  "path": "/gemini-text-to-speech",
+  "file": "gemini-text-to-speech"
+ },
+ {
+  "path": "/google-text-to-speech",
+  "file": "google-text-to-speech"
+ },
+ {
+  "path": "/grok-text-to-speech",
+  "file": "grok-text-to-speech"
+ },
+ {
+  "path": "/qwen-text-to-speech",
+  "file": "qwen-text-to-speech"
+ },
+ {
+  "path": "/pi-text-to-speech",
+  "file": "pi-text-to-speech"
+ },
+ {
+  "path": "/mistral-text-to-speech",
+  "file": "mistral-text-to-speech"
+ },
+ {
+  "path": "/clipchamp-text-to-speech",
+  "file": "clipchamp-text-to-speech"
+ },
+ {
+  "path": "/compare-voices",
+  "file": "compare-voices"
+ },
+ {
+  "path": "/chatgpt-vs-gemini-text-to-speech",
+  "file": "chatgpt-vs-gemini-text-to-speech"
+ },
+ {
+  "path": "/pdf-reader-aloud",
+  "file": "pdf-reader-aloud"
+ },
+ {
+  "path": "/text-to-mp3",
+  "file": "text-to-mp3"
+ },
+ {
+  "path": "/text-to-audiobook",
+  "file": "text-to-audiobook"
+ },
+ {
+  "path": "/epub-reader-aloud",
+  "file": "epub-reader-aloud"
+ },
+ {
+  "path": "/claude-vs-chatgpt-read-aloud",
+  "file": "claude-vs-chatgpt-read-aloud"
+ },
+ {
+  "path": "/naturalreader-alternative",
+  "file": "naturalreader-alternative"
+ },
+ {
+  "path": "/speechify-alternative",
+  "file": "speechify-alternative"
+ },
+ {
+  "path": "/voice-dialogue",
+  "file": "voice-dialogue"
+ },
+ {
+  "path": "/languages",
+  "file": "languages"
+ },
+ {
+  "path": "/voices",
+  "file": "voices"
+ },
+ {
+  "path": "/voice-over-generator",
+  "file": "voice-over-generator"
+ },
+ {
+  "path": "/voicemail-greeting-generator",
+  "file": "voicemail-greeting-generator"
+ },
+ {
+  "path": "/word-reader-aloud",
+  "file": "word-reader-aloud"
+ },
+ {
+  "path": "/youtube-voice-over",
+  "file": "youtube-voice-over"
+ },
+ {
+  "path": "/language/afrikaans",
+  "file": "language__afrikaans"
+ },
+ {
+  "path": "/language/albanian",
+  "file": "language__albanian"
+ },
+ {
+  "path": "/language/amharic",
+  "file": "language__amharic"
+ },
+ {
+  "path": "/language/arabic",
+  "file": "language__arabic"
+ },
+ {
+  "path": "/language/azerbaijani",
+  "file": "language__azerbaijani"
+ },
+ {
+  "path": "/language/bengali",
+  "file": "language__bengali"
+ },
+ {
+  "path": "/language/bosnian",
+  "file": "language__bosnian"
+ },
+ {
+  "path": "/language/bulgarian",
+  "file": "language__bulgarian"
+ },
+ {
+  "path": "/language/burmese",
+  "file": "language__burmese"
+ },
+ {
+  "path": "/language/cantonese",
+  "file": "language__cantonese"
+ },
+ {
+  "path": "/language/catalan",
+  "file": "language__catalan"
+ },
+ {
+  "path": "/language/croatian",
+  "file": "language__croatian"
+ },
+ {
+  "path": "/language/czech",
+  "file": "language__czech"
+ },
+ {
+  "path": "/language/danish",
+  "file": "language__danish"
+ },
+ {
+  "path": "/language/dutch",
+  "file": "language__dutch"
+ },
+ {
+  "path": "/language/english",
+  "file": "language__english"
+ },
+ {
+  "path": "/language/estonian",
+  "file": "language__estonian"
+ },
+ {
+  "path": "/language/filipino",
+  "file": "language__filipino"
+ },
+ {
+  "path": "/language/finnish",
+  "file": "language__finnish"
+ },
+ {
+  "path": "/language/french",
+  "file": "language__french"
+ },
+ {
+  "path": "/language/galician",
+  "file": "language__galician"
+ },
+ {
+  "path": "/language/georgian",
+  "file": "language__georgian"
+ },
+ {
+  "path": "/language/german",
+  "file": "language__german"
+ },
+ {
+  "path": "/language/greek",
+  "file": "language__greek"
+ },
+ {
+  "path": "/language/gujarati",
+  "file": "language__gujarati"
+ },
+ {
+  "path": "/language/hebrew",
+  "file": "language__hebrew"
+ },
+ {
+  "path": "/language/hindi",
+  "file": "language__hindi"
+ },
+ {
+  "path": "/language/hungarian",
+  "file": "language__hungarian"
+ },
+ {
+  "path": "/language/icelandic",
+  "file": "language__icelandic"
+ },
+ {
+  "path": "/language/indonesian",
+  "file": "language__indonesian"
+ },
+ {
+  "path": "/language/irish",
+  "file": "language__irish"
+ },
+ {
+  "path": "/language/italian",
+  "file": "language__italian"
+ },
+ {
+  "path": "/language/japanese",
+  "file": "language__japanese"
+ },
+ {
+  "path": "/language/javanese",
+  "file": "language__javanese"
+ },
+ {
+  "path": "/language/kannada",
+  "file": "language__kannada"
+ },
+ {
+  "path": "/language/kazakh",
+  "file": "language__kazakh"
+ },
+ {
+  "path": "/language/khmer",
+  "file": "language__khmer"
+ },
+ {
+  "path": "/language/korean",
+  "file": "language__korean"
+ },
+ {
+  "path": "/language/lao",
+  "file": "language__lao"
+ },
+ {
+  "path": "/language/latvian",
+  "file": "language__latvian"
+ },
+ {
+  "path": "/language/lithuanian",
+  "file": "language__lithuanian"
+ },
+ {
+  "path": "/language/macedonian",
+  "file": "language__macedonian"
+ },
+ {
+  "path": "/language/malay",
+  "file": "language__malay"
+ },
+ {
+  "path": "/language/malayalam",
+  "file": "language__malayalam"
+ },
+ {
+  "path": "/language/maltese",
+  "file": "language__maltese"
+ },
+ {
+  "path": "/language/chinese",
+  "file": "language__chinese"
+ },
+ {
+  "path": "/language/marathi",
+  "file": "language__marathi"
+ },
+ {
+  "path": "/language/mongolian",
+  "file": "language__mongolian"
+ },
+ {
+  "path": "/language/nepali",
+  "file": "language__nepali"
+ },
+ {
+  "path": "/language/norwegian",
+  "file": "language__norwegian"
+ },
+ {
+  "path": "/language/pashto",
+  "file": "language__pashto"
+ },
+ {
+  "path": "/language/persian",
+  "file": "language__persian"
+ },
+ {
+  "path": "/language/polish",
+  "file": "language__polish"
+ },
+ {
+  "path": "/language/portuguese",
+  "file": "language__portuguese"
+ },
+ {
+  "path": "/language/romanian",
+  "file": "language__romanian"
+ },
+ {
+  "path": "/language/russian",
+  "file": "language__russian"
+ },
+ {
+  "path": "/language/serbian",
+  "file": "language__serbian"
+ },
+ {
+  "path": "/language/sinhala",
+  "file": "language__sinhala"
+ },
+ {
+  "path": "/language/slovak",
+  "file": "language__slovak"
+ },
+ {
+  "path": "/language/slovenian",
+  "file": "language__slovenian"
+ },
+ {
+  "path": "/language/somali",
+  "file": "language__somali"
+ },
+ {
+  "path": "/language/spanish",
+  "file": "language__spanish"
+ },
+ {
+  "path": "/language/sundanese",
+  "file": "language__sundanese"
+ },
+ {
+  "path": "/language/swahili",
+  "file": "language__swahili"
+ },
+ {
+  "path": "/language/swedish",
+  "file": "language__swedish"
+ },
+ {
+  "path": "/language/tamil",
+  "file": "language__tamil"
+ },
+ {
+  "path": "/language/telugu",
+  "file": "language__telugu"
+ },
+ {
+  "path": "/language/thai",
+  "file": "language__thai"
+ },
+ {
+  "path": "/language/turkish",
+  "file": "language__turkish"
+ },
+ {
+  "path": "/language/ukrainian",
+  "file": "language__ukrainian"
+ },
+ {
+  "path": "/language/urdu",
+  "file": "language__urdu"
+ },
+ {
+  "path": "/language/uzbek",
+  "file": "language__uzbek"
+ },
+ {
+  "path": "/language/vietnamese",
+  "file": "language__vietnamese"
+ },
+ {
+  "path": "/language/welsh",
+  "file": "language__welsh"
+ },
+ {
+  "path": "/language/zulu",
+  "file": "language__zulu"
+ },
+ {
+  "path": "/voices/american",
+  "file": "voices__american"
+ },
+ {
+  "path": "/voices/announcer",
+  "file": "voices__announcer"
+ },
+ {
+  "path": "/voices/australian",
+  "file": "voices__australian"
+ },
+ {
+  "path": "/voices/british",
+  "file": "voices__british"
+ },
+ {
+  "path": "/voices/calm",
+  "file": "voices__calm"
+ },
+ {
+  "path": "/voices/character",
+  "file": "voices__character"
+ },
+ {
+  "path": "/voices/deep",
+  "file": "voices__deep"
+ },
+ {
+  "path": "/voices/female",
+  "file": "voices__female"
+ },
+ {
+  "path": "/voices/indian-english",
+  "file": "voices__indian-english"
+ },
+ {
+  "path": "/voices/male",
+  "file": "voices__male"
+ },
+ {
+  "path": "/voices/narrator",
+  "file": "voices__narrator"
+ },
+ {
+  "path": "/voices/scary",
+  "file": "voices__scary"
+ },
+ {
+  "path": "/alternatives",
+  "file": "alternatives"
+ },
+ {
+  "path": "/blog",
+  "file": "blog"
+ },
+ {
+  "path": "/blog/how-to-convert-text-to-speech",
+  "file": "blog__how-to-convert-text-to-speech"
+ },
+ {
+  "path": "/blog/how-to-read-pdf-aloud",
+  "file": "blog__how-to-read-pdf-aloud"
+ },
+ {
+  "path": "/blog/text-to-speech-for-students",
+  "file": "blog__text-to-speech-for-students"
+ },
+ {
+  "path": "/elevenlabs-alternative",
+  "file": "elevenlabs-alternative"
+ },
+ {
+  "path": "/help",
+  "file": "help"
+ },
+ {
+  "path": "/help/text-to-speech-not-working",
+  "file": "help__text-to-speech-not-working"
+ },
+ {
+  "path": "/install",
+  "file": "install"
+ },
+ {
+  "path": "/luvvoice-alternative",
+  "file": "luvvoice-alternative"
+ },
+ {
+  "path": "/murf-alternative",
+  "file": "murf-alternative"
+ },
+ {
+  "path": "/read-aloud-alternative",
+  "file": "read-aloud-alternative"
+ },
+ {
+  "path": "/read-webpages-aloud",
+  "file": "read-webpages-aloud"
+ },
+ {
+  "path": "/text-to-speech-chrome-extensions",
+  "file": "text-to-speech-chrome-extensions"
+ },
+ {
+  "path": "/ttsmaker-alternative",
+  "file": "ttsmaker-alternative"
+ },
+ {
+  "path": "/ttsreader-alternative",
+  "file": "ttsreader-alternative"
+ },
+ {
+  "path": "/blog/text-to-speech-on-iphone",
+  "file": "blog__text-to-speech-on-iphone"
+ },
+ {
+  "path": "/blog/text-to-speech-on-android",
+  "file": "blog__text-to-speech-on-android"
+ },
+ {
+  "path": "/blog/read-aloud-on-mac",
+  "file": "blog__read-aloud-on-mac"
+ },
+ {
+  "path": "/blog/edge-read-aloud-vs-extensions",
+  "file": "blog__edge-read-aloud-vs-extensions"
+ },
+ {
+  "path": "/blog/chrome-vs-firefox-for-reading",
+  "file": "blog__chrome-vs-firefox-for-reading"
+ },
+ {
+  "path": "/blog/local-vs-cloud-voices",
+  "file": "blog__local-vs-cloud-voices"
+ },
+ {
+  "path": "/blog/install-system-voices",
+  "file": "blog__install-system-voices"
+ },
+ {
+  "path": "/blog/listen-to-long-text",
+  "file": "blog__listen-to-long-text"
+ },
+ {
+  "path": "/blog/reading-speed-calculator",
+  "file": "blog__reading-speed-calculator"
+ },
+ {
+  "path": "/blog/text-to-speech-pronunciation",
+  "file": "blog__text-to-speech-pronunciation"
+ },
+ {
+  "path": "/blog/numbers-dates-and-currency",
+  "file": "blog__numbers-dates-and-currency"
+ },
+ {
+  "path": "/blog/bilingual-text-to-speech",
+  "file": "blog__bilingual-text-to-speech"
+ },
+ {
+  "path": "/blog/spanish-accents-for-listening",
+  "file": "blog__spanish-accents-for-listening"
+ },
+ {
+  "path": "/blog/english-listening-shadowing",
+  "file": "blog__english-listening-shadowing"
+ },
+ {
+  "path": "/blog/listen-and-read-with-dyslexia",
+  "file": "blog__listen-and-read-with-dyslexia"
+ },
+ {
+  "path": "/blog/proofread-by-listening",
+  "file": "blog__proofread-by-listening"
+ },
+ {
+  "path": "/blog/read-research-papers-aloud",
+  "file": "blog__read-research-papers-aloud"
+ },
+ {
+  "path": "/blog/listen-to-powerpoint-notes",
+  "file": "blog__listen-to-powerpoint-notes"
+ },
+ {
+  "path": "/blog/listen-to-google-docs",
+  "file": "blog__listen-to-google-docs"
+ },
+ {
+  "path": "/blog/epub-vs-pdf-for-listening",
+  "file": "blog__epub-vs-pdf-for-listening"
+ },
+ {
+  "path": "/blog/find-public-domain-ebooks",
+  "file": "blog__find-public-domain-ebooks"
+ },
+ {
+  "path": "/blog/audiobook-chapter-order",
+  "file": "blog__audiobook-chapter-order"
+ },
+ {
+  "path": "/blog/mp3-file-size-calculator",
+  "file": "blog__mp3-file-size-calculator"
+ },
+ {
+  "path": "/blog/mp3-vs-wav-for-voiceovers",
+  "file": "blog__mp3-vs-wav-for-voiceovers"
+ },
+ {
+  "path": "/blog/add-narration-to-capcut",
+  "file": "blog__add-narration-to-capcut"
+ },
+ {
+  "path": "/blog/add-voiceover-to-canva",
+  "file": "blog__add-voiceover-to-canva"
+ },
+ {
+  "path": "/blog/voiceover-script-length",
+  "file": "blog__voiceover-script-length"
+ },
+ {
+  "path": "/blog/make-an-elearning-voiceover",
+  "file": "blog__make-an-elearning-voiceover"
+ },
+ {
+  "path": "/blog/podcast-intro-script",
+  "file": "blog__podcast-intro-script"
+ },
+ {
+  "path": "/blog/two-voice-language-lessons",
+  "file": "blog__two-voice-language-lessons"
+ },
+ {
+  "path": "/blog/full-cast-audiobook-planning",
+  "file": "blog__full-cast-audiobook-planning"
+ },
+ {
+  "path": "/blog/business-phone-menu-scripts",
+  "file": "blog__business-phone-menu-scripts"
+ },
+ {
+  "path": "/blog/voiceover-usage-rights",
+  "file": "blog__voiceover-usage-rights"
+ },
+ {
+  "path": "/blog/compare-ai-voices-fairly",
+  "file": "blog__compare-ai-voices-fairly"
+ },
+ {
+  "path": "/blog/natural-vs-expressive-voices",
+  "file": "blog__natural-vs-expressive-voices"
+ },
+ {
+  "path": "/blog/choose-a-voice-for-bedtime-stories",
+  "file": "blog__choose-a-voice-for-bedtime-stories"
+ },
+ {
+  "path": "/blog/screen-reader-vs-text-to-speech",
+  "file": "blog__screen-reader-vs-text-to-speech"
+ },
+ {
+  "path": "/blog/text-to-speech-without-an-account",
+  "file": "blog__text-to-speech-without-an-account"
+ },
+ {
+  "path": "/blog/free-tts-download-limits",
+  "file": "blog__free-tts-download-limits"
+ }
+]

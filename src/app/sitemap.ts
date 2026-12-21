@@ -1,12 +1,15 @@
+import { localizedSitemap } from "@/lib/i18n/sitemap-locales";
+import articles from "@/data/articles.json";
 import type { MetadataRoute } from "next";
 import { EXTENSIONS } from "@/data/extensions";
 import { SEO_FUNNEL_PAGES } from "@/data/seo-funnel-pages";
-import languages from "@/data/expansion/ai-languages.json";
+import { AI_LANGUAGES as languages } from "@/data/expansion/all-languages";
 import voices from "@/data/expansion/ai-voices.json";
+import gapPages from "@/data/gap/pages.json";
 
 const SITE_URL = "https://www.ai-readers.com";
 
-export default function sitemap(): MetadataRoute.Sitemap {
+function englishSitemap(): MetadataRoute.Sitemap {
   const extensionPages = EXTENSIONS.map((ext) => ({
     url: `${SITE_URL}/${ext.slug}`,
     changeFrequency: "monthly" as const,
@@ -61,10 +64,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       "/youtube-voice-over",
       ...languages.map((language) => `/language/${language.slug}`),
       ...voices.map((voice) => `/voices/${voice.slug}`),
+      ...gapPages.map((page) => page.path),
+      ...articles.map((article) => article.path),
     ].map((route) => ({
       url: `${SITE_URL}${route}`,
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })),
   ];
+}
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  return localizedSitemap(englishSitemap());
 }

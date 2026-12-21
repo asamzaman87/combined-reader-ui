@@ -95,6 +95,18 @@ export default function Footer() {
             <Link component={NextLink} href="/">
               All Extensions
             </Link>
+            <Link component={NextLink} href="/blog">
+              Blog
+            </Link>
+            <Link component={NextLink} href="/help">
+              Help
+            </Link>
+            <Link component={NextLink} href="/install">
+              Install a reader extension
+            </Link>
+            <Link component={NextLink} href="/alternatives">
+              Text to speech alternatives
+            </Link>
             <Link
               href="https://www.gpt-reader.com/free-text-to-speech"
               target="_blank"

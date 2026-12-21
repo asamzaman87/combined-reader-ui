@@ -11,6 +11,7 @@ import {
 import { getLandingPageTheme } from "./theme-config";
 import { useThemeContext } from "@/components/context/theme-context";
 import Footer from "@/app/(landing-page)/_components/footer/footer";
+import PartnerLinks from "@/components/gap/partner-links";
 
 export function ThemeProvider({
   children,
@@ -41,6 +42,7 @@ export function ThemeProvider({
         },
       }} />
       {children}
+      <PartnerLinks />
       <Divider sx={{ borderBottomWidth: 2 }} />
       <Footer />
     </MuiThemeProvider>
