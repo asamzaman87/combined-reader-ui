@@ -1,8 +1,11 @@
 import { pageMetadata } from "@/app/page-metadata";
+import ReviewSections from "@/components/review/review-sections";
+import { reviewFor } from "@/data/review-content";
 import Link from "next/link";
 import { Typography } from "@mui/material";
 import GrowthPage, { Section } from "@/components/growth/page-shell";
 import VoiceComparison from "@/components/free-tts/voice-comparison";
+import SelectedLibraryVoices from "@/components/review/selected-library-voices";
 
 export const metadata = pageMetadata(
   "/compare-voices",
@@ -25,6 +28,7 @@ export default function CompareVoicesPage() {
         { href: "/speechify-alternative", label: "Speechify alternative" },
       ]}
     >
+      <SelectedLibraryVoices />
       <VoiceComparison shareable />
       <Section title="How to compare the voices">
         <Typography>Play one sample from each reader. Use the same listening volume and listen for pronunciation of names, pauses and pace.</Typography>
@@ -32,6 +36,7 @@ export default function CompareVoicesPage() {
         <Typography>Changing the pair updates the address with the two reader names, so you can share that selection. Search engines are directed to this page without those selection parameters.</Typography>
         <Typography>To hear your own passage, use <Link href="/free-text-to-speech">browser speech</Link>. Device voices run locally, while voices marked Online may send text to a speech service.</Typography>
       </Section>
+    <ReviewSections sections={reviewFor("/compare-voices")} />
     </GrowthPage>
   );
 }

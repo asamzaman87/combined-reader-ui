@@ -37,6 +37,24 @@ export default function Dialogue() {
   const url = useRef<string | null>(null);
 
   useEffect(() => {
+    try {
+      const saved = sessionStorage.getItem("ai-readers-dialogue-handoff");
+      if (!saved) return;
+      sessionStorage.removeItem("ai-readers-dialogue-handoff");
+      const data = JSON.parse(saved) as { lines?: Line[]; voiceA?: string; voiceB?: string };
+      const lines = (data.lines || [])
+        .filter((line) => line && (line.speaker === "A" || line.speaker === "B") && typeof line.text === "string")
+        .slice(0, 12)
+        .map((line) => ({ speaker: line.speaker, text: line.text.slice(0, 500) }));
+      if (lines.length) setLines(lines);
+      if (data.voiceA && SERVER_VOICES.some((voice) => voice.id === data.voiceA)) setServerA(data.voiceA);
+      if (data.voiceB && SERVER_VOICES.some((voice) => voice.id === data.voiceB)) setServerB(data.voiceB);
+    } catch {
+      // Keep the default dialogue if stored data cannot be read.
+    }
+  }, []);
+
+  useEffect(() => {
     const sync = () => {
       const list = window.speechSynthesis?.getVoices() ?? [];
       setVoices(list);
@@ -218,8 +236,8 @@ export default function Dialogue() {
 
   const browserVoiceSelect = (label: string, value: string, change: (value: string) => void) => (
     <FormControl fullWidth size="small">
-      <InputLabel id={`${label}-voice`}>{label}</InputLabel>
-      <Select labelId={`${label}-voice`} label={label} value={value} onChange={(event) => change(event.target.value)}>
+      <InputLabel id={`${label.replace(/\s+/g, "-").toLowerCase()}-voice`}>{label}</InputLabel>
+      <Select labelId={`${label.replace(/\s+/g, "-").toLowerCase()}-voice`} inputProps={{ "aria-label": label }} label={label} value={value} onChange={(event) => change(event.target.value)}>
         {voices.map((voice) => (
           <MenuItem key={voice.voiceURI} value={voice.voiceURI}>
             {voice.name}{voice.localService ? " · Device" : " · Online"} ({voice.lang})
@@ -231,8 +249,8 @@ export default function Dialogue() {
 
   const serverVoiceSelect = (label: string, value: string, change: (value: string) => void) => (
     <FormControl fullWidth size="small">
-      <InputLabel id={`${label}-server`}>{label}</InputLabel>
-      <Select labelId={`${label}-server`} label={label} value={value} onChange={(event) => change(event.target.value)}>
+      <InputLabel id={`${label.replace(/\s+/g, "-").toLowerCase()}-server`}>{label}</InputLabel>
+      <Select labelId={`${label.replace(/\s+/g, "-").toLowerCase()}-server`} inputProps={{ "aria-label": label }} label={label} value={value} onChange={(event) => change(event.target.value)}>
         {SERVER_VOICES.map((voice) => (
           <MenuItem key={voice.id} value={voice.id}>{voice.label}</MenuItem>
         ))}

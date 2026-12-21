@@ -59,7 +59,7 @@ export default function FreeTtsWidget({
       <Stack spacing={2}>
         {!isCompact && (
           <Box>
-            <Typography variant="h6" color="text.primary" gutterBottom>
+            <Typography component="h3" variant="h6" color="text.primary" gutterBottom>
               Free online text-to-speech
             </Typography>
             <Typography variant="body2" color="text.secondary">

@@ -1,4 +1,6 @@
 import { pageMetadata } from "@/app/page-metadata";
+import ReviewSections from "@/components/review/review-sections";
+import { reviewFor } from "@/data/review-content";
 import Link from "next/link";
 import { Typography } from "@mui/material";
 import GrowthPage, { Section } from "@/components/growth/page-shell";
@@ -51,6 +53,7 @@ export default function SpeechifyAlternativePage() {
         </Typography>
         <Typography>The online player does not sync a library across devices. Its Microsoft neural voice can generate an MP3 that you can download on the <Link href="/text-to-mp3">text to MP3 page</Link>. Extensions have their own free tiers and paid features. If cross-device library sync is important, Speechify’s published subscription includes it.</Typography>
       </Section>
+    <ReviewSections sections={reviewFor("/speechify-alternative")} />
     </GrowthPage>
   );
 }

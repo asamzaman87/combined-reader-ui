@@ -1,4 +1,6 @@
 import { pageMetadata } from "@/app/page-metadata";
+import ReviewSections from "@/components/review/review-sections";
+import { reviewFor } from "@/data/review-content";
 import { Typography } from "@mui/material";
 import GrowthPage, { Section } from "@/components/growth/page-shell";
 import EpubReader from "@/components/documents/epub-reader";
@@ -31,6 +33,7 @@ export default function EpubReaderPage() {
         <Typography>Files that are not ZIP-based EPUB archives, books protected by DRM, and archives that expand beyond 60 MB show an error instead of partial text.</Typography>
         <Typography>Chapter content is converted to plain text. Scripts, embedded frames and external images are discarded and are not loaded.</Typography>
       </Section>
+    <ReviewSections sections={reviewFor("/epub-reader-aloud")} />
     </GrowthPage>
   );
 }

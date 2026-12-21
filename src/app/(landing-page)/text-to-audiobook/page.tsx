@@ -1,4 +1,6 @@
 import { pageMetadata } from "@/app/page-metadata";
+import ReviewSections from "@/components/review/review-sections";
+import { reviewFor } from "@/data/review-content";
 import Link from "next/link";
 import { Typography } from "@mui/material";
 import GrowthPage, { Section } from "@/components/growth/page-shell";
@@ -28,8 +30,9 @@ export default function AudiobookPage() {
         <Typography>Your position is stored only if you select “Remember my chapter and text in this browser”. Clearing that option removes the saved copy.</Typography>
       </Section>
       <Section title="Saving audio">
-        <Typography>Browser playback here cannot be downloaded as a file. To save narration, use an extension such as <Link href="/gpt-reader">ChatGPT Reader</Link>. Its free downloads are limited to about five minutes of audio.</Typography>
+        <Typography>A chapter generated with a Microsoft neural voice can be downloaded as an MP3 from the controls above. Playback with a browser voice cannot be downloaded as a file. Reader extensions such as <Link href="/gpt-reader">ChatGPT Reader</Link> can also save audio, and their free downloads are limited to about five minutes of audio.</Typography>
       </Section>
+    <ReviewSections sections={reviewFor("/text-to-audiobook")} />
     </GrowthPage>
   );
 }

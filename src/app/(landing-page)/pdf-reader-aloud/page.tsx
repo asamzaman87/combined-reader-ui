@@ -1,4 +1,6 @@
 import { pageMetadata } from "@/app/page-metadata";
+import ReviewSections from "@/components/review/review-sections";
+import { reviewFor } from "@/data/review-content";
 import Link from "next/link";
 import { Typography } from "@mui/material";
 import GrowthPage, { Section } from "@/components/growth/page-shell";
@@ -35,6 +37,7 @@ export default function PdfReaderPage() {
         <Typography>Password-protected files cannot be opened here. Use an unlocked copy you are allowed to read.</Typography>
         <Typography>Multi-column layouts can be extracted in an unexpected order. Review the preview and rearrange the text before playback.</Typography>
       </Section>
+    <ReviewSections sections={reviewFor("/pdf-reader-aloud")} />
     </GrowthPage>
   );
 }

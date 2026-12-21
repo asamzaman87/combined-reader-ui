@@ -1,0 +1,2875 @@
+[
+ {
+  "url": "https://www.ai-readers.com/voice-over-generator",
+  "title": "Voice Over Generator with Script Timing and MP3 Export | AI Readers",
+  "description": "Write a voice-over script, check its spoken duration against a 15-second slot, revise the wording and download the narration as an MP3.",
+  "h1": "Voice over generator with a 15-second timing check",
+  "intro": "Draft a short voice-over, generate it with a Microsoft neural voice, and compare the duration of the audio with the slot it has to fill. Edit the script until the narration fits, then download the MP3.",
+  "sections": [
+   {
+    "heading": "Fit a script into a 15-second slot",
+    "paragraphs": [
+     "A voice-over has to end before the picture or the next segment begins. Start with the draft below, generate the audio, and read the duration shown by the player after generation finishes. That duration belongs to the generated file. Speed changes made only in the browser player do not change the downloaded MP3.",
+     "The first draft is deliberately long for a 15-second slot. The revision keeps the product name, the main benefit and the closing invitation, and removes the extra explanation. Generate both versions with the same voice and speaking rate, then compare their durations with the 15-second target."
+    ],
+    "steps": [
+     "Paste the first draft into the editor and choose a voice.",
+     "Generate the audio and note the duration displayed by the player.",
+     "Replace the text with the revision and generate it again with the same voice and rate.",
+     "If the revision still runs past 15 seconds, remove another phrase or choose a slightly faster speaking rate before generating again.",
+     "Download the version that fits as an MP3 and play the downloaded file once before using it."
+    ]
+   },
+   {
+    "heading": "First draft and shorter revision",
+    "paragraphs": [
+     "First draft: “Welcome to Harbor Desk, the simple planning board for small creative teams. Bring your notes, deadlines and shared files into one calm workspace, see what is due this week, and keep every project moving without searching through old messages. Start your free workspace today and plan your next project with Harbor Desk.”",
+     "Revision for the 15-second slot: “Meet Harbor Desk, one calm workspace for your notes, deadlines and shared files. See what is due this week, and start planning your next project today.”",
+     "Count words only as a rough guide while editing. The duration of the generated audio is the measurement to use, because voices and speaking rates differ."
+    ],
+    "bullets": [
+     "Keep names, numbers and the call to action that the listener needs.",
+     "Cut repeated ideas and introductory phrases first.",
+     "Put a comma or full stop where the narration should pause.",
+     "Listen for clipped endings if you shorten the script too aggressively."
+    ]
+   },
+   {
+    "heading": "MP3 export and use of the audio",
+    "paragraphs": [
+     "Microsoft neural voice generation on AI Readers produces an MP3 that you can download. Browser voice playback lets you listen with a voice available on your device and does not create a downloadable MP3.",
+     "Use text you wrote or have permission to use. Before publishing a voice-over, check the terms that apply to the speech service and to any script, brand name or other material included in it. This page does not grant rights to third-party content."
+    ]
+   },
+   {
+    "heading": "If the voice-over does not fit or download",
+    "paragraphs": [
+     "If generation reaches a usage limit or the speech service is unavailable, wait and try again, or listen with a browser voice while you edit. Download the MP3 after Microsoft neural voice generation succeeds.",
+     "If the downloaded file sounds faster or slower than expected, check whether you changed the rate before generation. The downloaded file keeps the speed used to generate it."
+    ]
+   }
+  ],
+  "example": {
+   "label": "Original voice-over revision for a 15-second slot",
+   "text": "Meet Harbor Desk, one calm workspace for your notes, deadlines and shared files. See what is due this week, and start planning your next project today."
+  },
+  "faqs": [
+   {
+    "question": "How do I know whether my voice-over fits 15 seconds?",
+    "answer": "Generate the script and compare the duration shown for that audio with 15 seconds. Generate the revised script with the same voice and rate so the comparison reflects the wording change."
+   },
+   {
+    "question": "Can I download the voice-over?",
+    "answer": "Yes. Audio generated with a Microsoft neural voice can be downloaded as an MP3. Browser voice playback is for listening and does not produce an MP3 download."
+   },
+   {
+    "question": "Can I use the downloaded voice-over in a published project?",
+    "answer": "Use material you have permission to use, and check the terms that apply to the voice service before publishing. Confirm any requirements for the platform where the voice-over will appear."
+   }
+  ],
+  "links": [
+   {
+    "href": "/free-text-to-speech",
+    "label": "Free text to speech online"
+   },
+   {
+    "href": "/text-to-mp3",
+    "label": "Download text as an MP3"
+   },
+   {
+    "href": "/voices",
+    "label": "Browse the AI voice library"
+   },
+   {
+    "href": "/youtube-voice-over",
+    "label": "Prepare a YouTube voice-over"
+   }
+  ]
+ },
+ {
+  "url": "https://www.ai-readers.com/voicemail-greeting-generator",
+  "title": "Voicemail Greeting Generator for Business Hours | AI Readers",
+  "description": "Edit a business-hours voicemail greeting, check how the callback number is spoken, and download the greeting as an MP3 file.",
+  "h1": "Voicemail greeting generator with business hours",
+  "intro": "Write a greeting that tells callers when you are open and how to leave a message. Edit the hours and the fictional callback number, listen to how the digits are pronounced, and download the result as an MP3.",
+  "sections": [
+   {
+    "heading": "Editable business-hours greeting",
+    "paragraphs": [
+     "The sample below is for a fictional business, Maple Lane Studio, and uses a fictional number reserved for examples. Replace the name, hours and number with your own details before you record a greeting for callers.",
+     "Keep the greeting short enough to hear in one pass. Include the business name, the hours, what the caller should say, and the number to use if they need to call back."
+    ],
+    "steps": [
+     "Edit the greeting in the text box, including your opening hours.",
+     "Choose a voice and generate the audio.",
+     "Listen to the opening hours and every digit of the phone number.",
+     "If a number is read in an unclear way, rewrite it with spaces or words and generate it again.",
+     "Download the MP3 and play the downloaded file to confirm it matches the greeting you approved."
+    ]
+   },
+   {
+    "heading": "Make the phone number easy to hear",
+    "paragraphs": [
+     "Digits written together, such as 5550138, may be spoken as one large number. Spacing the digits gives the voice separate numbers to pronounce: 5 5 5 0 1 3 8.",
+     "You can also write the digits as words: “five, five, five, zero, one, three, eight.” Add commas between groups if you want short pauses. Listen to the generated greeting and keep the version a caller can write down."
+    ],
+    "bullets": [
+     "Grouped digits: 555-0138",
+     "Separated digits: 5 5 5, 0 1 3 8",
+     "Spoken words: five five five, zero one three eight",
+     "Hours written clearly: Monday to Friday, from 9 in the morning to 5 in the afternoon"
+    ]
+   },
+   {
+    "heading": "Audio format and uploading to a phone system",
+    "paragraphs": [
+     "The downloadable greeting generated with a Microsoft neural voice is an MP3 file in the audio/mpeg format. Browser voice playback does not create a downloadable file.",
+     "Phone and voicemail services differ in the formats, lengths and file sizes they accept. Check the upload instructions for your own service before uploading. Play the file after uploading, or call the number from another phone, to confirm that the greeting callers hear is the one you prepared. Acceptance by one service does not establish that another service accepts the same file."
+    ]
+   },
+   {
+    "heading": "Troubleshooting the greeting",
+    "paragraphs": [
+     "If the service rejects the MP3, check its list of accepted formats and convert a copy with an audio tool only if that service asks for another format. Keep the original MP3.",
+     "If the greeting cuts off, shorten the message. If the number sounds wrong, replace the digits with separated digits or words and generate a new file."
+    ]
+   }
+  ],
+  "example": {
+   "label": "Original voicemail greeting with a fictional number",
+   "text": "Thank you for calling Maple Lane Studio. Our office is open Monday to Friday, from 9 in the morning to 5 in the afternoon. Please leave your name, your number and a short message after the tone. You can also call us back on 5 5 5, 0 1 3 8."
+  },
+  "faqs": [
+   {
+    "question": "What file format does the greeting download use?",
+    "answer": "A greeting generated with a Microsoft neural voice downloads as an MP3 file, using audio/mpeg. Check whether your voicemail service accepts MP3 before uploading it."
+   },
+   {
+    "question": "Will this greeting work with every phone system?",
+    "answer": "Phone systems have different upload requirements. Check the accepted format and length for your service, upload the file, and listen to the greeting that callers hear."
+   },
+   {
+    "question": "How can I make the callback number clearer?",
+    "answer": "Separate the digits with spaces or write them as words, generate the greeting again, and listen to each digit before downloading."
+   }
+  ],
+  "links": [
+   {
+    "href": "/free-text-to-speech",
+    "label": "Free text to speech online"
+   },
+   {
+    "href": "/text-to-mp3",
+    "label": "Text to MP3 download"
+   },
+   {
+    "href": "/voices",
+    "label": "Choose a voice from the library"
+   }
+  ]
+ },
+ {
+  "url": "https://www.ai-readers.com/voices",
+  "title": "AI Voice Library: Find Voices by Sound and Task | AI Readers",
+  "description": "Search AI voices by sound and task, hear the same sentence in different voices, and open a generator or a labelled extension recording.",
+  "h1": "AI voice library",
+  "intro": "Find a voice by the way it sounds or by the task you have in mind. Listen to the same sentence across the available choices, then continue in a working generator or open a recording that is labelled as an extension sample.",
+  "sections": [
+   {
+    "heading": "Search by sound and task",
+    "paragraphs": [
+     "Use the search field to look for a sound, such as deep, calm or British, or a task, such as narration, announcements or an audiobook. The filters change what is shown on this page. Filtered views stay on this address and are not separate pages for search engines.",
+     "Each entry identifies where its audio comes from. A voice you can generate here opens the text-to-speech generator with that voice selected. An extension recording is a saved clip from a reader extension and is labelled as a recording, because it plays its own recorded passage."
+    ]
+   },
+   {
+    "heading": "Hear the same sentence",
+    "paragraphs": [
+     "The shared listening sentence is: “The morning train leaves the station at half past eight, and the next stop is the old harbour.” Hearing identical words makes differences in pace, pitch and pronunciation easier to notice.",
+     "Play one voice at a time and keep the volume steady. Starting another sample stops the one that is playing. If a recorded extension clip uses different wording, its transcript is shown beside it so you can compare it fairly."
+    ],
+    "bullets": [
+     "Sound: deep, calm, warm, bright or expressive.",
+     "Task: narration, explanation, announcement, dialogue or a short message.",
+     "Accent: American, British, Australian or Indian English.",
+     "Language: open the language directory to find speech in another language."
+    ]
+   },
+   {
+    "heading": "Voice collections",
+    "paragraphs": [
+     "Open a collection to hear options suited to a particular sound or task, with a script chosen for that use and notes on what to listen for."
+    ],
+    "bullets": [
+     "American, British, Australian and Indian English accents.",
+     "Deep, calm, scary and character voices.",
+     "Female and male voices for longer passages and short announcements.",
+     "Narrator and announcer voices for stories, explanations and introductions."
+    ]
+   },
+   {
+    "heading": "Compare two voices side by side",
+    "paragraphs": [
+     "This library helps you find candidates. To compare a chosen pair directly, use the voice comparison page, which keeps shareable pairs and shows the transcript for each clip.",
+     "Microsoft neural voices used for generation on this site are separate from the voices inside ChatGPT and from recorded samples supplied by reader extensions. The label on each sample tells you which source you are hearing."
+    ]
+   }
+  ],
+  "example": {
+   "label": "Shared sentence for comparing voices",
+   "text": "The morning train leaves the station at half past eight, and the next stop is the old harbour."
+  },
+  "faqs": [
+   {
+    "question": "Can I search for a voice by the task I need?",
+    "answer": "Yes. Search by a task such as narration or announcements, or by a sound such as calm or deep. Open a matching collection for scripts and listening notes."
+   },
+   {
+    "question": "Do all samples read the same sentence?",
+    "answer": "Generated previews in the library use the shared sentence. An extension recording may contain different words, and its transcript is shown with the clip."
+   },
+   {
+    "question": "Where can I compare two voices directly?",
+    "answer": "Use the compare voices page for a side-by-side pair. The library is for searching and browsing the available voices."
+   }
+  ],
+  "links": [
+   {
+    "href": "/free-text-to-speech",
+    "label": "Free text to speech online"
+   },
+   {
+    "href": "/compare-voices",
+    "label": "Compare two AI reader voices"
+   },
+   {
+    "href": "/languages",
+    "label": "Text to speech languages"
+   },
+   {
+    "href": "/voices/american",
+    "label": "American accent voices"
+   },
+   {
+    "href": "/voices/announcer",
+    "label": "Announcer voices"
+   },
+   {
+    "href": "/voices/australian",
+    "label": "Australian accent voices"
+   },
+   {
+    "href": "/voices/british",
+    "label": "British accent voices"
+   },
+   {
+    "href": "/voices/calm",
+    "label": "Calm voices"
+   },
+   {
+    "href": "/voices/character",
+    "label": "Character voices"
+   },
+   {
+    "href": "/voices/deep",
+    "label": "Deep voices"
+   },
+   {
+    "href": "/voices/female",
+    "label": "Female text to speech voices"
+   },
+   {
+    "href": "/voices/indian-english",
+    "label": "Indian English voices"
+   },
+   {
+    "href": "/voices/male",
+    "label": "Male text to speech voices"
+   },
+   {
+    "href": "/voices/narrator",
+    "label": "Narrator voices"
+   },
+   {
+    "href": "/voices/scary",
+    "label": "Scary voices"
+   },
+   {
+    "href": "/voice-over-generator",
+    "label": "Voice over generator"
+   }
+  ]
+ },
+ {
+  "url": "https://www.ai-readers.com/languages",
+  "title": "Text to Speech Languages: Browse by Language and Script | AI Readers",
+  "description": "Browse text-to-speech languages by language, accent and writing system, hear a sample phrase for available locales, and open a language guide.",
+  "h1": "Text to speech languages",
+  "intro": "Find a speech language by its name, regional accent or writing system. Play a short phrase for each available locale, and open the language guide when one is published.",
+  "sections": [
+   {
+    "heading": "Filter the language directory",
+    "paragraphs": [
+     "Filter by speech language to find voices that read text written in that language. Filter by accent or region when a language has more than one locale, such as Spanish from Mexico and Spanish from Spain, or Portuguese from Brazil and Portugal. Filter by script to group languages written in Latin, Cyrillic, Arabic, Devanagari or other writing systems.",
+     "The directory lists the supported speech inventory, including locales that do not have a separate guide. A guide link appears only for a language page that is published. Choosing a locale prepares the matching voice for playback."
+    ]
+   },
+   {
+    "heading": "One phrase for each locale",
+    "paragraphs": [
+     "Each available locale has a short phrase written in its own language and script. The phrase is displayed with the audio so you can follow what is spoken. Arabic, Persian and Urdu phrases are displayed from right to left.",
+     "Play one phrase at a time. These samples check pronunciation of written text. They do not translate text from another language, so enter text in the language you want to hear."
+    ]
+   },
+   {
+    "heading": "Languages with guides",
+    "paragraphs": [
+     "Language guides include original passages, a pronunciation point specific to that language, and setup for listening in a reader extension. Regional variants are covered within the same language guide."
+    ],
+    "bullets": [
+     "Arabic, Bengali, Cantonese and Mandarin Chinese",
+     "Dutch, English, Filipino and French",
+     "German, Hindi, Indonesian and Italian",
+     "Japanese, Korean, Persian and Polish",
+     "Portuguese, Russian, Spanish and Tamil",
+     "Telugu, Thai, Turkish and Ukrainian",
+     "Urdu and Vietnamese"
+    ]
+   },
+   {
+    "heading": "Continue with your own text",
+    "paragraphs": [
+     "After choosing a language, open the free text-to-speech editor, keep or replace the sample, and generate your passage. Select the voice that matches the language of the text. If the language of the text and the selected voice differ, pronunciation may follow the voice's language.",
+     "To hear voices from different reader extensions, use the voice comparison page."
+    ]
+   }
+  ],
+  "example": {
+   "label": "English phrase used to check a locale",
+   "text": "Please meet me at the station on Tuesday at quarter past four."
+  },
+  "faqs": [
+   {
+    "question": "Can I filter voices by writing system?",
+    "answer": "Yes. Filter by script to see languages that use the same writing system, then choose the language and regional locale you want to hear."
+   },
+   {
+    "question": "Does choosing a language translate my text?",
+    "answer": "No. The selected voice reads the text you provide. Write or paste the text in the language you want spoken."
+   },
+   {
+    "question": "Why do some listed locales have no guide link?",
+    "answer": "The directory shows the supported inventory. Links are included for language guides that are published, so a locale can be available for listening without a separate guide."
+   }
+  ],
+  "links": [
+   {
+    "href": "/free-text-to-speech",
+    "label": "Free text to speech online"
+   },
+   {
+    "href": "/compare-voices",
+    "label": "Compare AI reader voices"
+   },
+   {
+    "href": "/voices",
+    "label": "AI voice library"
+   },
+   {
+    "href": "/language/arabic",
+    "label": "Arabic text to speech"
+   },
+   {
+    "href": "/language/bengali",
+    "label": "Bengali text to speech"
+   },
+   {
+    "href": "/language/cantonese",
+    "label": "Cantonese text to speech"
+   },
+   {
+    "href": "/language/chinese",
+    "label": "Mandarin Chinese text to speech"
+   },
+   {
+    "href": "/language/dutch",
+    "label": "Dutch text to speech"
+   },
+   {
+    "href": "/language/english",
+    "label": "English text to speech"
+   },
+   {
+    "href": "/language/filipino",
+    "label": "Filipino text to speech"
+   },
+   {
+    "href": "/language/french",
+    "label": "French text to speech"
+   },
+   {
+    "href": "/language/german",
+    "label": "German text to speech"
+   },
+   {
+    "href": "/language/hindi",
+    "label": "Hindi text to speech"
+   },
+   {
+    "href": "/language/indonesian",
+    "label": "Indonesian text to speech"
+   },
+   {
+    "href": "/language/italian",
+    "label": "Italian text to speech"
+   },
+   {
+    "href": "/language/japanese",
+    "label": "Japanese text to speech"
+   },
+   {
+    "href": "/language/korean",
+    "label": "Korean text to speech"
+   },
+   {
+    "href": "/language/persian",
+    "label": "Persian text to speech"
+   },
+   {
+    "href": "/language/polish",
+    "label": "Polish text to speech"
+   },
+   {
+    "href": "/language/portuguese",
+    "label": "Portuguese text to speech"
+   },
+   {
+    "href": "/language/russian",
+    "label": "Russian text to speech"
+   },
+   {
+    "href": "/language/spanish",
+    "label": "Spanish text to speech"
+   },
+   {
+    "href": "/language/tamil",
+    "label": "Tamil text to speech"
+   },
+   {
+    "href": "/language/telugu",
+    "label": "Telugu text to speech"
+   },
+   {
+    "href": "/language/thai",
+    "label": "Thai text to speech"
+   },
+   {
+    "href": "/language/turkish",
+    "label": "Turkish text to speech"
+   },
+   {
+    "href": "/language/ukrainian",
+    "label": "Ukrainian text to speech"
+   },
+   {
+    "href": "/language/urdu",
+    "label": "Urdu text to speech"
+   },
+   {
+    "href": "/language/vietnamese",
+    "label": "Vietnamese text to speech"
+   }
+  ]
+ },
+ {
+  "url": "https://www.ai-readers.com/word-reader-aloud",
+  "title": "Read a Word Document Aloud: Open a DOCX Online | AI Readers",
+  "description": "Open a DOCX file in your browser, choose a heading to start listening, and check how tables and footnotes are read aloud.",
+  "h1": "Read a Word document aloud",
+  "intro": "Open a Word document saved as DOCX, review the extracted text, and choose a heading where listening should begin. Check tables and footnotes before you listen to the whole document.",
+  "sections": [
+   {
+    "heading": "Open a DOCX file locally",
+    "paragraphs": [
+     "Choose a .docx file from your device. The document text is extracted in your browser so you can review it before listening. Generating speech with a Microsoft neural voice sends the text selected for playback to Microsoft’s speech service. A browser voice reads with a voice available on your device.",
+     "The sample document, “Harbour Ferry Reading Notes,” contains three headings, a small table and one footnote. Use it to see how each part appears after extraction."
+    ],
+    "steps": [
+     "Select “Choose a .docx file” and choose a DOCX file, or download the sample document and open it.",
+     "Review the extracted headings, paragraphs, table and footnote.",
+     "Choose the heading where you want listening to start.",
+     "Select a voice and play the text.",
+     "Pause, move to another heading, or edit the extracted text if something should be skipped."
+    ]
+   },
+   {
+    "heading": "Headings, tables and footnotes",
+    "paragraphs": [
+     "Headings from the document appear as checkboxes. Clear a heading to leave that section out of the text that will be read, or keep one section selected to listen to it on its own.",
+     "A table is read row by row, moving across each row from left to right. Turn on “Say the column heading before each cell” to hear entries such as “Departure: 6:40 p.m.”, which makes the table easier to follow by ear. Turn off “Read tables” to skip tables.",
+     "Footnotes can be read where they are referenced. With “Read footnotes where they are referenced” selected, the footnote text follows the sentence that refers to it. Clear that option to skip footnotes."
+    ]
+   },
+   {
+    "heading": "Sample document contents",
+    "paragraphs": [
+     "Title heading: Harbour Ferry Reading Notes. Paragraph: “This sample document has headings, a small table and one footnote, so you can check how each part is read aloud.”",
+     "Heading: Timetable. Paragraph: “The evening service changes on the first Monday of each month.”",
+     "Table: Departure, Route, Fare. 6:40 p.m., Harbour to North Pier, $4.50. 7:25 p.m., North Pier to Island Quay, $6.00.",
+     "Heading: Before you travel. Paragraph: “Arrive ten minutes before departure. Bicycles travel on the lower deck.” The footnote after “departure” reads: “The last ferry waits for the connecting bus only when the bus is delayed by less than five minutes.”"
+    ]
+   },
+   {
+    "heading": "Unsupported and problem files",
+    "paragraphs": [
+     "This reader is for DOCX files. A classic Word file with the .doc extension uses an older format and is not supported here. Open that file in a word processor and save a copy as .docx, or copy its text into the free text-to-speech editor.",
+     "A damaged DOCX, a file renamed to .docx that is not a Word document, or a document that contains no readable text shows an error. Password-protected documents cannot be opened. Very large documents can take longer to extract; if extraction fails, split the document into smaller DOCX files.",
+     "Embedded objects, macros and linked external content are not run or loaded. Images are not described aloud. If an image contains important words, type those words into the extracted text."
+    ]
+   }
+  ],
+  "example": {
+   "label": "Text from the sample DOCX, Harbour Ferry Reading Notes",
+   "text": "Harbour Ferry Reading Notes.\n\nThis sample document has headings, a small table and one footnote, so you can check how each part is read aloud.\n\nTimetable.\n\nThe evening service changes on the first Monday of each month.\n\nDeparture: 6:40 p.m., Route: Harbour to North Pier, Fare: $4.50.\nDeparture: 7:25 p.m., Route: North Pier to Island Quay, Fare: $6.00."
+  },
+  "faqs": [
+   {
+    "question": "Can I open an older .doc file?",
+    "answer": "This reader supports DOCX. Save a copy of an older .doc file as .docx in a word processor, or paste its text into the free text-to-speech editor."
+   },
+   {
+    "question": "How is a table read aloud?",
+    "answer": "Table cells are read across each row and then down to the next row. Select “Say the column heading before each cell” to hear the column name before each value."
+   },
+   {
+    "question": "Are footnotes read?",
+    "answer": "Footnotes are read after the sentence that references them when “Read footnotes where they are referenced” is selected. Clear that option to skip them."
+   },
+   {
+    "question": "Can I start from a particular heading?",
+    "answer": "Yes. Clear the other headings in the heading list and keep the section you want to hear."
+   }
+  ],
+  "links": [
+   {
+    "href": "/pdf-reader-aloud",
+    "label": "Read a PDF aloud"
+   },
+   {
+    "href": "/epub-reader-aloud",
+    "label": "Listen to an EPUB"
+   },
+   {
+    "href": "/free-text-to-speech",
+    "label": "Free text to speech online"
+   }
+  ]
+ },
+ {
+  "url": "https://www.ai-readers.com/youtube-voice-over",
+  "title": "YouTube Voice Over Generator with Scene Timing | AI Readers",
+  "description": "Write a YouTube intro and scene narration, match each part to its planned scene length, download the MP3 and import it into your video editor.",
+  "h1": "YouTube voice over generator",
+  "intro": "Prepare an original intro and narration for each scene, check the spoken length against the time planned for that scene, and download an MP3 that you can import into a video editor.",
+  "sections": [
+   {
+    "heading": "Original intro and scene plan",
+    "paragraphs": [
+     "The example is a short tutorial called “Pack a Day Bag for a Rainy Walk.” It has an intro and three scenes. The times below are planned scene lengths for editing. Generate each narration and compare its duration in the player with the planned length.",
+     "Keep visual directions out of the spoken text. Write what viewers should hear, and keep notes about what appears on screen separately."
+    ],
+    "bullets": [
+     "Intro, planned length 6 seconds: “Rain on the way? Here is how to pack a day bag that keeps your essentials dry.”",
+     "Scene 1, planned length 8 seconds, on screen: empty bag and liner. Narration: “Start with a waterproof liner inside the bag, and fold the top over twice.”",
+     "Scene 2, planned length 8 seconds, on screen: items placed in bag. Narration: “Put your phone and spare socks in a sealed pouch, then add water and a snack.”",
+     "Scene 3, planned length 7 seconds, on screen: jacket on top. Narration: “Keep your rain jacket on top so you can reach it as soon as the weather changes.”"
+    ]
+   },
+   {
+    "heading": "Generate and time each part",
+    "paragraphs": [],
+    "steps": [
+     "Paste the intro into the editor, choose a voice and generate the audio.",
+     "Compare the duration shown by the player with the planned scene length.",
+     "Shorten the wording if the narration runs longer than the scene, and generate it again.",
+     "Repeat for each scene, using the same voice so the narration stays consistent.",
+     "Download each part as an MP3 and give the files names that match the scenes, such as intro.mp3 and scene-1.mp3."
+    ]
+   },
+   {
+    "heading": "Import the MP3 into a video editor",
+    "paragraphs": [
+     "Open your video editor and use its media import command to add the downloaded MP3 files. Place each file on an audio track beneath the matching scene, and align its start with the beginning of that scene. Play the timeline and check that each narration ends within its scene.",
+     "Editor menus differ. If an imported file does not appear, confirm that the download finished and that the file is an MP3. The downloaded file keeps the speaking speed used during generation."
+    ]
+   },
+   {
+    "heading": "Rights and publishing",
+    "paragraphs": [
+     "Use a script you wrote or have permission to use. Before publishing a video, check the terms that apply to the voice service and the rules of the platform where you upload it. This page does not promise any channel earnings or platform approval.",
+     "If generation is unavailable or reaches a usage limit, try again later or use a browser voice to review the wording. Browser voice playback does not create an MP3 for import."
+    ]
+   }
+  ],
+  "example": {
+   "label": "Original YouTube intro",
+   "text": "Rain on the way? Here is how to pack a day bag that keeps your essentials dry."
+  },
+  "faqs": [
+   {
+    "question": "How do I match narration to a scene?",
+    "answer": "Generate the narration for one scene and compare the player's duration with the time planned for that scene. Shorten the text and generate again if it runs long."
+   },
+   {
+    "question": "Can I bring the voice-over into a video editor?",
+    "answer": "Download the generated MP3, import it with your editor's media import command, and place it on an audio track under the matching scene."
+   },
+   {
+    "question": "Does this guarantee that a video can earn money?",
+    "answer": "No. Platform rules and the terms for the voice and script determine how published audio may be used. Review those requirements before publishing."
+   }
+  ],
+  "links": [
+   {
+    "href": "/free-text-to-speech",
+    "label": "Free text to speech online"
+   },
+   {
+    "href": "/text-to-mp3",
+    "label": "Text to MP3 download"
+   },
+   {
+    "href": "/voices",
+    "label": "AI voice library"
+   },
+   {
+    "href": "/voice-over-generator",
+    "label": "Voice over generator with timing"
+   }
+  ]
+ },
+ {
+  "url": "https://www.gpt-reader.com/blog/dictate-in-outlook",
+  "title": "Dictate an Email in Outlook with Chrome and GPT Reader | GPT Reader",
+  "description": "Compare Outlook's dictation option with dictating in GPT Reader on ChatGPT, then copy a corrected draft with line breaks into an unsent Outlook email.",
+  "h1": "Dictate an email for Outlook in Chrome",
+  "intro": "Draft an Outlook email by speaking. Use Outlook’s own dictation when it is available to your account, or dictate with GPT Reader & Transcriber on chatgpt.com and copy the corrected text into an unsent Outlook draft.",
+  "sections": [
+   {
+    "heading": "Outlook dictation and GPT Reader dictation",
+    "paragraphs": [
+     "Microsoft offers dictation in some versions of Outlook, including Outlook on the web and Microsoft 365 desktop apps. Availability depends on the Outlook version, account and subscription. When the Dictate control is available in a new message, it places spoken words in that message. Check Microsoft’s documentation for the version you use.",
+     "GPT Reader & Transcriber runs on chatgpt.com. Its content scripts run on https://chatgpt.com/*, and the extension does not add controls inside Outlook. Dictate in the extension on ChatGPT, correct the text, and copy it into Outlook."
+    ]
+   },
+   {
+    "heading": "Dictate a draft on ChatGPT",
+    "paragraphs": [],
+    "steps": [
+     "Open chatgpt.com and open GPT Reader & Transcriber.",
+     "Switch to transcription and choose the microphone.",
+     "Allow microphone access for chatgpt.com when the browser asks.",
+     "Speak the greeting, the message and the closing. Pause briefly between paragraphs.",
+     "Stop recording and review the transcript.",
+     "Correct names and punctuation, and add blank lines between the greeting, body and sign-off.",
+     "Copy the corrected text.",
+     "In Outlook, create a new message, add the recipient and subject, and paste the text into the message body. Leave the message unsent while you review it."
+    ]
+   },
+   {
+    "heading": "Restore line breaks after pasting",
+    "paragraphs": [
+     "Dictation can return the message as one block of text. Before copying, separate the greeting, each paragraph and the closing with blank lines.",
+     "After pasting into Outlook, check that the blank lines remain. If Outlook joins the lines or applies unwanted formatting, paste as plain text where that option is available, then press Enter to restore the paragraph breaks. Check the recipient, subject and any signature Outlook adds."
+    ]
+   },
+   {
+    "heading": "If dictation fails",
+    "paragraphs": [
+     "If the transcript says microphone access was denied, allow the microphone for chatgpt.com in the browser’s site settings and check that the operating system allows the browser to use the microphone. If you pause for a long time, the extension may mute the microphone because of inactivity; select the microphone button again to continue.",
+     "Uploading a saved recording is another option if you recorded the draft elsewhere. Upload one audio file at a time, up to 24 MB."
+    ]
+   }
+  ],
+  "example": {
+   "label": "Corrected Outlook draft with line breaks, prepared from an original spoken message",
+   "text": "Hello Priya,\n\nThank you for sending the revised schedule for the workshop.\n\nCould you confirm whether the afternoon session still starts at 2:30? I will bring the printed handouts.\n\nKind regards,\nDaniel"
+  },
+  "faqs": [
+   {
+    "question": "Does GPT Reader add a dictation button inside Outlook?",
+    "answer": "No. GPT Reader & Transcriber runs on chatgpt.com. Dictate there, copy the corrected text and paste it into an Outlook message."
+   },
+   {
+    "question": "Can I use Outlook's built-in dictation instead?",
+    "answer": "Some Outlook versions include dictation that writes into the message. Availability depends on your version and account, so check whether the Dictate control appears for you."
+   },
+   {
+    "question": "Why did my paragraph breaks disappear?",
+    "answer": "The transcript may arrive as continuous text, and pasting can change spacing. Add blank lines before copying, and restore them in Outlook after pasting if needed."
+   }
+  ],
+  "links": [
+   {
+    "href": "/dictation-extension-chrome",
+    "label": "Dictation extension for Chrome"
+   },
+   {
+    "href": "/help/transcription-not-working",
+    "label": "Fix transcription problems"
+   },
+   {
+    "href": "/install",
+    "label": "Install GPT Reader & Transcriber"
+   },
+   {
+    "href": "/blog/dictate-email-gmail",
+    "label": "Dictate an email for Gmail"
+   }
+  ]
+ },
+ {
+  "url": "https://www.gpt-reader.com/blog/voice-typing-in-word",
+  "title": "Voice Typing in Microsoft Word with a ChatGPT Transcript | GPT Reader",
+  "description": "Compare Microsoft Word dictation with transcribing a saved recording in GPT Reader, correcting it and pasting the text into a Word document.",
+  "h1": "Voice typing in Microsoft Word using a recording transcript",
+  "intro": "Microsoft Word can offer its own dictation for speaking directly into a document. If you already have a recording, transcribe it with GPT Reader & Transcriber on chatgpt.com, correct the transcript and paste it into Word.",
+  "sections": [
+   {
+    "heading": "Word dictation and a recording transcript",
+    "paragraphs": [
+     "Microsoft 365 versions of Word include a Dictate feature that writes speech into the open document when microphone access is allowed. Availability depends on the Word version, platform and account. Consult Microsoft’s documentation for the version installed on your computer.",
+     "GPT Reader & Transcriber is useful when the words are already in a saved audio file. The extension runs on chatgpt.com and does not add controls inside Microsoft Word or insert text into a Word document. Copy the transcript from the extension and paste it into Word yourself."
+    ]
+   },
+   {
+    "heading": "Move a recording transcript into Word",
+    "paragraphs": [
+     "Use a recording you made or have permission to transcribe. In Chrome, the transcription upload accepts MP3, WAV, WebM, OGG and M4A files. Firefox offers a picker for audio files. Upload one file at a time, up to 24 MB."
+    ],
+    "steps": [
+     "Open chatgpt.com and switch GPT Reader & Transcriber to transcription.",
+     "Upload the saved recording and wait for the transcript.",
+     "Play the recording and compare names, dates, numbers and technical terms with the transcript.",
+     "Copy the transcript text.",
+     "Open the Word document and paste the text where it belongs.",
+     "In Word, correct remaining errors, add paragraph breaks and apply heading styles."
+    ]
+   },
+   {
+    "heading": "Prepare the text for a Word document",
+    "paragraphs": [
+     "A transcript can contain filler words, repeated phrases and missing paragraph breaks. Make those corrections after pasting. Use Word’s paste options to keep the destination formatting if the pasted text brings unwanted styles.",
+     "Copying the transcript is available without downloading a file. Downloading a transcript as TXT or PDF is a premium feature. If you download a TXT file, open it and copy its contents into Word."
+    ]
+   },
+   {
+    "heading": "If the recording does not transcribe",
+    "paragraphs": [
+     "Check that the file is within 24 MB and uses a format accepted by your browser’s picker. If the extension reports that it did not detect speech, play the file to confirm that it contains audible speech.",
+     "If transcription stops because of a sign-in or rate-limit problem, sign in to ChatGPT again or wait before retrying. Uploading a saved file does not require microphone permission."
+    ]
+   }
+  ],
+  "example": {
+   "label": "Reference text for an original recording, formatted for a Word document",
+   "text": "Project update\n\nThe design review is scheduled for Thursday. Please bring the latest floor plan and the list of open questions.\n\nNext steps\n\nMorgan will collect comments by Friday afternoon and share a revised plan on Monday."
+  },
+  "faqs": [
+   {
+    "question": "Can GPT Reader type directly into Microsoft Word?",
+    "answer": "No. The extension runs on chatgpt.com. Copy the transcript and paste it into your Word document."
+   },
+   {
+    "question": "Does Word have voice typing?",
+    "answer": "Microsoft 365 versions of Word include Dictate, which can place speech in the document. Check whether it is available in the version and account you use."
+   },
+   {
+    "question": "Do I need to download the transcript before moving it to Word?",
+    "answer": "No. You can copy the transcript text and paste it into Word. Downloading it as TXT or PDF is a premium feature."
+   }
+  ],
+  "links": [
+   {
+    "href": "/dictation-extension-chrome",
+    "label": "Dictation extension for Chrome"
+   },
+   {
+    "href": "/help/transcription-not-working",
+    "label": "Fix transcription problems"
+   },
+   {
+    "href": "/install",
+    "label": "Install GPT Reader & Transcriber"
+   },
+   {
+    "href": "/blog/voice-typing-google-docs",
+    "label": "Voice typing for Google Docs"
+   }
+  ]
+ },
+ {
+  "url": "https://www.gpt-reader.com/chatgpt-epub-reader",
+  "title": "ChatGPT EPUB Reader: Read an EPUB Aloud on ChatGPT | GPT Reader",
+  "description": "Import a DRM-free EPUB into GPT Reader on chatgpt.com, see how chapter headings and breaks appear, and resume listening from a saved position.",
+  "h1": "Read an EPUB aloud with GPT Reader on ChatGPT",
+  "intro": "Upload a DRM-free EPUB to GPT Reader & Transcriber on chatgpt.com, check the chapter list and the extracted text, and choose where listening starts. Reopen the same file later to continue from the saved position.",
+  "sections": [
+   {
+    "heading": "Import an EPUB on chatgpt.com",
+    "paragraphs": [
+     "The extension’s document picker accepts PDF, Word, TXT and EPUB files. Upload one file at a time, up to 24 MB. The EPUB import works inside the extension on chatgpt.com.",
+     "The original sample book, The Last Ferry, is a DRM-free EPUB with two chapters. Chapter 1 is titled “Chapter 1: The Last Ferry,” and Chapter 2 is titled “Chapter 2: The Second Route.” Its table of contents labels the entries “Chapter 1” and “Chapter 2.”"
+    ],
+    "steps": [
+     "Open chatgpt.com with GPT Reader & Transcriber installed.",
+     "Open the extension in reading mode and upload the EPUB.",
+     "Review the extracted text and open “Start from…” to see the available sections.",
+     "Choose a chapter, the beginning, or a selection of text.",
+     "Choose a voice and start playback."
+    ]
+   },
+   {
+    "heading": "Headings and chapter breaks after import",
+    "paragraphs": [
+     "The extension reads the EPUB in the order defined by the book’s reading order. Each content file becomes a section in the “Start from…” list. The section label comes from the table of contents when a matching entry exists; otherwise it is named “Chapter” followed by its number. In the sample, the list shows “Chapter 1” and “Chapter 2.”",
+     "Heading text inside a chapter remains in the extracted text, so “Chapter 1: The Last Ferry” is read with that chapter. Within each chapter, spaces and line breaks are condensed into single spaces in the text used for speech. Paragraph breaks are therefore less visible in the spoken text, while the section list keeps the chapters separate.",
+     "A chapter longer than about 3,600 characters is divided into parts labelled with the chapter name and a part number, such as “Chapter 3 — Part 2.”"
+    ]
+   },
+   {
+    "heading": "Resume where you stopped",
+    "paragraphs": [
+     "The extension stores a listening position in the browser for an uploaded document, identified by its file name and size. When you open the same file again and a saved position exists, “Start from…” offers “Continue from last session.”",
+     "Positions are kept for up to 10 documents. When an eleventh document gets a saved position, the oldest saved position is removed. Renaming the file or changing its contents creates a different document identity, so the earlier position may not be offered. Saved positions belong to the browser where you listened."
+    ]
+   },
+   {
+    "heading": "EPUB files that cannot be read",
+    "paragraphs": [
+     "A DRM-protected EPUB shows the message “This EPUB appears to be DRM-protected and can’t be read.” Use a DRM-free copy that you are allowed to read.",
+     "A file that is missing required EPUB structure shows an invalid EPUB error, such as a missing META-INF/container.xml. An EPUB without readable text reports that it might not have valid text content. Files over 24 MB exceed the upload limit.",
+     "Scripts and embedded frames inside the book are removed from the preview. For standalone playback in a browser without the extension, the EPUB reader on AI Readers opens DRM-free EPUB files online."
+    ]
+   }
+  ],
+  "example": {
+   "label": "Text from the original sample EPUB, The Last Ferry",
+   "text": "Chapter 1: The Last Ferry The last ferry left the island at dusk. As the lighthouse blinked twice, Nina unfolded the map and found a second route home. She followed the path beside the harbour wall. The wind carried the sound of a bell from the hill.\n\nChapter 2: The Second Route At the top of the hill, Nina saw the lights of the village. A narrow bridge crossed the stream below the old mill."
+  },
+  "faqs": [
+   {
+    "question": "Can GPT Reader open an EPUB?",
+    "answer": "Yes. The document picker on chatgpt.com accepts EPUB files, along with PDF, Word and TXT files. Use a DRM-free EPUB up to 24 MB."
+   },
+   {
+    "question": "Do chapter names appear after import?",
+    "answer": "The “Start from…” list uses table-of-contents labels when available and otherwise numbers the chapters. Heading text inside each chapter stays in the extracted text."
+   },
+   {
+    "question": "Can I continue from where I stopped?",
+    "answer": "Open the same file again. If a position was saved, choose “Continue from last session” in “Start from…”. Positions are stored for up to 10 documents in that browser."
+   },
+   {
+    "question": "Why does a protected ebook fail?",
+    "answer": "The extension rejects EPUBs that appear to be DRM-protected. Use an unprotected copy you have the right to read."
+   }
+  ],
+  "links": [
+   {
+    "href": "/chatgpt-pdf-reader",
+    "label": "Read a PDF aloud with ChatGPT"
+   },
+   {
+    "href": "/read-chatgpt-aloud",
+    "label": "Read ChatGPT aloud"
+   },
+   {
+    "href": "/install",
+    "label": "Install GPT Reader & Transcriber"
+   },
+   {
+    "href": "/chatgpt-word-reader",
+    "label": "Read a Word document with GPT Reader"
+   }
+  ]
+ },
+ {
+  "url": "https://www.gpt-reader.com/chatgpt-language-test",
+  "title": "ChatGPT Language Test: Check Pronunciation in 26 Languages | GPT Reader",
+  "description": "Test ChatGPT pronunciation in 26 languages with copyable prompts, original sample replies and a replay checklist for listening to each answer.",
+  "h1": "Test ChatGPT pronunciation across 26 languages",
+  "intro": "Choose a language, copy a prompt into ChatGPT, and listen to the reply with GPT Reader. Use the sample replies and replay checklist to check names, numbers and sounds that are easy to mispronounce.",
+  "sections": [
+   {
+    "heading": "Use the language test bench",
+    "paragraphs": [
+     "Search for a language by its English name or choose it from the list. Each language has a short prompt to copy and an original sample reply written in that language. Use the keyboard to move through the language choices and select one.",
+     "Send the prompt on chatgpt.com. Listen to the reply ChatGPT returns, and compare it with the sample reply if you want to check the same wording. Listen to clips only when you press play; nothing plays automatically.",
+     "This bench helps you listen and compare. It does not assign an automatic pronunciation score. Your own listening, or feedback from someone who speaks the language, decides whether the pronunciation works for you."
+    ],
+    "steps": [
+     "Choose a language and copy its prompt.",
+     "Paste the prompt into ChatGPT and wait for the reply.",
+     "Play the reply with GPT Reader, or select the part you want to hear.",
+     "Check the pronunciation points in the replay checklist.",
+     "If a word sounds wrong, ask ChatGPT to rewrite that sentence with a pronunciation-friendly spelling, then replay it.",
+     "Open the language guide for more examples in that language."
+    ]
+   },
+   {
+    "heading": "Prompt pairs and sample replies",
+    "paragraphs": [
+     "Each item gives a prompt and an original sample reply. The sample reply is reference text for listening. ChatGPT’s actual reply can use different wording."
+    ],
+    "bullets": [
+     "Arabic — Prompt: اكتب جملة قصيرة عن الطقس في الصباح. Sample: الجوُّ صافٍ هذا الصباح، والرياحُ خفيفة.",
+     "Bengali — Prompt: সকালের ট্রেনের সময় নিয়ে একটি ছোট বাক্য লিখুন। Sample: সকালের ট্রেন আটটা বেজে ত্রিশ মিনিটে ছাড়ে।",
+     "Cantonese — Prompt: 用廣東話寫一句茶餐廳落單嘅說話。 Sample: 唔該，我想要一杯凍奶茶同一份菠蘿包。",
+     "Mandarin Chinese — Prompt: 用普通话写一句关于明天出行的话。 Sample: 明天早上九点，我们在火车站东门见面。",
+     "Dutch — Prompt: Schrijf een korte zin over een fietstocht. Sample: We fietsen morgen langs de gracht naar het station.",
+     "English — Prompt: Write one sentence about a library closing time. Sample: The library closes at half past six on weekdays.",
+     "Filipino — Prompt: Sumulat ng maikling pangungusap tungkol sa pagpunta sa palengke. Sample: Pupunta kami sa palengke bukas nang umaga para bumili ng prutas.",
+     "French — Prompt: Écris une phrase courte pour une réservation au restaurant. Sample: Nous avons réservé une table pour quatre personnes à vingt heures.",
+     "German — Prompt: Schreibe einen kurzen Satz über eine Zugverbindung. Sample: Der Zug nach Hamburg fährt um zehn Uhr vom Hauptbahnhof ab.",
+     "Hindi — Prompt: स्टेशन के बारे में एक छोटा वाक्य लिखिए। Sample: अगली ट्रेन नई दिल्ली स्टेशन से शाम पाँच बजे जाएगी।",
+     "Indonesian — Prompt: Tulis satu kalimat singkat tentang harga tiket. Sample: Harga tiket masuk museum adalah dua puluh lima ribu rupiah.",
+     "Italian — Prompt: Scrivi una frase breve su una cena in trattoria. Sample: Stasera ordiniamo spaghetti alle vongole e una bottiglia d'acqua.",
+     "Japanese — Prompt: 駅への行き方を一文で書いてください。 Sample: 次の角を右に曲がると、駅の入口があります。",
+     "Korean — Prompt: 약속 시간을 알려 주는 짧은 문장을 써 주세요. Sample: 내일 오후 세 시에 도서관 앞에서 만나요.",
+     "Persian — Prompt: یک جمله کوتاه درباره قرار ملاقات بنویس. Sample: قرار ما فردا ساعت ده صبح در کتابخانه است.",
+     "Polish — Prompt: Napisz krótkie zdanie o spotkaniu. Sample: Spotykamy się w środę o godzinie siedemnastej przy wejściu.",
+     "Portuguese — Prompt: Escreva uma frase curta sobre uma compra na padaria. Sample: Comprei dois pães e um bolo de laranja pela manhã.",
+     "Russian — Prompt: Напишите короткое предложение о поезде. Sample: Поезд отправляется с третьего пути в семь часов вечера.",
+     "Spanish — Prompt: Escribe una frase corta sobre un viaje en tren. Sample: ¿A qué hora sale el próximo tren hacia la estación central?",
+     "Tamil — Prompt: குடும்பத்திற்கு ஒரு குறுகிய செய்தி எழுதுங்கள். Sample: நாங்கள் சனிக்கிழமை மாலை வீட்டிற்கு வருகிறோம்.",
+     "Telugu — Prompt: ఒక కార్యక్రమం గురించి చిన్న వాక్యం రాయండి. Sample: సమావేశం శుక్రవారం ఉదయం పది గంటలకు ప్రారంభమవుతుంది.",
+     "Thai — Prompt: เขียนประโยคสั้นเกี่ยวกับการเดินทาง Sample: รถโดยสารจะออกจากสถานีเวลาเก้าโมงเช้า",
+     "Turkish — Prompt: İstanbul hakkında kısa bir cümle yaz. Sample: Yarın sabah İstanbul'daki toplantıya katılacağız.",
+     "Ukrainian — Prompt: Напишіть коротке речення про подорож. Sample: Завтра ми їдемо до Львова ранковим потягом.",
+     "Urdu — Prompt: ملاقات کے وقت کے بارے میں ایک مختصر جملہ لکھیں۔ Sample: ہم کل صبح دس بجے دفتر میں ملیں گے۔",
+     "Vietnamese — Prompt: Viết một câu ngắn về việc đi chợ. Sample: Sáng nay tôi ra chợ mua rau và một ít cá."
+    ]
+   },
+   {
+    "heading": "Replay checklist",
+    "paragraphs": [
+     "Replay the reply, or select one sentence and play it again, while checking these points."
+    ],
+    "bullets": [
+     "The reply is spoken in the language you requested.",
+     "Names of people and places sound recognizable.",
+     "Numbers, times and prices are spoken as intended.",
+     "Accent marks, tone marks and special letters affect pronunciation as expected.",
+     "Right-to-left text in Arabic, Persian and Urdu can be selected in the intended reading order.",
+     "English words inside another language are understandable.",
+     "A rewritten sentence improves any word that sounded wrong."
+    ]
+   },
+   {
+    "heading": "Settings and wrong-language playback",
+    "paragraphs": [
+     "Questions about reply language, language settings and playback that uses the wrong language are covered in the ChatGPT read-aloud language settings guide. Use that guide if a reply is read with pronunciation from another language.",
+     "The voice samples on this site that come from Microsoft or browser voices are separate from playback of a ChatGPT reply in GPT Reader. Judge ChatGPT pronunciation by listening to the reply itself."
+    ]
+   }
+  ],
+  "example": {
+   "label": "Original Spanish prompt and sample reply for the test bench",
+   "text": "Prompt: Escribe una frase corta sobre un viaje en tren.\n\nSample reply: ¿A qué hora sale el próximo tren hacia la estación central?"
+  },
+  "faqs": [
+   {
+    "question": "How many languages can I test?",
+    "answer": "The test bench includes 26 languages, each with a prompt and an original sample reply."
+   },
+   {
+    "question": "Does the test give a pronunciation score?",
+    "answer": "No. Use the replay checklist and listen to the reply. Ask a speaker of the language if you need a second opinion."
+   },
+   {
+    "question": "Where do I fix playback in the wrong language?",
+    "answer": "Open the ChatGPT read-aloud language settings guide for steps on choosing the reply language and recovering from wrong-language playback."
+   }
+  ],
+  "links": [
+   {
+    "href": "/chatgpt-read-aloud-languages",
+    "label": "ChatGPT read aloud language settings"
+   },
+   {
+    "href": "/read-chatgpt-aloud",
+    "label": "Read ChatGPT aloud"
+   }
+  ]
+ },
+ {
+  "url": "https://www.gpt-reader.com/chatgpt-read-aloud-languages",
+  "title": "ChatGPT Read Aloud Language Settings and Wrong-Language Fixes | GPT Reader",
+  "description": "Learn how to request a ChatGPT reply in a chosen language, check the language used during playback, and recover when a reply is read incorrectly.",
+  "h1": "ChatGPT read aloud language settings",
+  "intro": "Set the language of a ChatGPT reply, listen to it with GPT Reader, and recover if the playback sounds as though it belongs to another language. Open a language guide for examples, or use the language test bench to compare pronunciation.",
+  "sections": [
+   {
+    "heading": "Choose the language of the reply",
+    "paragraphs": [
+     "The clearest way to control the language you hear is to control the language of the text. Ask ChatGPT to answer in the language you want, and name the writing system when that matters. For example: “Answer in Urdu, written in Urdu script.”",
+     "ChatGPT can respond in the language used in your question, and it can switch languages when you ask. A reply may still include English names, quotations or headings. Listen to the reply on chatgpt.com to confirm which language is spoken.",
+     "ChatGPT’s interface language and the language of a reply are separate settings. Changing the interface language changes menus and labels. It does not by itself guarantee the language of every answer."
+    ],
+    "steps": [
+     "Write your request and state the reply language, for example “Please answer in French.”",
+     "Read the reply on screen and check that it is written in that language.",
+     "Play the reply with GPT Reader, or select one paragraph to hear.",
+     "Listen for pronunciation that follows another language.",
+     "If needed, ask for a rewrite in the requested language and replay the new reply."
+    ]
+   },
+   {
+    "heading": "Recover from wrong-language playback",
+    "paragraphs": [
+     "If playback sounds wrong, first check the written reply. If the text itself is in another language, ask ChatGPT to rewrite it in the language you want.",
+     "If the text is correct but pronunciation follows another language, select only the passage in the target language and play that selection. Remove surrounding text in other languages, such as an English introduction, from the selection.",
+     "For mixed-language replies, ask ChatGPT for a version that keeps one language throughout, or replace foreign terms with equivalents in the target language. Then replay the revised passage.",
+     "If playback stops or produces no sound, use the read-aloud troubleshooting guide to check sound, sign-in and service problems."
+    ]
+   },
+   {
+    "heading": "Differences between ChatGPT clients",
+    "paragraphs": [
+     "GPT Reader & Transcriber runs as a browser extension on https://chatgpt.com/* in supported desktop browsers. ChatGPT’s mobile apps and desktop apps have their own interfaces and read-aloud controls, and the extension does not run inside those apps.",
+     "Voice choices and read-aloud behavior in ChatGPT can differ between clients and can change over time. Check playback on chatgpt.com in the browser where you installed GPT Reader. The voice list in GPT Reader shows the voices available to the extension."
+    ]
+   },
+   {
+    "heading": "Language guides",
+    "paragraphs": [
+     "Each guide includes a prompt, an original reply in that language, an excerpt to listen to and a pronunciation correction."
+    ],
+    "bullets": [
+     "Arabic, Bengali, Cantonese and Mandarin Chinese",
+     "Dutch, English, Filipino and French",
+     "German, Hindi, Indonesian and Italian",
+     "Japanese, Korean, Persian and Polish",
+     "Portuguese, Russian, Spanish and Tamil",
+     "Telugu, Thai, Turkish and Ukrainian",
+     "Urdu and Vietnamese"
+    ]
+   }
+  ],
+  "example": {
+   "label": "Original request for a reply in one language",
+   "text": "Please answer in French, using French throughout. Explain in three short sentences how to get from the station to the museum on foot."
+  },
+  "faqs": [
+   {
+    "question": "How do I make ChatGPT answer in a specific language?",
+    "answer": "Ask for the language directly in your request, and name the script if needed. Check the written reply before playing it."
+   },
+   {
+    "question": "What should I do if the reply is read in the wrong language?",
+    "answer": "Check whether the text is in the intended language. Select only the target-language passage, or ask ChatGPT to rewrite mixed text in one language, and play it again."
+   },
+   {
+    "question": "Does changing ChatGPT's interface language change pronunciation?",
+    "answer": "The interface language controls menus and labels. The language of the reply text is what you should check before listening."
+   },
+   {
+    "question": "Can I test pronunciation in several languages?",
+    "answer": "Use the ChatGPT language test bench, which has prompts and sample replies for 26 languages."
+   }
+  ],
+  "links": [
+   {
+    "href": "/chatgpt-language-test",
+    "label": "Test ChatGPT pronunciation across languages"
+   },
+   {
+    "href": "/chatgpt-voices",
+    "label": "ChatGPT voice names and samples"
+   },
+   {
+    "href": "/read-chatgpt-aloud",
+    "label": "Read ChatGPT aloud"
+   },
+   {
+    "href": "/help/read-aloud-not-working",
+    "label": "ChatGPT read aloud not working"
+   },
+   {
+    "href": "/chatgpt-read-aloud/arabic",
+    "label": "ChatGPT read aloud in Arabic"
+   },
+   {
+    "href": "/chatgpt-read-aloud/bengali",
+    "label": "ChatGPT read aloud in Bengali"
+   },
+   {
+    "href": "/chatgpt-read-aloud/cantonese",
+    "label": "ChatGPT read aloud in Cantonese"
+   },
+   {
+    "href": "/chatgpt-read-aloud/chinese",
+    "label": "ChatGPT read aloud in Mandarin Chinese"
+   },
+   {
+    "href": "/chatgpt-read-aloud/dutch",
+    "label": "ChatGPT read aloud in Dutch"
+   },
+   {
+    "href": "/chatgpt-read-aloud/english",
+    "label": "ChatGPT read aloud in English"
+   },
+   {
+    "href": "/chatgpt-read-aloud/filipino",
+    "label": "ChatGPT read aloud in Filipino"
+   },
+   {
+    "href": "/chatgpt-read-aloud/french",
+    "label": "ChatGPT read aloud in French"
+   },
+   {
+    "href": "/chatgpt-read-aloud/german",
+    "label": "ChatGPT read aloud in German"
+   },
+   {
+    "href": "/chatgpt-read-aloud/hindi",
+    "label": "ChatGPT read aloud in Hindi"
+   },
+   {
+    "href": "/chatgpt-read-aloud/indonesian",
+    "label": "ChatGPT read aloud in Indonesian"
+   },
+   {
+    "href": "/chatgpt-read-aloud/italian",
+    "label": "ChatGPT read aloud in Italian"
+   },
+   {
+    "href": "/chatgpt-read-aloud/japanese",
+    "label": "ChatGPT read aloud in Japanese"
+   },
+   {
+    "href": "/chatgpt-read-aloud/korean",
+    "label": "ChatGPT read aloud in Korean"
+   },
+   {
+    "href": "/chatgpt-read-aloud/persian",
+    "label": "ChatGPT read aloud in Persian"
+   },
+   {
+    "href": "/chatgpt-read-aloud/polish",
+    "label": "ChatGPT read aloud in Polish"
+   },
+   {
+    "href": "/chatgpt-read-aloud/portuguese",
+    "label": "ChatGPT read aloud in Portuguese"
+   },
+   {
+    "href": "/chatgpt-read-aloud/russian",
+    "label": "ChatGPT read aloud in Russian"
+   },
+   {
+    "href": "/chatgpt-read-aloud/spanish",
+    "label": "ChatGPT read aloud in Spanish"
+   },
+   {
+    "href": "/chatgpt-read-aloud/tamil",
+    "label": "ChatGPT read aloud in Tamil"
+   },
+   {
+    "href": "/chatgpt-read-aloud/telugu",
+    "label": "ChatGPT read aloud in Telugu"
+   },
+   {
+    "href": "/chatgpt-read-aloud/thai",
+    "label": "ChatGPT read aloud in Thai"
+   },
+   {
+    "href": "/chatgpt-read-aloud/turkish",
+    "label": "ChatGPT read aloud in Turkish"
+   },
+   {
+    "href": "/chatgpt-read-aloud/ukrainian",
+    "label": "ChatGPT read aloud in Ukrainian"
+   },
+   {
+    "href": "/chatgpt-read-aloud/urdu",
+    "label": "ChatGPT read aloud in Urdu"
+   },
+   {
+    "href": "/chatgpt-read-aloud/vietnamese",
+    "label": "ChatGPT read aloud in Vietnamese"
+   }
+  ]
+ },
+ {
+  "url": "https://www.gpt-reader.com/chatgpt-script-to-word",
+  "title": "Format a ChatGPT Narration Script for Word Read Aloud | GPT Reader",
+  "description": "Turn a ChatGPT reply into a narration script with headings and pause cues, copy it into Word, and compare listening in Word with GPT Reader.",
+  "h1": "Format a ChatGPT narration script for Word",
+  "intro": "Prepare a ChatGPT reply as a narration script that is easy to follow when read aloud. Add headings and pause cues, preview the structure, and copy the script into a Word document. To listen to an existing Word file inside GPT Reader, use the DOCX import guide.",
+  "sections": [
+   {
+    "heading": "Turn a reply into a narration script",
+    "paragraphs": [
+     "Ask ChatGPT to rewrite its answer as a script for listening. Request short headings, short paragraphs and punctuation that creates natural pauses. Remove material that is useful on screen but distracting aloud, such as link addresses, citation markers and formatting symbols."
+    ],
+    "steps": [
+     "Ask ChatGPT for the content you want narrated.",
+     "Send a follow-up request: “Rewrite this as a narration script with short headings and short paragraphs. Remove links and citation markers. Write numbers and abbreviations as they should be spoken.”",
+     "Review the preview of headings and pauses.",
+     "Copy the cleaned script.",
+     "Open a new Word document and paste the script.",
+     "Apply Word heading styles to the heading lines if you want them listed in Word’s navigation."
+    ]
+   },
+   {
+    "heading": "Preview headings and pauses",
+    "paragraphs": [
+     "The original reply below contains a heading marker, a citation marker and a web address. The narration version keeps the information and removes those elements.",
+     "Original reply: “## Watering indoor plants [1] Check the soil before watering. See https://example.com/plant-care for details. Most herbs prefer the top layer to dry slightly. Water in the morning, e.g. before 10 a.m.”",
+     "Narration script: “Watering indoor plants.” followed by a paragraph break, then “Check the soil before watering. Most herbs prefer the top layer to dry slightly. Water in the morning, for example, before ten.”",
+     "A full stop ends a sentence and gives the voice a place to pause. A blank line between paragraphs separates sections. Add commas where a short pause helps the listener."
+    ]
+   },
+   {
+    "heading": "Listen with Word Read Aloud or GPT Reader",
+    "paragraphs": [
+     "Microsoft Word includes a Read Aloud feature in its desktop and web versions that support it, under the Review tab where available. It reads the document open in Word with the voices offered by Word. Availability depends on your Word version.",
+     "GPT Reader reads text on chatgpt.com with the ChatGPT voices available in the extension. Paste the narration script into the extension’s text input on chatgpt.com, choose a voice and listen. You can also download the audio as MP3, AAC or Opus. Free text-to-speech downloads are limited to around five minutes.",
+     "Listen to the same script in both places and compare how headings, abbreviations and pauses sound. Keep the version that is clearer for your listeners."
+    ]
+   },
+   {
+    "heading": "Importing an existing Word document",
+    "paragraphs": [
+     "This page prepares a new script to copy into Word. If you already have a Word document and want GPT Reader to read it, follow the separate guide to importing a DOCX file into GPT Reader."
+    ]
+   }
+  ],
+  "example": {
+   "label": "Original narration script ready to copy into Word",
+   "text": "Watering indoor plants\n\nCheck the soil before watering. Most herbs prefer the top layer to dry slightly.\n\nWhen to water\n\nWater in the morning, for example, before ten. Empty any water left in the saucer after half an hour."
+  },
+  "faqs": [
+   {
+    "question": "Does GPT Reader put the script into Word for me?",
+    "answer": "No. Copy the prepared script and paste it into your Word document. The extension runs on chatgpt.com."
+   },
+   {
+    "question": "How do I add pauses to narration?",
+    "answer": "Use sentence punctuation, commas and paragraph breaks. Split long sentences so the listener has time to follow each idea."
+   },
+   {
+    "question": "Can I upload a Word document to GPT Reader?",
+    "answer": "Yes. The DOCX import guide explains how to open an existing Word document in GPT Reader on chatgpt.com."
+   }
+  ],
+  "links": [
+   {
+    "href": "/chatgpt-word-reader",
+    "label": "Import a Word document into GPT Reader"
+   },
+   {
+    "href": "/chatgpt-voice-over",
+    "label": "Turn a ChatGPT reply into a voiceover"
+   }
+  ]
+ },
+ {
+  "url": "https://www.gpt-reader.com/chatgpt-voice-matcher",
+  "title": "ChatGPT Voice Matcher: Find a Voice for Your Answers | GPT Reader",
+  "description": "Audition ChatGPT voices by task with a blind A/B comparison, see which sample you preferred, and select that voice in GPT Reader.",
+  "h1": "Which ChatGPT voice suits my answers?",
+  "intro": "Choose the kind of answer you listen to most, compare two hidden voice samples, and find out which one you preferred. Then select that voice in GPT Reader before you generate audio.",
+  "sections": [
+   {
+    "heading": "Choose a listening task",
+    "paragraphs": [
+     "Search or choose a task that matches how you use ChatGPT: long study explanations, short everyday answers, step-by-step instructions, stories, or technical explanations. Each task uses a passage suited to that kind of listening.",
+     "The comparison uses recorded samples of GPT Reader voices. The voice catalog lists the voice names, transcripts and identification samples."
+    ]
+   },
+   {
+    "heading": "Blind A/B audition",
+    "paragraphs": [
+     "The two samples are labelled A and B, and their names stay hidden until you choose. Play A, then play B. Each sample starts only when you press its play button. Starting one sample stops the other.",
+     "Use the keyboard to reach each play button and the choice buttons. Keep the volume the same for both samples. You can replay either sample before deciding."
+    ],
+    "steps": [
+     "Choose a task.",
+     "Play sample A and listen to the whole passage.",
+     "Play sample B and listen to the same passage.",
+     "Choose “Prefer A,” “Prefer B,” or “No preference.”",
+     "Read the result, which reveals the voice name for your preferred sample.",
+     "Select that voice in GPT Reader and play a short reply to confirm your choice."
+    ]
+   },
+   {
+    "heading": "What to listen for",
+    "paragraphs": [],
+    "bullets": [
+     "Clarity of names, numbers and abbreviations.",
+     "Pace that stays comfortable over a long answer.",
+     "Pauses at punctuation that match the meaning.",
+     "A tone that fits the task, such as steady for instructions or expressive for a story.",
+     "Listening comfort at the volume you normally use."
+    ]
+   },
+   {
+    "heading": "Select the voice in GPT Reader",
+    "paragraphs": [
+     "Open GPT Reader & Transcriber on chatgpt.com. Open the voice selector before you upload text or generate audio, and choose the voice named in your result. The extension’s voice list includes Orbit, Breeze, Cove, Ember, Fathom, Rivage, Miko, Neer, Rindo, Hanul, Faro, Arrullo and Rio. Cove is the default.",
+     "Generate a short sentence with the selected voice and listen before processing a long passage. If the voice you want is missing from the list, choose from the voices currently shown. The catalog documents the named voices."
+    ]
+   }
+  ],
+  "example": {
+   "label": "Original passage for a study-answer audition",
+   "text": "Photosynthesis lets plants turn light into stored energy. Leaves absorb sunlight, roots bring in water, and the plant takes in carbon dioxide from the air. The result is sugar the plant can use, along with oxygen released into the air."
+  },
+  "faqs": [
+   {
+    "question": "Why are the voice names hidden during the audition?",
+    "answer": "Hiding the names lets you choose by listening. After you choose, the result shows the name of the voice you preferred."
+   },
+   {
+    "question": "Will samples play automatically?",
+    "answer": "No. Each sample plays only when you select its play button."
+   },
+   {
+    "question": "Where do I see all ChatGPT voice names?",
+    "answer": "The ChatGPT voices catalog lists the voice names with samples and explains availability."
+   },
+   {
+    "question": "When should I choose the voice in the extension?",
+    "answer": "Choose it in the voice selector before uploading text or generating audio."
+   }
+  ],
+  "links": [
+   {
+    "href": "/chatgpt-voices",
+    "label": "ChatGPT voice names and samples"
+   },
+   {
+    "href": "/ai-voice-reader-chrome-extension",
+    "label": "AI voice reader Chrome extension"
+   },
+   {
+    "href": "/chatgpt-voice/american",
+    "label": "ChatGPT American accent"
+   },
+   {
+    "href": "/chatgpt-voice/announcer",
+    "label": "ChatGPT announcer voice"
+   },
+   {
+    "href": "/chatgpt-voice/australian",
+    "label": "ChatGPT Australian accent"
+   },
+   {
+    "href": "/chatgpt-voice/british",
+    "label": "ChatGPT British accent"
+   },
+   {
+    "href": "/chatgpt-voice/calm",
+    "label": "ChatGPT calm voice"
+   },
+   {
+    "href": "/chatgpt-voice/character",
+    "label": "ChatGPT character voices"
+   },
+   {
+    "href": "/chatgpt-voice/deep",
+    "label": "ChatGPT deep voice"
+   },
+   {
+    "href": "/chatgpt-voice/female",
+    "label": "ChatGPT female sounding voice"
+   },
+   {
+    "href": "/chatgpt-voice/indian-english",
+    "label": "ChatGPT Indian English accent"
+   },
+   {
+    "href": "/chatgpt-voice/male",
+    "label": "ChatGPT male sounding voice"
+   },
+   {
+    "href": "/chatgpt-voice/narrator",
+    "label": "ChatGPT narrator voice"
+   },
+   {
+    "href": "/chatgpt-voice/scary",
+    "label": "ChatGPT scary voice"
+   }
+  ]
+ },
+ {
+  "url": "https://www.gpt-reader.com/chatgpt-voice-over",
+  "title": "Turn a ChatGPT Reply into a Voiceover with GPT Reader | GPT Reader",
+  "description": "Clean a ChatGPT reply into copyable narration, remove headings and citation markers, listen with GPT Reader and save the audio as a file.",
+  "h1": "Turn a ChatGPT reply into a voiceover",
+  "intro": "Convert a ChatGPT answer into narration that sounds natural when spoken. Preview the removal of heading symbols and citations, copy the cleaned script, listen to it in GPT Reader and save the audio.",
+  "sections": [
+   {
+    "heading": "Prepare the narration script",
+    "paragraphs": [
+     "ChatGPT replies often include Markdown heading symbols, bold markers, numbered citations, footnotes and links. These can be distracting when read aloud. Preparing the script means deciding which words should be spoken and removing the rest.",
+     "Script preparation changes the text. Audio generation happens afterward, when GPT Reader reads the cleaned text with the selected voice."
+    ],
+    "steps": [
+     "Copy the ChatGPT reply you want to narrate, or ask ChatGPT to rewrite it as spoken narration.",
+     "Paste it into the cleanup preview and review the changes.",
+     "Remove heading symbols, citation numbers, link addresses and notes that should stay unspoken.",
+     "Rewrite abbreviations and symbols as spoken words where needed.",
+     "Copy the cleaned narration."
+    ]
+   },
+   {
+    "heading": "Heading and citation cleanup preview",
+    "paragraphs": [
+     "Before: “## Choosing a reusable bottle [2] **Stainless steel** keeps drinks cold for hours. See the care guide at https://example.com/bottles. Rinse the bottle daily & let it dry.”",
+     "After: “Choosing a reusable bottle. Stainless steel keeps drinks cold for hours. Rinse the bottle daily and let it dry.”",
+     "The heading text stays because it introduces the topic. The heading symbols, citation marker, bold markers and link are removed. The ampersand becomes “and.”"
+    ]
+   },
+   {
+    "heading": "Play and save the voiceover in GPT Reader",
+    "paragraphs": [],
+    "steps": [
+     "Open chatgpt.com and open GPT Reader & Transcriber.",
+     "Choose the voice before generating audio.",
+     "Paste the cleaned narration into the extension’s text input.",
+     "Listen to the narration and check names, numbers and pauses.",
+     "Choose Download to save the audio.",
+     "Open the browser’s downloads list and play the saved file."
+    ]
+   },
+   {
+    "heading": "Formats, limits and permitted use",
+    "paragraphs": [
+     "GPT Reader saves audio as MP3, AAC or Opus, according to the format selected in the extension settings. MP3 is the default. Free text-to-speech downloads are limited to around five minutes of audio.",
+     "Use narration you wrote or have permission to use. Check any sources cited in the original reply, and follow the terms that apply to ChatGPT output and to the place where you publish the audio."
+    ]
+   }
+  ],
+  "example": {
+   "label": "Cleaned narration from an original ChatGPT-style reply",
+   "text": "Choosing a reusable bottle. Stainless steel keeps drinks cold for hours. Rinse the bottle daily and let it dry."
+  },
+  "faqs": [
+   {
+    "question": "Does cleaning the script create the audio?",
+    "answer": "No. Cleaning prepares the text. GPT Reader creates the audio when you play or download the cleaned narration."
+   },
+   {
+    "question": "Which audio formats can I save?",
+    "answer": "GPT Reader can save audio as MP3, AAC or Opus. MP3 is the default."
+   },
+   {
+    "question": "Is there a limit on free audio downloads?",
+    "answer": "Free text-to-speech downloads are limited to around five minutes of audio."
+   }
+  ],
+  "links": [
+   {
+    "href": "/download-chatgpt-audio",
+    "label": "Download ChatGPT audio"
+   },
+   {
+    "href": "/chatgpt-voices",
+    "label": "Compare ChatGPT voices"
+   },
+   {
+    "href": "/chatgpt-youtube-voice-over",
+    "label": "Prepare a ChatGPT YouTube script"
+   },
+   {
+    "href": "/chatgpt-script-to-word",
+    "label": "Format narration for Word"
+   }
+  ]
+ },
+ {
+  "url": "https://www.gpt-reader.com/chatgpt-voicemail-greeting",
+  "title": "Write a Voicemail Greeting with ChatGPT and Read It Aloud | GPT Reader",
+  "description": "Ask ChatGPT for a voicemail greeting using opening hours and fictional contact details, revise how digits are spoken, and save the audio.",
+  "h1": "Write and read a voicemail greeting with ChatGPT",
+  "intro": "Build a ChatGPT prompt from your opening hours and contact details, review the greeting it writes, adjust how the phone number is spoken, and listen to or download the greeting with GPT Reader.",
+  "sections": [
+   {
+    "heading": "Build the greeting prompt",
+    "paragraphs": [
+     "Give ChatGPT the business name, opening hours, the action callers should take and a callback number. The example uses a fictional business and the fictional number 555-0142. Replace them with your own details when you prepare a real greeting.",
+     "Prompt: “Write a voicemail greeting for Riverbend Bookkeeping, under 25 seconds when spoken. We are open Tuesday to Saturday, from 10 in the morning to 4 in the afternoon. Ask callers to leave their name, number and reason for calling. Include the callback number 555-0142, written so each digit is spoken separately. Use a friendly, professional tone.”"
+    ]
+   },
+   {
+    "heading": "Compare how the digits are spoken",
+    "paragraphs": [
+     "Listen to the greeting in GPT Reader and pay attention to the phone number. Compare these written forms by playing each one:",
+     "If the number is spoken as a quantity or too quickly, ask ChatGPT: “Rewrite the greeting and write the phone number as separate digits with commas between groups.” Play the revised reply."
+    ],
+    "bullets": [
+     "555-0142",
+     "5 5 5 0 1 4 2",
+     "five, five, five, zero, one, four, two"
+    ]
+   },
+   {
+    "heading": "Revise and export the greeting",
+    "paragraphs": [],
+    "steps": [
+     "Read the ChatGPT reply and remove any introduction such as “Here is your greeting.”",
+     "Check the business name, hours and number.",
+     "Select the greeting text and choose a voice in GPT Reader.",
+     "Play it and listen to the digits and hours.",
+     "Revise the wording if needed and play it again.",
+     "Choose Download and find the saved file in the browser’s downloads list.",
+     "Play the downloaded file before using it."
+    ]
+   },
+   {
+    "heading": "Audio format and voicemail compatibility",
+    "paragraphs": [
+     "GPT Reader saves audio as MP3, AAC or Opus, depending on the format chosen in its settings. MP3 is the default, and the saved filename ends with the chosen format. A short greeting fits within the free download limit of around five minutes.",
+     "Voicemail services accept different audio formats and lengths. Check the requirements of your voicemail provider before uploading. If it requires another format, convert a copy of the downloaded file. After uploading, call your number and listen to the greeting. Compatibility with one provider does not mean every provider accepts the file."
+    ]
+   }
+  ],
+  "example": {
+   "label": "Original voicemail greeting with a fictional number",
+   "text": "Hello, you've reached Riverbend Bookkeeping. We're open Tuesday to Saturday, from ten in the morning to four in the afternoon. Please leave your name, your number and the reason for your call, and we'll get back to you. You can also reach us at five, five, five, zero, one, four, two."
+  },
+  "faqs": [
+   {
+    "question": "How can I make ChatGPT write the number clearly?",
+    "answer": "Ask it to write each digit separately, with commas between groups. Listen to the result and revise it if any digit is unclear."
+   },
+   {
+    "question": "What format is the downloaded greeting?",
+    "answer": "The file is MP3, AAC or Opus, depending on the audio format selected in GPT Reader. MP3 is the default."
+   },
+   {
+    "question": "Can I upload the file to any voicemail system?",
+    "answer": "Check your provider's accepted formats and length limits. Upload the file and call the number to hear what callers will hear."
+   }
+  ],
+  "links": [
+   {
+    "href": "/chatgpt-voice-over",
+    "label": "Turn a ChatGPT reply into a voiceover"
+   },
+   {
+    "href": "/download-chatgpt-audio",
+    "label": "Download ChatGPT audio"
+   }
+  ]
+ },
+ {
+  "url": "https://www.gpt-reader.com/chatgpt-word-reader",
+  "title": "ChatGPT Word Reader: Read a DOCX Aloud with GPT Reader | GPT Reader",
+  "description": "Import an existing DOCX into GPT Reader on chatgpt.com, check headings, tables and text selection, and start listening from the part you choose.",
+  "h1": "Read a Word document aloud with GPT Reader",
+  "intro": "Upload an existing Word document saved as DOCX to GPT Reader & Transcriber on chatgpt.com. Review the extracted headings and tables, select the text you want to hear, and choose where playback begins.",
+  "sections": [
+   {
+    "heading": "Import a DOCX on chatgpt.com",
+    "paragraphs": [
+     "The document picker accepts PDF, Word files with the .doc and .docx types, TXT and EPUB. Upload one file at a time, up to 24 MB.",
+     "Word documents are converted with a reader designed for the DOCX format. The picker can list a .doc file, but an older binary .doc file uses a different format and may fail to open. If that happens, save a copy as .docx and upload the copy."
+    ],
+    "steps": [
+     "Open chatgpt.com and open GPT Reader & Transcriber in reading mode.",
+     "Upload the DOCX file.",
+     "Review the document preview.",
+     "Open “Start from…” and choose the beginning, a listed part or a selection.",
+     "Choose a voice and play the document."
+    ]
+   },
+   {
+    "heading": "Headings, tables and selection",
+    "paragraphs": [
+     "The preview shows the converted document, including heading formatting and tables where the conversion preserves them. Heading text is included in the text that is read.",
+     "For a Word document, the “Start from…” list divides the text into parts of roughly 1,800 characters, labelled “Page 1,” “Page 2” and so on. These labels mark lengths of text and do not necessarily match the printed page numbers or the headings in Word.",
+     "Table text is included in reading order, following the cells across each row. Listen to a table and check that the sequence makes sense.",
+     "Select a passage in the preview and choose “Start from selection” to hear that passage. You can also search for a phrase in “Start from…” and begin at a match."
+    ]
+   },
+   {
+    "heading": "Sample DOCX content",
+    "paragraphs": [
+     "The original sample document, “Workshop Plan,” has two headings and a table.",
+     "Heading: Workshop Plan. Paragraph: “The workshop introduces basic map reading for new volunteers.”",
+     "Table columns: Session, Time, Room. Rows: Welcome, 9:00, Room A. Map symbols, 9:30, Room A. Outdoor practice, 10:15, Courtyard.",
+     "Heading: Materials. Paragraph: “Each participant receives a printed map, a compass and a pencil.”",
+     "Footnotes in a DOCX are converted along with the document and placed after the main text. Check the end of the extracted text if the document contains notes."
+    ]
+   },
+   {
+    "heading": "Files that fail to open",
+    "paragraphs": [
+     "A corrupted DOCX can show an error saying it might be corrupted or use unsupported features. A document without readable text reports that it might not have valid text content. An older .doc file that fails can be saved as .docx. Files larger than 24 MB exceed the upload limit. Password-protected documents need to be unlocked before import.",
+     "To resume later, reopen the same file. If a position was saved, “Continue from last session” appears in “Start from…”.",
+     "If you want to prepare a new narration script and paste it into Word, use the script formatting guide."
+    ]
+   }
+  ],
+  "example": {
+   "label": "Text from the original sample DOCX, Workshop Plan",
+   "text": "Workshop Plan\n\nThe workshop introduces basic map reading for new volunteers.\n\nSession | Time | Room\nWelcome | 9:00 | Room A\nMap symbols | 9:30 | Room A\nOutdoor practice | 10:15 | Courtyard\n\nMaterials\n\nEach participant receives a printed map, a compass and a pencil."
+  },
+  "faqs": [
+   {
+    "question": "Can GPT Reader read a Word document?",
+    "answer": "Yes. Upload a DOCX file to GPT Reader on chatgpt.com. The document picker accepts Word files along with PDF, TXT and EPUB."
+   },
+   {
+    "question": "What about older .doc files?",
+    "answer": "The picker accepts the .doc type, but conversion is designed for DOCX. If an older .doc file fails, save it as .docx and upload that copy."
+   },
+   {
+    "question": "Do the Page labels match Word's pages?",
+    "answer": "The labels divide the extracted text into parts of about 1,800 characters. They may differ from the page numbers shown in Word."
+   },
+   {
+    "question": "Can I listen to only part of the document?",
+    "answer": "Yes. Select the passage and choose “Start from selection,” or choose a part from the “Start from…” list."
+   }
+  ],
+  "links": [
+   {
+    "href": "/chatgpt-pdf-reader",
+    "label": "ChatGPT PDF reader"
+   },
+   {
+    "href": "/read-chatgpt-aloud",
+    "label": "Read ChatGPT aloud"
+   },
+   {
+    "href": "/install",
+    "label": "Install GPT Reader & Transcriber"
+   },
+   {
+    "href": "/chatgpt-script-to-word",
+    "label": "Format a ChatGPT narration script for Word"
+   },
+   {
+    "href": "/chatgpt-epub-reader",
+    "label": "Read an EPUB with GPT Reader"
+   }
+  ]
+ },
+ {
+  "url": "https://www.gpt-reader.com/chatgpt-youtube-voice-over",
+  "title": "Turn a ChatGPT YouTube Script into Narration | GPT Reader",
+  "description": "Separate visual instructions from spoken lines in a ChatGPT YouTube script, prepare a scene list, create narration with GPT Reader and align it on a timeline.",
+  "h1": "Turn a ChatGPT YouTube script into narration",
+  "intro": "Take a YouTube script written by ChatGPT, separate what appears on screen from what is spoken, and turn the spoken lines into narration with GPT Reader. Save the audio and place it against the scenes on your editing timeline.",
+  "sections": [
+   {
+    "heading": "Separate visual instructions from spoken lines",
+    "paragraphs": [
+     "ChatGPT scripts for video often mix camera directions, on-screen text and narration. Only the narration should be spoken. Ask ChatGPT to return the script as a table with columns for scene, visual instructions and narration, or separate the lines yourself.",
+     "Original mixed reply for a video about cleaning a bicycle chain: “Scene 1. [Wide shot of bicycle on a stand.] On-screen text: Chain care. Narration: A clean chain helps your bike shift smoothly. Scene 2. [Close-up of cloth on chain.] Narration: Wipe the chain with a dry cloth, turning the pedals slowly.”",
+     "Spoken lines: “A clean chain helps your bike shift smoothly.” and “Wipe the chain with a dry cloth, turning the pedals slowly.” The bracketed directions and on-screen text stay out of the narration."
+    ]
+   },
+   {
+    "heading": "Scene list",
+    "paragraphs": [
+     "Copy the scene list into your notes or a spreadsheet so you can match each audio clip to its scene. The durations are planned targets for the edit."
+    ],
+    "bullets": [
+     "Scene 1 — Visual: wide shot of bicycle on a stand; on-screen text “Chain care.” Narration: “A clean chain helps your bike shift smoothly.” Planned length: 5 seconds.",
+     "Scene 2 — Visual: close-up of cloth on chain. Narration: “Wipe the chain with a dry cloth, turning the pedals slowly.” Planned length: 6 seconds.",
+     "Scene 3 — Visual: oil applied to chain links. Narration: “Add a small drop of chain oil to each link, then wipe away the extra.” Planned length: 7 seconds."
+    ]
+   },
+   {
+    "heading": "Create narration with GPT Reader",
+    "paragraphs": [],
+    "steps": [
+     "Open chatgpt.com and open GPT Reader & Transcriber.",
+     "Choose one voice for all scenes.",
+     "Paste the narration for one scene into the text input.",
+     "Play it and check the wording and pace.",
+     "Download the clip and name it after the scene.",
+     "Repeat for the remaining scenes."
+    ]
+   },
+   {
+    "heading": "Align clips on the timeline",
+    "paragraphs": [
+     "Import the downloaded audio files into your video editor. Put each clip on an audio track at the start of its scene. Compare the clip length with the scene length, and adjust the scene or shorten the narration if the clip runs over.",
+     "Audio downloads use MP3, AAC or Opus, with MP3 as the default. Free text-to-speech downloads are limited to around five minutes. Check that your editor accepts the format you downloaded."
+    ]
+   },
+   {
+    "heading": "Usage and rights",
+    "paragraphs": [
+     "Use scripts and footage you have the right to use. Review the terms for ChatGPT output and the rules of the video platform before publishing. This guide makes no claims about channel revenue."
+    ]
+   }
+  ],
+  "example": {
+   "label": "Spoken narration separated from an original YouTube script",
+   "text": "A clean chain helps your bike shift smoothly.\n\nWipe the chain with a dry cloth, turning the pedals slowly.\n\nAdd a small drop of chain oil to each link, then wipe away the extra."
+  },
+  "faqs": [
+   {
+    "question": "Should camera directions be included in the narration?",
+    "answer": "Keep visual directions in the scene list for editing, and include only the spoken lines in the text you send to GPT Reader."
+   },
+   {
+    "question": "Can I download each scene separately?",
+    "answer": "Yes. Generate and download the narration for one scene at a time, and name each file after its scene."
+   },
+   {
+    "question": "How long can a free download be?",
+    "answer": "Free text-to-speech downloads are limited to around five minutes of audio."
+   }
+  ],
+  "links": [
+   {
+    "href": "/chatgpt-voice-over",
+    "label": "Turn a ChatGPT reply into a voiceover"
+   },
+   {
+    "href": "/download-chatgpt-audio",
+    "label": "Download ChatGPT audio"
+   }
+  ]
+ },
+ {
+  "url": "https://www.gpt-reader.com/help/microphone-permission",
+  "title": "Allow Microphone Access for ChatGPT Dictation | GPT Reader",
+  "description": "Allow the microphone for chatgpt.com in your browser, check operating system microphone permission, and confirm that the correct input device is used.",
+  "h1": "Allow the microphone for ChatGPT dictation",
+  "intro": "Dictation with GPT Reader & Transcriber needs microphone access on chatgpt.com. Permission is controlled in two places: the browser’s permission for the site and the operating system’s permission for the browser. Check both, then confirm the input device.",
+  "sections": [
+   {
+    "heading": "When microphone access is needed",
+    "paragraphs": [
+     "Live dictation records from your microphone, so it needs permission. If access fails, the extension can show “Microphone access denied.”",
+     "Uploading a saved audio file for transcription does not record from the microphone. If you only need to transcribe an existing file, upload it instead."
+    ]
+   },
+   {
+    "heading": "Site permission in the browser",
+    "paragraphs": [
+     "The site permission applies to chatgpt.com. Reset it if you previously blocked the microphone."
+    ],
+    "bullets": [
+     "Chrome: open chatgpt.com, select the icon at the left of the address bar, open site settings, and set Microphone to Allow. You can also go to Settings, Privacy and security, Site settings, Microphone, and remove chatgpt.com from the blocked list.",
+     "Microsoft Edge: open chatgpt.com, select the lock or permissions icon beside the address, and allow the microphone. Or go to Settings, Cookies and site permissions, Microphone.",
+     "Firefox: open chatgpt.com, select the permissions icon beside the address, and clear a blocked microphone permission. Then start dictation and choose Allow when Firefox asks. Firefox settings list microphone permissions under Privacy & Security, Permissions, Microphone."
+    ]
+   },
+   {
+    "heading": "Operating system permission",
+    "paragraphs": [
+     "The operating system can block the browser from using any microphone, even when the site permission is allowed."
+    ],
+    "bullets": [
+     "macOS: open System Settings, then Privacy & Security, then Microphone. Turn on access for the browser you use. Quit and reopen the browser if macOS asks you to.",
+     "Windows: open Settings, then Privacy & security, then Microphone. Turn on microphone access and allow desktop apps to access the microphone."
+    ]
+   },
+   {
+    "heading": "Verify the correct input device",
+    "paragraphs": [],
+    "steps": [
+     "Check that the microphone or headset is connected and not muted by a hardware switch.",
+     "In the operating system sound settings, select the input device you want and speak while watching the input level.",
+     "In Chrome or Edge microphone settings, check the default microphone selected at the top of the page.",
+     "Disconnect other microphones temporarily if the wrong device keeps being used.",
+     "Reload chatgpt.com, open GPT Reader & Transcriber, switch to transcription and start the microphone.",
+     "Say: “Testing the microphone for dictation on Tuesday.” Stop and check that the words appear."
+    ]
+   },
+   {
+    "heading": "If access is still blocked",
+    "paragraphs": [
+     "A managed work or school computer can restrict microphone access through administrator policy. Ask the administrator if the setting cannot be changed.",
+     "If the microphone starts and later stops, check for the message that you were automatically muted due to inactivity. Select the microphone button again to continue."
+    ]
+   }
+  ],
+  "example": {
+   "label": "Test sentence for checking microphone dictation",
+   "text": "Testing the microphone for dictation on Tuesday."
+  },
+  "faqs": [
+   {
+    "question": "Why does dictation say microphone access was denied?",
+    "answer": "The browser blocked chatgpt.com, or the operating system blocked the browser. Allow the microphone in both places and reload the page."
+   },
+   {
+    "question": "Do I need microphone permission to transcribe an uploaded file?",
+    "answer": "Uploading a saved recording does not use the microphone. Microphone permission is needed for live dictation."
+   },
+   {
+    "question": "How do I know which microphone is recording?",
+    "answer": "Check the selected input in the operating system sound settings and in the browser's microphone settings, and watch the input level while you speak."
+   }
+  ],
+  "links": [
+   {
+    "href": "/dictation-extension-chrome",
+    "label": "Dictation extension for Chrome"
+   },
+   {
+    "href": "/help/transcription-not-working",
+    "label": "ChatGPT transcription not working"
+   },
+   {
+    "href": "/install",
+    "label": "Install GPT Reader & Transcriber"
+   }
+  ]
+ },
+ {
+  "url": "https://www.gpt-reader.com/help/transcription-not-working",
+  "title": "ChatGPT Transcription Not Working: Fixes by Symptom | GPT Reader",
+  "description": "Fix GPT Reader transcription problems caused by a blocked microphone, an empty result, an unsupported file, an expired session or a usage limit.",
+  "h1": "ChatGPT transcription not working",
+  "intro": "Find the symptom that matches what you see in GPT Reader & Transcriber on chatgpt.com, and follow the recovery steps for that problem. The checks cover live dictation and uploaded recordings.",
+  "sections": [
+   {
+    "heading": "The microphone is disabled",
+    "paragraphs": [
+     "Symptom: live dictation shows “Microphone access denied,” or recording does not start.",
+     "Allow the microphone for chatgpt.com in the browser’s site settings. In Chrome and Edge, open the site settings from the icon beside the address and set Microphone to Allow. In Firefox, clear the blocked microphone permission for chatgpt.com and allow it when asked again.",
+     "Then check the operating system. On macOS, allow the browser under System Settings, Privacy & Security, Microphone. On Windows, allow microphone access under Settings, Privacy & security, Microphone. Reload chatgpt.com and try again.",
+     "If dictation stopped after a pause and a message says you were automatically muted due to inactivity, select the microphone button to resume."
+    ]
+   },
+   {
+    "heading": "The result is empty",
+    "paragraphs": [
+     "Symptom: an uploaded file ends with “GPT Transcriber did not detect any speech in the uploaded audio.”",
+     "Play the file in a media player and confirm that it contains audible speech. Check that the speech is loud enough and that the recording is not silent at the beginning and end only.",
+     "The extension reads the first audio channel of a decoded file. If a stereo recording has speech only on the second channel, export a mono copy or a copy with the speech on the first channel, and upload it again.",
+     "If the file cannot be decoded by the browser, try converting it to a common format such as MP3 or WAV."
+    ]
+   },
+   {
+    "heading": "The file is unsupported or too large",
+    "paragraphs": [
+     "Symptom: the file cannot be selected, or the extension reports “Unsupported file type.”",
+     "In Chrome and Edge, the transcription picker accepts MP3, WAV, WebM, OGG and M4A audio. In Firefox, the picker accepts audio files. A video file, a document or another unsupported type is rejected.",
+     "Upload one file at a time. The upload limit is 24 MB. If the file is larger, export a shorter section or a compressed copy under 24 MB."
+    ]
+   },
+   {
+    "heading": "The session has expired",
+    "paragraphs": [
+     "Symptom: transcription fails to start or stops, and ChatGPT asks you to sign in.",
+     "Transcription uses your ChatGPT session. If the session is no longer valid, sign in to ChatGPT again on chatgpt.com, reload the page, reopen GPT Reader & Transcriber and upload the file again."
+    ]
+   },
+   {
+    "heading": "A usage limit was reached",
+    "paragraphs": [
+     "Symptom: transcription stops working after repeated use, or ChatGPT reports a limit.",
+     "The extension notes that usage can temporarily reach ChatGPT’s rate limits. If that happens, you may need to wait about an hour before using ChatGPT or the extension again. Wait, then retry with a short file first."
+    ]
+   },
+   {
+    "heading": "If the problem continues",
+    "paragraphs": [
+     "Refresh chatgpt.com, reopen the extension and try again. Check that the extension is enabled and up to date. If transcription still fails, use the feedback page to describe the browser, file type and message you saw."
+    ]
+   }
+  ],
+  "example": {
+   "label": "Reference text for a short test recording",
+   "text": "This is a short test of transcription. The meeting starts at nine on Monday."
+  },
+  "faqs": [
+   {
+    "question": "Which audio files can I upload?",
+    "answer": "In Chrome and Edge, upload MP3, WAV, WebM, OGG or M4A audio. Firefox's picker accepts audio files. Upload one file at a time, up to 24 MB."
+   },
+   {
+    "question": "Why does the transcript say no speech was detected?",
+    "answer": "The audio may be silent or very quiet, or the first channel may contain no speech. Play the file, and try a mono copy if the recording is stereo."
+   },
+   {
+    "question": "What should I do after reaching a rate limit?",
+    "answer": "Wait before trying again. The extension says a temporary ChatGPT rate limit may require waiting about an hour."
+   }
+  ],
+  "links": [
+   {
+    "href": "/speech-to-text-chrome-extension",
+    "label": "Speech to text Chrome extension"
+   },
+   {
+    "href": "/transcribe-audio-chrome",
+    "label": "Transcribe audio in Chrome"
+   },
+   {
+    "href": "/install",
+    "label": "Install GPT Reader & Transcriber"
+   },
+   {
+    "href": "/help/microphone-permission",
+    "label": "Allow microphone access"
+   },
+   {
+    "href": "/help",
+    "label": "GPT Reader help"
+   }
+  ]
+ },
+ {
+  "url": "https://www.gpt-reader.com/m4a-to-text",
+  "title": "M4A to Text: Transcribe iPhone Voice Memos with ChatGPT | GPT Reader",
+  "description": "Move an iPhone Voice Memos M4A file to your computer, upload it to GPT Reader on chatgpt.com, and compare the transcript with the spoken words.",
+  "h1": "Convert M4A to text with GPT Reader",
+  "intro": "Turn an M4A recording, such as an iPhone Voice Memo, into text. Transfer the file to your desktop browser, upload it to GPT Reader & Transcriber on chatgpt.com, and check the transcript against the recording.",
+  "sections": [
+   {
+    "heading": "Get a Voice Memos file from iPhone to your computer",
+    "paragraphs": [
+     "Voice Memos on iPhone saves recordings as M4A files. Move the recording to the computer where you use the extension."
+    ],
+    "steps": [
+     "Open Voice Memos on the iPhone and select the recording.",
+     "Open the recording’s options and choose Share.",
+     "Send the file to your computer with AirDrop to a Mac, by email to yourself, or by saving it to a cloud drive such as iCloud Drive or Google Drive.",
+     "On the computer, save the file in a folder you can find, such as Downloads.",
+     "Check that the filename ends in .m4a and play it once to confirm the audio."
+    ]
+   },
+   {
+    "heading": "Upload the M4A file on chatgpt.com",
+    "paragraphs": [
+     "In Chrome, the transcription picker accepts audio/mp4, which is the type used by M4A files containing AAC audio. Firefox’s transcription picker accepts audio files. Upload one file at a time, up to 24 MB."
+    ],
+    "steps": [
+     "Open chatgpt.com and open GPT Reader & Transcriber.",
+     "Switch to transcription and choose the audio upload.",
+     "Select the M4A file.",
+     "Wait while the transcript appears.",
+     "Compare the transcript with the recording, especially names and times.",
+     "Copy the corrected text. Downloading the transcript as TXT or PDF is a premium feature."
+    ]
+   },
+   {
+    "heading": "Ferry sample in M4A",
+    "paragraphs": [
+     "The sample file transcription-sample.m4a is an original recording made with a synthesized voice. It is an M4A file with one mono AAC track at 22,050 Hz, lasts about 5 seconds and is about 26 KB.",
+     "The words spoken in the sample are: “Please send Nina the ferry timetable on Friday. The last ferry leaves at six forty.” Use this as reference text when you review a transcript of the sample. Compare the transcript you receive with these words, and correct any differences. Written times can appear as words or numerals, so change “six forty” to “6:40” if you prefer numerals."
+    ]
+   },
+   {
+    "heading": "M4A troubleshooting and unsupported cases",
+    "paragraphs": [
+     "If the M4A file does not appear in Chrome’s picker, check that it is an audio file and that its name ends in .m4a. A file renamed to .m4a that contains another format may fail to decode.",
+     "An M4A file can contain audio other than AAC, such as Apple Lossless. If the browser cannot decode the file, export or convert a copy to AAC in M4A, or to MP3, and upload the copy.",
+     "Long Voice Memos can exceed 24 MB. Trim the recording or split it into parts under 24 MB, and upload one part at a time.",
+     "A protected audio file, such as some purchased media with digital rights restrictions, may not decode. Use an unprotected recording you have permission to transcribe.",
+     "If the result says no speech was detected, play the memo to confirm it contains audible speech."
+    ]
+   }
+  ],
+  "example": {
+   "label": "Reference text spoken in the M4A ferry sample",
+   "text": "Please send Nina the ferry timetable on Friday. The last ferry leaves at six forty."
+  },
+  "faqs": [
+   {
+    "question": "Can I transcribe an iPhone Voice Memo?",
+    "answer": "Transfer the Voice Memos recording to your computer as an M4A file, then upload it to GPT Reader transcription on chatgpt.com."
+   },
+   {
+    "question": "Does Chrome accept M4A files?",
+    "answer": "Yes. Chrome's transcription picker accepts audio/mp4, the type used by M4A audio."
+   },
+   {
+    "question": "What if my M4A file is larger than 24 MB?",
+    "answer": "Split it into parts smaller than 24 MB and upload one part at a time."
+   }
+  ],
+  "links": [
+   {
+    "href": "/speech-to-text-chrome-extension",
+    "label": "Speech to text Chrome extension"
+   },
+   {
+    "href": "/transcribe-audio-chrome",
+    "label": "Transcribe audio in Chrome"
+   },
+   {
+    "href": "/install",
+    "label": "Install GPT Reader & Transcriber"
+   },
+   {
+    "href": "/voice-notes-to-text",
+    "label": "Turn voice notes into text"
+   }
+  ]
+ },
+ {
+  "url": "https://www.gpt-reader.com/mp3-to-text",
+  "title": "MP3 to Text with the GPT Reader Chrome Extension | GPT Reader",
+  "description": "Upload an MP3 to the GPT Reader extension on chatgpt.com, review and correct the transcript, and resolve bitrate, length and upload problems.",
+  "h1": "MP3 to text with a Chrome extension",
+  "intro": "This guide uses the GPT Reader & Transcriber extension to turn an MP3 recording into text on chatgpt.com. Upload the file, review the transcript against the audio, and correct names and details before copying it.",
+  "sections": [
+   {
+    "heading": "Transcribe an MP3 in the extension",
+    "paragraphs": [
+     "Install GPT Reader & Transcriber and use it on chatgpt.com. Chrome’s transcription picker accepts MP3 files. Upload one file at a time, up to 24 MB."
+    ],
+    "steps": [
+     "Open chatgpt.com and sign in if ChatGPT asks.",
+     "Open GPT Reader & Transcriber and switch to transcription.",
+     "Choose the audio upload and select the MP3 file.",
+     "Wait for transcription to finish. Longer files show progress as they are processed.",
+     "Play the MP3 and compare the transcript with what was said.",
+     "Correct errors, then copy the text. Downloading as TXT or PDF is a premium feature."
+    ]
+   },
+   {
+    "heading": "Original MP3 interview",
+    "paragraphs": [
+     "The example is an original short interview between a host and a community gardener, prepared as an MP3. The reference text below records what the speakers say. It is provided for checking a transcript and is not a record of extension output.",
+     "When reviewing the transcript, check the spelling of the name Rosalind, the place name Alder Street, and the number of raised beds. Add speaker names yourself if you need them, because the transcript is text of the speech."
+    ]
+   },
+   {
+    "heading": "Bitrate, length and file size",
+    "paragraphs": [
+     "Bitrate affects MP3 file size. At 128 kilobits per second, one minute of audio is about 1 MB, so a 24 MB limit holds roughly 24 minutes. At 64 kilobits per second, one minute is about 0.5 MB. These are estimates; the actual file size depends on the encoder.",
+     "Very low bitrates can make speech sound muffled, which can reduce transcription accuracy. If a low-quality recording produces many errors, use a clearer original if you have one.",
+     "If the MP3 is larger than 24 MB, split it into shorter sections or export a copy at a lower bitrate that stays clear, keeping each file under 24 MB."
+    ]
+   },
+   {
+    "heading": "MP3 upload failures and unsupported cases",
+    "paragraphs": [
+     "If the upload fails, check the file size and confirm that only one file is selected. Selecting more than one file shows a message that only one file can be uploaded.",
+     "A file with an .mp3 extension that is damaged or contains a different format may fail to decode. Play it in a media player. If it does not play, obtain a new copy or convert the original audio again.",
+     "An MP3 that contains only music or silence can return “GPT Transcriber did not detect any speech in the uploaded audio.”",
+     "If transcription stops partway, check your ChatGPT sign-in and whether a usage limit was reached, then retry."
+    ]
+   }
+  ],
+  "example": {
+   "label": "Reference text for the original MP3 interview",
+   "text": "Host: Thanks for joining me, Rosalind. Where is the new garden?\nRosalind: It's on Alder Street, behind the old library.\nHost: How many raised beds are there?\nRosalind: We built twelve raised beds, and four are reserved for the school.\nHost: When can neighbours visit?\nRosalind: Every Saturday morning, starting at ten."
+  },
+  "faqs": [
+   {
+    "question": "Can the GPT Reader extension transcribe MP3 files?",
+    "answer": "Yes. Upload an MP3 in transcription mode on chatgpt.com. Chrome's transcription picker accepts MP3 files up to 24 MB."
+   },
+   {
+    "question": "Does MP3 bitrate matter?",
+    "answer": "Bitrate changes file size, and very low bitrates can make speech less clear. Keep each upload under 24 MB and use a recording where speech is easy to hear."
+   },
+   {
+    "question": "Can I download the MP3 transcript?",
+    "answer": "You can copy the transcript. Downloading it as TXT or PDF is a premium feature."
+   }
+  ],
+  "links": [
+   {
+    "href": "/speech-to-text-chrome-extension",
+    "label": "Speech to text Chrome extension"
+   },
+   {
+    "href": "/transcribe-audio-chrome",
+    "label": "Transcribe audio in Chrome"
+   },
+   {
+    "href": "/install",
+    "label": "Install GPT Reader & Transcriber"
+   },
+   {
+    "href": "/transcribe-interviews",
+    "label": "Transcribe an interview"
+   }
+  ]
+ },
+ {
+  "url": "https://www.gpt-reader.com/ogg-to-text",
+  "title": "OGG Audio to Text with GPT Reader on ChatGPT | GPT Reader",
+  "description": "Upload an OGG audio recording to GPT Reader, learn how the OGG container differs from its codec, and handle OGG files that cannot be transcribed.",
+  "h1": "Convert OGG audio to text",
+  "intro": "Transcribe an OGG recording with GPT Reader & Transcriber on chatgpt.com. Check that the file contains audio your browser can decode, review the transcript, and copy the corrected text.",
+  "sections": [
+   {
+    "heading": "Upload an OGG recording",
+    "paragraphs": [
+     "Use a recording you made or have permission to transcribe. Chrome’s transcription picker accepts OGG audio. Firefox’s picker accepts audio files. Upload one file at a time, up to 24 MB."
+    ],
+    "steps": [
+     "Open chatgpt.com and open GPT Reader & Transcriber.",
+     "Switch to transcription and select the audio upload.",
+     "Choose the .ogg file.",
+     "Wait for the transcript.",
+     "Listen to the recording and correct the transcript.",
+     "Copy the text. Downloading it as TXT or PDF is a premium feature."
+    ]
+   },
+   {
+    "heading": "Container and codec",
+    "paragraphs": [
+     "OGG is a container format. The container holds audio encoded with a codec, commonly Vorbis, and it can also hold Opus or other codecs. The .ogg extension tells you the container, while the codec determines how the audio is stored inside it.",
+     "The extension decodes uploaded audio with the browser before transcription. Whether an OGG file can be processed depends on whether the browser can decode the codec inside it. If decoding fails, convert the file to MP3 or WAV and upload the converted copy.",
+     "Files from messaging apps may use the .ogg extension or another extension such as .opus. This guide does not claim support for voice messages from any particular messaging app. Check the file by uploading it, and convert it if it fails."
+    ]
+   },
+   {
+    "heading": "Original OGG recording",
+    "paragraphs": [
+     "The example is an original recording of a short museum announcement, saved as OGG audio. The reference text records the spoken words so you can compare them with a transcript."
+    ]
+   },
+   {
+    "heading": "OGG troubleshooting and unsupported cases",
+    "paragraphs": [
+     "If the OGG file cannot be selected in Chrome, confirm that the browser identifies it as audio. A file with an unexpected type may be hidden by the picker.",
+     "If the file is selected but transcription fails, the codec inside the container may be one the browser cannot decode. Convert a copy to MP3 or WAV.",
+     "An OGG file that contains video or no audio track is unsuitable for this audio upload. Export its audio as a separate audio file.",
+     "Files over 24 MB exceed the upload limit. Split long recordings into smaller files.",
+     "If the transcript reports that no speech was detected, play the file and check for audible speech."
+    ]
+   }
+  ],
+  "example": {
+   "label": "Reference text for the original OGG museum announcement",
+   "text": "Good afternoon, visitors. The guided tour of the photography gallery begins at two fifteen near the main staircase. Please keep bags with you at all times."
+  },
+  "faqs": [
+   {
+    "question": "Can GPT Reader transcribe OGG files?",
+    "answer": "Chrome's transcription picker accepts OGG audio. Upload the file on chatgpt.com in transcription mode. The browser must be able to decode the audio inside the file."
+   },
+   {
+    "question": "What is the difference between OGG and its codec?",
+    "answer": "OGG is the container. The codec, such as Vorbis or Opus, is the method used to encode the audio stored in that container."
+   },
+   {
+    "question": "What should I do if an OGG file fails?",
+    "answer": "Convert a copy to MP3 or WAV and upload that copy. Keep the file under 24 MB."
+   }
+  ],
+  "links": [
+   {
+    "href": "/speech-to-text-chrome-extension",
+    "label": "Speech to text Chrome extension"
+   },
+   {
+    "href": "/transcribe-audio-chrome",
+    "label": "Transcribe audio in Chrome"
+   },
+   {
+    "href": "/install",
+    "label": "Install GPT Reader & Transcriber"
+   }
+  ]
+ },
+ {
+  "url": "https://www.gpt-reader.com/transcribe-interviews",
+  "title": "Interview Transcription with ChatGPT and GPT Reader | GPT Reader",
+  "description": "Transcribe a recorded interview with GPT Reader, correct names and interruptions, and add speaker labels by hand to the copied transcript.",
+  "h1": "Transcribe an interview recording with GPT Reader",
+  "intro": "Upload a saved interview that both speakers agreed to record, turn it into text with GPT Reader & Transcriber, and edit the result. Correct names, untangle interruptions and add speaker labels yourself.",
+  "sections": [
+   {
+    "heading": "Use a recording with permission",
+    "paragraphs": [
+     "Transcribe interviews only when the people recorded agreed to the recording and its transcription. Use a saved audio file. The extension transcribes uploaded files on chatgpt.com.",
+     "Chrome accepts MP3, WAV, WebM, OGG and M4A uploads. Upload one file at a time, up to 24 MB."
+    ],
+    "steps": [
+     "Save the interview recording on your computer.",
+     "Open chatgpt.com and switch GPT Reader & Transcriber to transcription.",
+     "Upload the recording and wait for the transcript.",
+     "Copy the transcript into a text editor or document.",
+     "Listen to the recording while reading the transcript and make corrections.",
+     "Add speaker labels where each person begins speaking."
+    ]
+   },
+   {
+    "heading": "Correct names and interruptions",
+    "paragraphs": [
+     "Names are often misspelled in transcripts. Keep a list of the people, organisations and places mentioned, and check each occurrence.",
+     "When speakers talk over each other, the transcript can merge their words or miss part of a sentence. Replay the overlapping section and write what each person said as accurately as the audio allows. Mark unclear words with “[unclear]” if you cannot recover them.",
+     "Remove filler words only if the purpose of the transcript allows it, such as a readable summary for publication. Keep the wording unchanged for records that need to reflect exactly what was said."
+    ]
+   },
+   {
+    "heading": "Add speaker labels manually",
+    "paragraphs": [
+     "The transcript contains the spoken words as text. Speaker identification is a manual editing step: listen for changes of voice and add labels such as “Interviewer:” and “Leila:” at the start of each turn.",
+     "Add timing notes by hand only if you need them, using the playback position in your media player. The transcript itself is presented as text."
+    ]
+   },
+   {
+    "heading": "Original two-speaker interview",
+    "paragraphs": [
+     "The example is an original interview with two speakers, an interviewer and a volunteer coordinator named Leila Haddad. The reference text shows the intended wording with manual speaker labels. Compare a transcript with the recording and apply the same corrections."
+    ]
+   },
+   {
+    "heading": "Long interviews and export",
+    "paragraphs": [
+     "If the interview file exceeds 24 MB, split it into parts under the limit and upload each part separately. Join the copied text afterward and check the joins.",
+     "Copying the transcript is available. Downloading the transcript as TXT or PDF is a premium feature."
+    ]
+   }
+  ],
+  "example": {
+   "label": "Reference text for an original interview, with speaker labels added manually",
+   "text": "Interviewer: Leila Haddad, how did the weekend food drive begin?\nLeila: It started with three neighbours collecting tins outside the community centre.\nInterviewer: And now you have—\nLeila: Sorry, yes, now we have about forty volunteers.\nInterviewer: What do you need most this month?\nLeila: Rice, cooking oil and volunteers for Sunday deliveries."
+  },
+  "faqs": [
+   {
+    "question": "Does the transcript identify each speaker?",
+    "answer": "Add speaker labels yourself while listening to the recording. Put the speaker's name at the start of each turn."
+   },
+   {
+    "question": "How should I handle people talking at the same time?",
+    "answer": "Replay the overlapping part and write each speaker's words separately where possible. Mark words you cannot distinguish as unclear."
+   },
+   {
+    "question": "Can I transcribe any interview?",
+    "answer": "Use recordings that the participants agreed to have recorded and transcribed."
+   }
+  ],
+  "links": [
+   {
+    "href": "/speech-to-text-chrome-extension",
+    "label": "Speech to text Chrome extension"
+   },
+   {
+    "href": "/transcribe-audio-chrome",
+    "label": "Transcribe audio in Chrome"
+   },
+   {
+    "href": "/install",
+    "label": "Install GPT Reader & Transcriber"
+   },
+   {
+    "href": "/mp3-to-text",
+    "label": "MP3 to text"
+   }
+  ]
+ },
+ {
+  "url": "https://www.gpt-reader.com/transcribe-lectures",
+  "title": "Transcribe a Lecture Recording into Study Notes | GPT Reader",
+  "description": "Transcribe a saved lecture recording with GPT Reader, correct technical terms, split long files within the 24 MB limit and organise notes by hand.",
+  "h1": "Transcribe a lecture recording",
+  "intro": "Upload a lecture recording you are allowed to use, create a transcript with GPT Reader & Transcriber, and turn it into study notes. Check specialist terms and organise the notes yourself.",
+  "sections": [
+   {
+    "heading": "Transcribe the lecture",
+    "paragraphs": [
+     "Ask the lecturer for permission before recording or transcribing a class if your institution requires it. Use a saved recording file.",
+     "In Chrome, upload MP3, WAV, WebM, OGG or M4A audio. Upload one file at a time, with a maximum size of 24 MB."
+    ],
+    "steps": [
+     "Open chatgpt.com and switch GPT Reader & Transcriber to transcription.",
+     "Upload the lecture file, or the first part of it.",
+     "Wait until transcription finishes.",
+     "Copy the transcript into your notes document.",
+     "Replay difficult sections and correct technical terms.",
+     "Add headings for each topic and write your own summary points."
+    ]
+   },
+   {
+    "heading": "Original mini lecture",
+    "paragraphs": [
+     "The example is an original short lecture about the water cycle. The reference text shows the spoken content. Terms to check include “evaporation,” “condensation,” “precipitation” and “transpiration.”",
+     "Compare each technical term in the transcript with the lecture slides or textbook spelling. Similar-sounding words can replace specialist vocabulary."
+    ]
+   },
+   {
+    "heading": "Length limits and splitting a long lecture",
+    "paragraphs": [
+     "Each upload is limited to 24 MB, and one file is processed at a time. A full lecture recorded as uncompressed audio can exceed that size.",
+     "Split a long recording manually with an audio editor. Cut at pauses between topics, and export each part under 24 MB. Name the parts in order, such as lecture-part-1 and lecture-part-2. Upload them one at a time, copy each transcript, and join them in order. Listen around each join to check that no words were lost at the cut."
+    ]
+   },
+   {
+    "heading": "Turn the transcript into notes",
+    "paragraphs": [
+     "The transcript records the spoken words. Summaries, outlines and key-point lists are steps you complete yourself, or by asking ChatGPT separately after you paste the corrected transcript into a conversation. Review any summary against the transcript.",
+     "Copying transcript text is available. Downloading the transcript as TXT or PDF is a premium feature."
+    ]
+   }
+  ],
+  "example": {
+   "label": "Reference text for an original mini lecture, arranged as notes",
+   "text": "The water cycle\n\nEvaporation happens when the sun warms water in oceans, lakes and rivers, turning it into water vapour.\n\nCondensation happens as the vapour cools and forms tiny droplets, which gather into clouds.\n\nPrecipitation returns water to the ground as rain, snow or hail.\n\nPlants also release water vapour through transpiration."
+  },
+  "faqs": [
+   {
+    "question": "How long a lecture can I upload?",
+    "answer": "The limit is based on file size: up to 24 MB per file, one file at a time. Split longer recordings into parts under that size."
+   },
+   {
+    "question": "Does the extension summarize the lecture?",
+    "answer": "The extension produces a transcript. Write the summary yourself, or ask ChatGPT separately using the corrected transcript, and check it."
+   },
+   {
+    "question": "How do I fix technical terms?",
+    "answer": "Compare specialist words with the slides or course materials and correct their spelling in the transcript."
+   }
+  ],
+  "links": [
+   {
+    "href": "/speech-to-text-chrome-extension",
+    "label": "Speech to text Chrome extension"
+   },
+   {
+    "href": "/transcribe-audio-chrome",
+    "label": "Transcribe audio in Chrome"
+   },
+   {
+    "href": "/install",
+    "label": "Install GPT Reader & Transcriber"
+   },
+   {
+    "href": "/blog/text-to-speech-for-students",
+    "label": "Text to speech for students"
+   }
+  ]
+ },
+ {
+  "url": "https://www.gpt-reader.com/transcribe-meetings",
+  "title": "Transcribe a Recorded Meeting with GPT Reader | GPT Reader",
+  "description": "Download a saved meeting recording you may use, transcribe it with GPT Reader, correct dates and names, and list action items by hand.",
+  "h1": "Transcribe a recorded meeting",
+  "intro": "Use a meeting recording that was saved with the participants’ permission. Download the audio, upload it to GPT Reader & Transcriber on chatgpt.com, correct the transcript and pick out action items yourself.",
+  "sections": [
+   {
+    "heading": "Start from a saved recording",
+    "paragraphs": [
+     "GPT Reader transcribes audio files that you upload. It works with a recording after the meeting, using the file saved by your meeting software. Confirm that recording and transcription are permitted by the participants and your organisation.",
+     "Export the recording from the meeting platform. For example, a Zoom cloud recording can be downloaded from the recording’s page in the Zoom web portal when your account allows downloads, and a local Zoom recording is saved on the computer that recorded it. Zoom commonly saves meeting audio as an M4A file. Check the downloaded file’s format and size."
+    ],
+    "steps": [
+     "Download the saved meeting recording to your computer.",
+     "If the download is a video file, export or convert its audio to a supported audio format such as M4A or MP3.",
+     "Check that the audio file is 24 MB or smaller. Split it if it is larger.",
+     "Open chatgpt.com and switch GPT Reader & Transcriber to transcription.",
+     "Upload the audio and wait for the transcript.",
+     "Copy the transcript into your meeting notes."
+    ]
+   },
+   {
+    "heading": "Correct dates, names and decisions",
+    "paragraphs": [
+     "Check every date, deadline and number against the recording. Spoken dates such as “the fourteenth” can be transcribed incorrectly, and years may be missing.",
+     "Correct the spelling of participants’ names and project names. Add participant names beside their remarks manually if your notes need them."
+    ]
+   },
+   {
+    "heading": "Identify action items by hand",
+    "paragraphs": [
+     "Read the corrected transcript and look for commitments, such as “I’ll send,” “we agreed” and “by Friday.” Write each action item in a list with the person responsible and the due date stated in the meeting. If no owner or date was mentioned, mark it for follow-up."
+    ],
+    "bullets": [
+     "Action: Send the revised budget to the finance team. Owner: Tomás. Due: March 14.",
+     "Action: Book the training room for the onboarding session. Owner: Aisha. Due: next Tuesday.",
+     "Action: Confirm the supplier delivery date. Owner: to be assigned."
+    ]
+   },
+   {
+    "heading": "Original meeting excerpt",
+    "paragraphs": [
+     "The example is an original excerpt from a fictional project meeting. The reference text shows the spoken content for comparison with a transcript."
+    ]
+   },
+   {
+    "heading": "File limits and export",
+    "paragraphs": [
+     "Chrome’s transcription picker accepts MP3, WAV, WebM, OGG and M4A audio, one file at a time, up to 24 MB. Copying the transcript is available. Downloading it as TXT or PDF is a premium feature."
+    ]
+   }
+  ],
+  "example": {
+   "label": "Reference text for an original meeting excerpt",
+   "text": "Tomás: I'll send the revised budget to the finance team by March fourteenth.\nAisha: I can book the training room for the onboarding session next Tuesday.\nTomás: Good. We still need someone to confirm the supplier delivery date.\nAisha: Let's decide that at Thursday's check-in."
+  },
+  "faqs": [
+   {
+    "question": "Can GPT Reader join a meeting and record it?",
+    "answer": "Use a recording saved by your meeting software. Download that file and upload its audio to GPT Reader on chatgpt.com."
+   },
+   {
+    "question": "Are action items extracted automatically?",
+    "answer": "Review the corrected transcript and write the action items yourself, including the owner and due date mentioned in the meeting."
+   },
+   {
+    "question": "Can I upload a meeting video?",
+    "answer": "Upload an audio file in a format accepted by the transcription picker. If the recording is a video, export its audio first."
+   }
+  ],
+  "links": [
+   {
+    "href": "/speech-to-text-chrome-extension",
+    "label": "Speech to text Chrome extension"
+   },
+   {
+    "href": "/transcribe-audio-chrome",
+    "label": "Transcribe audio in Chrome"
+   },
+   {
+    "href": "/install",
+    "label": "Install GPT Reader & Transcriber"
+   },
+   {
+    "href": "/m4a-to-text",
+    "label": "M4A to text"
+   }
+  ]
+ },
+ {
+  "url": "https://www.gpt-reader.com/transcribe-podcast",
+  "title": "Podcast Transcription with the GPT Reader Extension | GPT Reader",
+  "description": "Transcribe an episode you own with GPT Reader, prepare a quote for show notes, correct sponsor and guest names, and manage long episode files.",
+  "h1": "Transcribe a podcast episode",
+  "intro": "Create a transcript of a podcast episode you produced or have permission to transcribe. Upload the episode audio to GPT Reader & Transcriber, correct names, and edit a quotation for the show notes.",
+  "sections": [
+   {
+    "heading": "Rights to the episode",
+    "paragraphs": [
+     "Transcribe episodes you own or have permission to use. If the episode includes guests, music or third-party clips, check that publishing a transcript is allowed. Keep quoted material accurate and credit the speaker."
+    ]
+   },
+   {
+    "heading": "Long-form episode workflow",
+    "paragraphs": [
+     "Podcast episodes are often long, and each upload is limited to 24 MB with one file at a time. Prepare the episode audio before uploading.",
+     "Export the episode as MP3 to reduce file size. If the MP3 is still over 24 MB, divide it at natural breaks, such as between segments or before and after a break, and name the parts in order. Upload each part separately and combine the copied transcripts in sequence."
+    ],
+    "steps": [
+     "Export the episode audio, or its parts, in a supported format under 24 MB each.",
+     "Open chatgpt.com and switch GPT Reader & Transcriber to transcription.",
+     "Upload the first part and wait for the transcript.",
+     "Copy the transcript into your editing document.",
+     "Repeat for the remaining parts and join them in order.",
+     "Listen through the episode while correcting the transcript."
+    ]
+   },
+   {
+    "heading": "Correct sponsor and proper names",
+    "paragraphs": [
+     "Sponsor names, product names, guest names and the podcast title are easy to misspell. Compare them with the sponsor’s written name and the episode description.",
+     "Check sponsor messages for discount codes, web addresses and offer details. Write codes exactly as they were read. If music plays under speech, replay that section and correct words that were obscured."
+    ]
+   },
+   {
+    "heading": "Edit a quote for show notes",
+    "paragraphs": [
+     "Choose a short passage that represents the episode. Copy it from the corrected transcript, remove filler words if appropriate, and keep the meaning unchanged. Add the speaker’s name and place the quote in the show notes.",
+     "Show-note quote: “The best walking routes are the ones that start at your own front door.” — Mara Ellison"
+    ]
+   },
+   {
+    "heading": "Original episode excerpt",
+    "paragraphs": [
+     "The example comes from an original fictional episode, “Sidewalk Stories,” with host Mara Ellison and a sponsor message for a fictional company, Northfield Tea. The reference text shows the spoken content."
+    ]
+   },
+   {
+    "heading": "Saving the transcript",
+    "paragraphs": [
+     "Copy the transcript into your show notes or website editor. Downloading the transcript as TXT or PDF from the extension is a premium feature."
+    ]
+   }
+  ],
+  "example": {
+   "label": "Reference text for an original podcast episode excerpt",
+   "text": "Mara Ellison: Welcome back to Sidewalk Stories. This episode is brought to you by Northfield Tea. Use the code WALKING at checkout.\n\nMara Ellison: Today we're talking about exploring a city on foot. The best walking routes are the ones that start at your own front door."
+  },
+  "faqs": [
+   {
+    "question": "Can I transcribe a full podcast episode?",
+    "answer": "Yes, within the upload limit of 24 MB per file. Divide longer episodes into parts and upload them one at a time."
+   },
+   {
+    "question": "Can I publish a transcript of someone else's podcast?",
+    "answer": "Transcribe and publish episodes only when you own them or have permission from the rights holder."
+   },
+   {
+    "question": "How do I prepare a quote for show notes?",
+    "answer": "Copy a short passage from the corrected transcript, check it against the audio, keep its meaning, and credit the speaker."
+   }
+  ],
+  "links": [
+   {
+    "href": "/speech-to-text-chrome-extension",
+    "label": "Speech to text Chrome extension"
+   },
+   {
+    "href": "/transcribe-audio-chrome",
+    "label": "Transcribe audio in Chrome"
+   },
+   {
+    "href": "/install",
+    "label": "Install GPT Reader & Transcriber"
+   },
+   {
+    "href": "/transcribe-interviews",
+    "label": "Transcribe an interview"
+   }
+  ]
+ },
+ {
+  "url": "https://www.gpt-reader.com/transcript-to-pdf",
+  "title": "Save a ChatGPT Transcription as PDF or TXT | GPT Reader",
+  "description": "See how premium TXT and PDF transcript downloads compare with copying a transcript, how the PDF is formatted, and where downloaded files are saved.",
+  "h1": "Save a ChatGPT transcription as a PDF",
+  "intro": "After GPT Reader & Transcriber creates a transcript, you can copy the text or download it as a file. Downloading the transcript as TXT or PDF is a premium feature. Copying the text is available without downloading.",
+  "sections": [
+   {
+    "heading": "Copying and downloading",
+    "paragraphs": [
+     "Copying: select the transcript text in the extension and copy it. Paste it into a document, email or notes app, where you can edit and format it.",
+     "TXT download: premium users can choose “Text (.txt)” and download the transcript as transcript.txt, a plain text file.",
+     "PDF download: premium users can choose “PDF (.pdf)” and download the transcript as transcript.pdf.",
+     "If you select download without a premium subscription, the extension shows: “Downloading transcripts is a premium feature. Upgrade now to download your transcribed text in either text or PDF format.”"
+    ]
+   },
+   {
+    "heading": "Download a transcript file",
+    "paragraphs": [],
+    "steps": [
+     "Finish transcribing a recording or dictation in GPT Reader & Transcriber on chatgpt.com.",
+     "Review the transcript and correct it if you plan to edit before saving.",
+     "Open the format menu beside the download button and choose Text (.txt) or PDF (.pdf).",
+     "Select Download.",
+     "Open the browser’s downloads list to find transcript.txt or transcript.pdf."
+    ]
+   },
+   {
+    "heading": "PDF formatting",
+    "paragraphs": [
+     "The PDF uses A4 pages with margins and text set in Times-Roman at 16 points. The transcript is split into paragraphs at line breaks, and empty lines are skipped. Paragraph text is justified.",
+     "The download uses the transcript text as it appears in the extension. To change headings, add speaker labels or adjust spacing, copy the text into a document editor, format it there and export a PDF from that editor.",
+     "The PDF font is a standard Latin font. If the transcript uses another writing system, open the PDF and check that every character appears. If characters are missing, copy the transcript into an editor that supports the script and create the PDF there."
+    ]
+   },
+   {
+    "heading": "Where the file is saved",
+    "paragraphs": [
+     "The browser saves the file in its download location, usually the Downloads folder unless you changed that setting or asked the browser to choose a location for each download. Check the browser’s downloads list, which shows the saved file and lets you open its folder.",
+     "If you download more than one transcript, the browser may add a number to repeated filenames, such as transcript (1).pdf. Rename files so you can identify each transcript."
+    ]
+   },
+   {
+    "heading": "If the download does not work",
+    "paragraphs": [
+     "The download button is unavailable while the transcript is empty. Wait for transcription to finish and confirm that text appears.",
+     "If the browser blocks downloads, allow downloads for chatgpt.com and try again. If you expected premium access and see the upgrade message, check that you are signed in with the account that has the subscription."
+    ]
+   }
+  ],
+  "example": {
+   "label": "Reference transcript text for checking a PDF export",
+   "text": "Notes from the planning call\n\nThe venue confirmed the booking for the second Saturday in May.\n\nInvitations will go out at the start of next month."
+  },
+  "faqs": [
+   {
+    "question": "Can I save a transcript as a PDF for free?",
+    "answer": "Downloading a transcript as PDF or TXT is a premium feature. You can copy the transcript text and paste it into another app, then save it from there."
+   },
+   {
+    "question": "What are the downloaded files called?",
+    "answer": "The text download is named transcript.txt and the PDF download is named transcript.pdf. The browser may number repeated names."
+   },
+   {
+    "question": "Where do I find the downloaded transcript?",
+    "answer": "Open your browser's downloads list. Files are saved in the browser's download location, usually the Downloads folder."
+   }
+  ],
+  "links": [
+   {
+    "href": "/speech-to-text-chrome-extension",
+    "label": "Speech to text Chrome extension"
+   },
+   {
+    "href": "/transcribe-audio-chrome",
+    "label": "Transcribe audio in Chrome"
+   },
+   {
+    "href": "/install",
+    "label": "Install GPT Reader & Transcriber"
+   },
+   {
+    "href": "/free-speech-to-text-chrome-extension",
+    "label": "Free speech to text features"
+   }
+  ]
+ },
+ {
+  "url": "https://www.gpt-reader.com/voice-notes-to-text",
+  "title": "Voice Notes to Text in Chrome: Turn Memos into Tasks | GPT Reader",
+  "description": "Record a quick voice note with GPT Reader in Chrome, review the text, and copy it into a task list. Includes microphone permission and saved memo steps.",
+  "h1": "Turn voice notes into text in Chrome",
+  "intro": "Capture a quick thought by speaking, review the text in GPT Reader & Transcriber, and move it into your task list. You can dictate a new note with the microphone or upload a voice memo you recorded earlier.",
+  "sections": [
+   {
+    "heading": "Dictate a quick note",
+    "paragraphs": [],
+    "steps": [
+     "Open chatgpt.com in Chrome and open GPT Reader & Transcriber.",
+     "Switch to transcription and select the microphone button.",
+     "Allow microphone access for chatgpt.com if the browser asks.",
+     "Speak your note, including any dates or names.",
+     "Stop the recording and read the text.",
+     "Correct names, dates and punctuation.",
+     "Copy the text into your task list and split it into separate tasks."
+    ]
+   },
+   {
+    "heading": "Upload a saved voice memo",
+    "paragraphs": [
+     "If you recorded the note on a phone or another recorder, transfer the audio file to your computer and upload it in transcription mode. Chrome accepts MP3, WAV, WebM, OGG and M4A files. Upload one file at a time, up to 24 MB. Uploading a saved file does not require microphone access."
+    ]
+   },
+   {
+    "heading": "From voice memo to checklist",
+    "paragraphs": [
+     "Spoken note: “Remind me to email Jordan about the venue, buy printer paper, and call the dentist before Friday.”",
+     "Checklist prepared from the note:",
+     "Copy each line into your task app as a separate item. Add due dates if the note mentioned them."
+    ],
+    "bullets": [
+     "Email Jordan about the venue.",
+     "Buy printer paper.",
+     "Call the dentist before Friday."
+    ]
+   },
+   {
+    "heading": "Microphone permissions",
+    "paragraphs": [
+     "If dictation shows “Microphone access denied,” allow the microphone for chatgpt.com in Chrome’s site settings. Also check that the operating system allows Chrome to use the microphone: on macOS under System Settings, Privacy & Security, Microphone, and on Windows under Settings, Privacy & security, Microphone.",
+     "If you stop speaking for a while, the extension may mute the microphone because of inactivity. Select the microphone button again to continue the note."
+    ]
+   },
+   {
+    "heading": "Copying the note",
+    "paragraphs": [
+     "Select and copy the text from the transcript, then paste it into your task list, notes app or document. Downloading the transcript as TXT or PDF is a premium feature."
+    ]
+   }
+  ],
+  "example": {
+   "label": "Checklist prepared from an original voice note",
+   "text": "- [ ] Email Jordan about the venue.\n- [ ] Buy printer paper.\n- [ ] Call the dentist before Friday."
+  },
+  "faqs": [
+   {
+    "question": "Can I turn a voice note into a task list?",
+    "answer": "Dictate or upload the note, copy the transcript, and separate each action into its own checklist item in your task app."
+   },
+   {
+    "question": "Why can't the extension hear me?",
+    "answer": "Check microphone permission for chatgpt.com in Chrome and microphone access for Chrome in the operating system. Select the microphone button again if it was muted after inactivity."
+   },
+   {
+    "question": "Can I upload a memo recorded on my phone?",
+    "answer": "Yes. Transfer the audio file to your computer and upload it. Chrome accepts MP3, WAV, WebM, OGG and M4A files up to 24 MB."
+   }
+  ],
+  "links": [
+   {
+    "href": "/dictation-extension-chrome",
+    "label": "Dictation extension for Chrome"
+   },
+   {
+    "href": "/help/transcription-not-working",
+    "label": "Fix transcription problems"
+   },
+   {
+    "href": "/install",
+    "label": "Install GPT Reader & Transcriber"
+   },
+   {
+    "href": "/help/microphone-permission",
+    "label": "Allow microphone access"
+   },
+   {
+    "href": "/m4a-to-text",
+    "label": "Transcribe an M4A voice memo"
+   }
+  ]
+ },
+ {
+  "url": "https://www.gpt-reader.com/wav-to-text",
+  "title": "WAV to Text with the GPT Reader Extension | GPT Reader",
+  "description": "Transcribe a PCM WAV recording with GPT Reader, compare WAV file size with compressed audio, and fix channel, codec and 24 MB upload problems.",
+  "h1": "Convert WAV to text",
+  "intro": "Upload a WAV recording to GPT Reader & Transcriber on chatgpt.com and turn the speech into text. WAV files are often uncompressed, so check the file size before uploading and review the transcript afterward.",
+  "sections": [
+   {
+    "heading": "Transcribe a WAV file",
+    "paragraphs": [
+     "Chrome’s transcription picker accepts WAV audio. Firefox’s picker accepts audio files. Upload one file at a time, up to 24 MB."
+    ],
+    "steps": [
+     "Open chatgpt.com and open GPT Reader & Transcriber.",
+     "Switch to transcription and choose the audio upload.",
+     "Select the WAV file.",
+     "Wait for the transcript to finish.",
+     "Play the WAV file and correct the transcript.",
+     "Copy the corrected text. Downloading as TXT or PDF is a premium feature."
+    ]
+   },
+   {
+    "heading": "PCM WAV sample",
+    "paragraphs": [
+     "The example is an original recording of a short delivery instruction, stored as PCM WAV. PCM means the audio samples are stored without compression. The reference text shows the words spoken in the recording for comparison with a transcript."
+    ]
+   },
+   {
+    "heading": "File size compared with compressed audio",
+    "paragraphs": [
+     "Uncompressed PCM WAV files are larger than compressed files of the same length. A mono, 16-bit recording at 16 kHz uses about 32 KB per second, or roughly 1.9 MB per minute. A stereo, 16-bit recording at 44.1 kHz uses about 176 KB per second, or roughly 10.6 MB per minute.",
+     "At that stereo CD quality, the 24 MB upload limit is reached after a little over two minutes. An MP3 of the same recording is usually much smaller. If a WAV file exceeds 24 MB, split it into shorter parts, export a mono copy at a lower sample rate, or convert it to MP3 while keeping speech clear."
+    ]
+   },
+   {
+    "heading": "Channels and unsupported WAV codecs",
+    "paragraphs": [
+     "The extension uses the first channel of decoded audio for transcription. If a stereo WAV has speech only on the right channel, the first channel may be silent and the result can say that no speech was detected. Export a mono copy that includes the speech, or place the speech on the first channel.",
+     "WAV is a container and can hold audio encoded in different ways. PCM is common, but some WAV files use compressed codecs. If the browser cannot decode the codec in a WAV file, convert a copy to PCM WAV or MP3 and upload it.",
+     "A damaged WAV file or a file renamed to .wav from another format may fail to open. Play it in a media player to check it."
+    ]
+   }
+  ],
+  "example": {
+   "label": "Reference text for the original PCM WAV recording",
+   "text": "Please leave the delivery boxes beside the back door, and ring the bell twice so someone can bring them inside."
+  },
+  "faqs": [
+   {
+    "question": "Can GPT Reader transcribe WAV files?",
+    "answer": "Yes. Chrome's transcription picker accepts WAV audio. Upload one file at a time, up to 24 MB, on chatgpt.com."
+   },
+   {
+    "question": "Why is my WAV file too large?",
+    "answer": "Uncompressed PCM audio takes more space than compressed audio. Split the recording, export mono audio, or convert it to MP3 to stay under 24 MB."
+   },
+   {
+    "question": "Why was no speech detected in a stereo WAV?",
+    "answer": "Transcription uses the first audio channel. If the speech is on another channel, export a mono copy containing the speech and upload it again."
+   }
+  ],
+  "links": [
+   {
+    "href": "/speech-to-text-chrome-extension",
+    "label": "Speech to text Chrome extension"
+   },
+   {
+    "href": "/transcribe-audio-chrome",
+    "label": "Transcribe audio in Chrome"
+   },
+   {
+    "href": "/install",
+    "label": "Install GPT Reader & Transcriber"
+   }
+  ]
+ },
+ {
+  "url": "https://www.gpt-reader.com/webm-to-text",
+  "title": "WebM Audio to Text: Transcribe Browser Recordings | GPT Reader",
+  "description": "Upload a WebM microphone recording from your browser to GPT Reader, distinguish audio-only WebM from video, and handle codecs that fail to transcribe.",
+  "h1": "Convert WebM audio to text",
+  "intro": "Browser recording tools often save microphone audio as WebM. Upload an audio-only WebM file to GPT Reader & Transcriber on chatgpt.com, review the transcript and copy the corrected text.",
+  "sections": [
+   {
+    "heading": "Transcribe a browser microphone recording",
+    "paragraphs": [
+     "Save the recording from the browser tool that created it, and check that the file ends in .webm. Chrome’s transcription picker accepts WebM audio. Firefox’s picker accepts audio files. Upload one file at a time, up to 24 MB."
+    ],
+    "steps": [
+     "Save the WebM recording to your computer.",
+     "Play it to confirm that it contains the speech you want transcribed.",
+     "Open chatgpt.com and switch GPT Reader & Transcriber to transcription.",
+     "Upload the WebM file and wait for the transcript.",
+     "Correct the transcript while listening to the recording.",
+     "Copy the text. Downloading as TXT or PDF is a premium feature."
+    ]
+   },
+   {
+    "heading": "Audio-only WebM and WebM video",
+    "paragraphs": [
+     "WebM is a container that can hold audio, video or both. An audio-only WebM contains an audio track. A WebM video contains a video track and may also contain audio.",
+     "The transcription upload is for audio. Chrome’s picker accepts files identified as WebM audio. A WebM file identified as video may be unavailable in that picker. If your recording is a video, export its audio track as an audio file in a supported format and upload that file."
+    ]
+   },
+   {
+    "heading": "Codecs inside WebM",
+    "paragraphs": [
+     "WebM audio commonly uses the Opus codec, and older files may use Vorbis. WebM video commonly uses VP8, VP9 or AV1 for the picture. The extension decodes the uploaded file in the browser before transcription, so the browser must be able to decode the audio codec.",
+     "GPT Reader’s own microphone dictation records browser audio as WebM with Opus. For uploaded files, check the result after uploading. If a file fails to decode, convert a copy to MP3 or WAV."
+    ]
+   },
+   {
+    "heading": "Original WebM recording",
+    "paragraphs": [
+     "The example is an original audio-only WebM recording made from a browser microphone, containing a short reminder about a library book. The reference text shows the spoken words for checking a transcript."
+    ]
+   },
+   {
+    "heading": "WebM troubleshooting and unsupported cases",
+    "paragraphs": [
+     "If the WebM file does not appear in the picker, it may be identified as video. Export the audio separately.",
+     "If the file uploads but fails, convert it to MP3 or WAV and try again.",
+     "A recording that captured silence, or used the wrong microphone, can return “GPT Transcriber did not detect any speech in the uploaded audio.” Record again with the correct input device.",
+     "Screen recordings saved as WebM can be large. Keep each upload under 24 MB by exporting only the audio or splitting the recording."
+    ]
+   }
+  ],
+  "example": {
+   "label": "Reference text for the original audio-only WebM recording",
+   "text": "Reminder: return the library book about coastal birds by Thursday, and renew the other two books online."
+  },
+  "faqs": [
+   {
+    "question": "Can I transcribe a WebM recording?",
+    "answer": "Chrome's transcription picker accepts WebM audio. Upload an audio-only WebM file up to 24 MB on chatgpt.com."
+   },
+   {
+    "question": "Can I upload a WebM video?",
+    "answer": "The upload is intended for audio. Export the audio track from a video as a supported audio file and upload that."
+   },
+   {
+    "question": "Which codec is used in WebM audio?",
+    "answer": "WebM audio often uses Opus, and some files use Vorbis. If the browser cannot decode a file, convert a copy to MP3 or WAV."
+   }
+  ],
+  "links": [
+   {
+    "href": "/speech-to-text-chrome-extension",
+    "label": "Speech to text Chrome extension"
+   },
+   {
+    "href": "/transcribe-audio-chrome",
+    "label": "Transcribe audio in Chrome"
+   },
+   {
+    "href": "/install",
+    "label": "Install GPT Reader & Transcriber"
+   },
+   {
+    "href": "/help/microphone-permission",
+    "label": "Allow microphone access"
+   }
+  ]
+ }
+]

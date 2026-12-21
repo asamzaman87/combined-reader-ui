@@ -1,0 +1,398 @@
+[
+  {
+    "slug": "american",
+    "title": "American Accent Generator for US Dates and Abbreviations | AI Readers",
+    "description": "Type a US address, date and abbreviations, then compare American English neural voices with a UK reference reading.",
+    "h1": "American accent generator for dates, addresses and abbreviations",
+    "intro": "Audition American English on text you type. This listening test uses a delivery notice with a US-style numeric date, a street address, a ZIP code and everyday abbreviations, so you can hear how each voice expands them. Play the same words with at least two US English Microsoft neural voices, then play them with a UK English voice as a reference. Keep the playback speed and volume the same for every reading.",
+    "script": "Your package is scheduled for delivery on 03/07/2026 between 9:00 a.m. and 1:00 p.m. The address is 1845 S. Harbor Blvd., Apt. 12C, San Diego, CA 92101. The driver will call from 555-0148 if the gate code, 27B, does not work. Please reply to Ms. Ortega before 4:30 p.m. PT.",
+    "alternateScript": "Your package is scheduled for delivery on 07/03/2026 between 9.00 am and 1.00 pm. The address is Flat 12C, 1845 Harbour Road, San Diego, CA 92101. Ring 555-0148 if the gate code, 27B, does not work. Please reply to Ms Ortega before 4.30 pm.",
+    "listenFor": [
+      "Whether 03/07/2026 is spoken as March 7 or July 3, and whether the voice names the month or reads the digits.",
+      "How S., Blvd., Apt., CA, a.m., p.m. and PT are expanded or spelled.",
+      "How the ZIP code 92101 and the phone number 555-0148 are grouped.",
+      "Vowel and consonant differences between the US voices and the UK reference on words such as Harbor, scheduled and address."
+    ],
+    "reproduce": [
+      "Paste the delivery notice into the text box and leave the punctuation unchanged.",
+      "Choose a US English Microsoft neural voice, such as Ava, Andrew or Emma, and generate the audio at the normal playback speed.",
+      "Generate the same notice with a second US English voice. Keep the volume at the same level and compare the date and abbreviations.",
+      "Choose a UK English voice, such as Sonia, and generate the notice again as the reference.",
+      "Paste the alternate script and replay it with the US voices and the UK voice. Note which reading matches the date order you intended.",
+      "If a date is ambiguous, rewrite it as “March 7, 2026” and generate it once more to confirm the spoken date."
+    ],
+    "faqs": [
+      {
+        "question": "Why does an American voice read 03/07/2026 differently from what I expected?",
+        "answer": "A numeric date can be interpreted as month first or day first. Listen to the spoken month, then replace the digits with “March 7, 2026” if you need that date to be unambiguous."
+      },
+      {
+        "question": "Which voices should I compare on this page?",
+        "answer": "Use two US English voices for the American comparison, such as Ava and Andrew or Emma, and add Sonia as a UK English reference. Use the same text, speed and volume so the differences come from the voices."
+      }
+    ]
+  },
+  {
+    "slug": "announcer",
+    "title": "Announcer Voice Generator for Sports and Event Intros | AI Readers",
+    "description": "Hear sports and event introductions read aloud, and check whether the start time, score and venue stay clear.",
+    "h1": "Announcer voice generator for sports and event introductions",
+    "intro": "Try an announcer-style reading on a sports introduction and a community event introduction. The useful test is whether listeners can catch the time, the score, the names and the venue on the first hearing. Where a newscast speaking style is available for a Microsoft neural voice, compare that style with the neutral reading of the same voice. Punctuation and line breaks shape the pauses in the script.",
+    "script": "Good evening, and welcome to Riverside Arena! Tonight, the Harbor City Comets face the Lakeview Falcons. Tip-off is at 7:30 p.m. The Comets lead the season series, 3 to 2. Please welcome number 14, Mara Ellison, and number 8, Theo Brandt!",
+    "alternateScript": "The North Quay Lantern Festival opens this Saturday, April 18, at 6:15 p.m. Please enter through the East Gate on Foundry Lane. The opening concert begins at 6:45 p.m. on the Riverside Stage, beside the old clock tower. Food stalls close at 10:00 p.m.",
+    "listenFor": [
+      "Whether 7:30 p.m., 6:15 p.m., 6:45 p.m. and 10:00 p.m. are easy to understand.",
+      "Whether the venue names Riverside Arena, East Gate, Foundry Lane and Riverside Stage remain distinct.",
+      "How the score “3 to 2” and the jersey numbers 14 and 8 are spoken.",
+      "Where the voice places emphasis on names, and whether pauses separate each announcement detail."
+    ],
+    "reproduce": [
+      "Paste the sports introduction into the text box.",
+      "Generate it with Jenny using the newscast speaking style if that style is offered in the voice options.",
+      "Generate the same sports introduction with Jenny’s neutral reading, or with another US English voice such as Aria, at the same playback speed and volume.",
+      "Listen for the time, the score and the player names, and note any detail you would need to replay.",
+      "Replace the text with the event introduction and repeat both readings to check the times and venue.",
+      "If a detail runs together, add a comma or start a new sentence before that detail, then generate the audio again."
+    ],
+    "faqs": [
+      {
+        "question": "Can I make one word louder for an announcer reading?",
+        "answer": "Use the speaking styles offered for the selected voice, and shape emphasis with punctuation, short sentences and line breaks. Compare a newscast-style reading with a neutral reading of the same introduction to hear the difference."
+      },
+      {
+        "question": "How can I check that the venue is intelligible?",
+        "answer": "Play the event introduction once without looking at the text and write down the time and venue you heard. Compare your notes with the script, then replay any phrase that was unclear."
+      }
+    ]
+  },
+  {
+    "slug": "australian",
+    "title": "Australian Accent Generator for Place Names | AI Readers",
+    "description": "Generate Australian English readings of place names and compare them with a general English voice on the same text.",
+    "h1": "Australian accent generator tested on Australian place names",
+    "intro": "Hear how Australian English Microsoft neural voices pronounce place names from a short coastal trip. Generate the passage with the Australian English voices Natasha and William. Then generate the identical passage with a US English or UK English voice as a general English comparison. Matching the text, speed and volume makes the pronunciation of each place name easier to compare.",
+    "script": "From Melbourne we drove west to Geelong, then followed the Great Ocean Road toward Warrnambool. On Sunday we flew north to Cairns, with a stop in Brisbane. Our guide, Lachlan, suggested a walk through Woolloomooloo before the evening ferry. The next morning, a coach leaves for Wagga Wagga at 6:40.",
+    "alternateScript": "The community notice board lists three weekend markets: Ballarat on Saturday from 8 a.m., Launceston on Saturday from 9 a.m., and Toowoomba on Sunday from 7:30 a.m. Please collect your stall permit from the office on Macquarie Street before Friday.",
+    "listenFor": [
+      "The vowels and stress in Melbourne, Geelong, Cairns and Brisbane.",
+      "How Woolloomooloo, Wagga Wagga, Launceston and Toowoomba are divided into syllables.",
+      "Whether Natasha and William pronounce the same place name in a similar way.",
+      "Differences between the Australian English readings and the general English reference on the same names."
+    ],
+    "reproduce": [
+      "Paste the coastal trip passage into the text box.",
+      "Select the Australian English voice Natasha, with locale en-AU, and generate the audio.",
+      "Select the Australian English voice William, with locale en-AU, and generate the same passage.",
+      "Select a US English voice such as Ava, or the UK English voice Sonia, and generate the passage as the general English comparison.",
+      "Keep playback speed at 1x and match the volume before comparing the place names.",
+      "Repeat the comparison with the market notice to hear Ballarat, Launceston, Toowoomba and Macquarie Street."
+    ],
+    "faqs": [
+      {
+        "question": "Which voices produce Australian English on this page?",
+        "answer": "Use Natasha and William, the Australian English voices with the en-AU locale. A recording from another product is a separate sample, so generate the typed passage with these Australian English voices for this comparison."
+      },
+      {
+        "question": "What if a place name sounds unfamiliar?",
+        "answer": "Replay that name with both Australian English voices. If you want a different pronunciation, try a phonetic spelling in a separate copy of the text and compare it with the original spelling."
+      }
+    ]
+  },
+  {
+    "slug": "british",
+    "title": "British Accent Generator: Compare Two UK Voices | AI Readers",
+    "description": "Compare at least two UK English voices on regional vocabulary, numbers, postcodes and British place names.",
+    "h1": "British accent generator: compare UK voices on vocabulary and places",
+    "intro": "Use one British travel note to compare at least two UK English Microsoft neural voices. The note includes regional vocabulary, a price, a time, a postcode and place names whose spelling differs from their usual pronunciation. Sonia, Ryan, Abbi and Ada are UK English choices you can audition on the same script. Keep the speed and volume matched.",
+    "script": "Take the lift to the ground floor and join the queue by the ticket office. The return fare to Leicester is £18.40, and the 14:05 train calls at Loughborough. From the station, walk along the pavement toward Gloucester Street. On Thursday we continue to Alnwick, where the postcode for the guesthouse is NE66 1NQ. Bring a torch for the fortnight’s evening walks.",
+    "alternateScript": "The village fete in Worcestershire begins at half past two. Park near the chemist on the high street, then follow the signs past the roundabout. Tea and biscuits cost £2.50. Please ring the organiser on 01684 555 019 before noon if you are bringing a stall.",
+    "listenFor": [
+      "Pronunciation of Leicester, Loughborough, Gloucester, Alnwick and Worcestershire.",
+      "How £18.40, £2.50, 14:05 and “half past two” are read.",
+      "How the postcode NE66 1NQ and the phone number are grouped.",
+      "Delivery of British vocabulary such as lift, queue, pavement, torch, fortnight and chemist across the UK voices."
+    ],
+    "reproduce": [
+      "Paste the travel note into the text box.",
+      "Generate it with the UK English voice Sonia.",
+      "Generate the same note with a second UK English voice, such as Ryan, Abbi or Ada.",
+      "Use the same playback speed and volume for both readings.",
+      "Compare the place names, the price, the time and the postcode.",
+      "Load the village fete notice and repeat the comparison with both UK voices to check Worcestershire and the phone number."
+    ],
+    "faqs": [
+      {
+        "question": "Do all UK English voices pronounce Leicester the same way?",
+        "answer": "Listen to each UK voice on the same sentence before deciding. Generate Leicester, Loughborough and Gloucester with at least two UK English voices and compare the syllables you hear."
+      },
+      {
+        "question": "Can I compare a British voice with an American voice here?",
+        "answer": "Yes. After comparing two UK English voices, generate the same travel note with a US English voice such as Andrew. Keep the text unchanged so vocabulary and pronunciation can be compared directly."
+      }
+    ]
+  },
+  {
+    "slug": "calm",
+    "title": "Calm Voice Generator for Breathing Scripts and Bedtime Text | AI Readers",
+    "description": "Listen to a guided breathing script and a bedtime excerpt, with punctuation for pauses and adjustable playback pace.",
+    "h1": "Calm voice generator for breathing cues and a bedtime excerpt",
+    "intro": "Audition a steady, unhurried reading of text written for quiet listening. The first script is a short breathing sequence with written pause cues. The second is an original bedtime excerpt. Compare voices such as Davis, which Microsoft describes as soothing and smooth, with another voice on the same words. Use punctuation and line breaks for pauses, and use the playback speed control to change the pace.",
+    "script": "Sit comfortably, and let your shoulders rest.\n\nBreathe in slowly through your nose... one, two, three, four.\n\nPause here for a moment.\n\nBreathe out gently... one, two, three, four, five, six.\n\nLet the next breath arrive at its own pace.\n\nBreathe in... and breathe out.\n\nWhen you are ready, open your eyes and notice the room around you.",
+    "alternateScript": "The lamp beside the window was turned down low. Outside, rain tapped softly on the garden shed, and the little boat tied to the dock rocked against its rope. Mira pulled the quilt up to her chin. Somewhere downstairs, a clock counted the hour, slowly, one chime after another. She closed the book, placed it on the table, and listened to the rain until the house grew quiet.",
+    "listenFor": [
+      "Whether the ellipses, commas and blank lines create pauses between the breathing cues.",
+      "Whether the counting from one to six stays even and easy to follow.",
+      "How gently sentence endings fall in the bedtime excerpt.",
+      "How the reading changes when you lower the playback speed, and whether the words remain clear."
+    ],
+    "reproduce": [
+      "Paste the breathing script into the text box and keep its line breaks.",
+      "Choose Davis and generate the audio at the normal playback speed.",
+      "Generate the same script with another voice, such as Aria or Cora, at the same speed and volume.",
+      "Change the playback speed to 0.75x and listen again to compare the pace.",
+      "Replace the text with the bedtime excerpt and compare the same voices.",
+      "If a pause feels too short, add another line break or an ellipsis at that point and generate the audio again."
+    ],
+    "faqs": [
+      {
+        "question": "How do I add longer pauses to the breathing script?",
+        "answer": "Put each cue on its own line, separate sections with a blank line, and use ellipses where you want a brief pause. Generate the audio again and listen to check the spacing."
+      },
+      {
+        "question": "Can I slow down a calm reading?",
+        "answer": "Yes. Use the playback speed control and try 0.75x on the same generated reading. Compare it with 1x to choose the pace that suits the script."
+      }
+    ]
+  },
+  {
+    "slug": "character",
+    "title": "Character Voice Generator for Two-Role Scenes | AI Readers",
+    "description": "Give two original characters separate voices, audition each role, and send the scene to the two-voice dialogue tool.",
+    "h1": "Character voice generator for a two-character scene",
+    "intro": "Create distinct readings for two original characters. Pip is a hurried clockmaker’s apprentice, and Ondo is a patient lighthouse keeper. Audition a voice for each role on that character’s lines, then open the multi-speaker dialogue tool and assign the chosen voice to each speaker. The characters are fictional and written for this scene.",
+    "script": "Pip: “Ondo! The harbor clock stopped at ten past four, and the morning boats are waiting for the bell!”\n\nOndo: “Then we have time to look at it properly, Pip. Bring me the small brass key.”\n\nPip: “The small one? I brought three keys, a spool of wire and half a sandwich.”\n\nOndo: “Keep the sandwich. Hand me the key with the square end, and we will start with the spring.”",
+    "alternateScript": "Pip: “Is the lamp lit yet? The fog is rolling in from the point.”\n\nOndo: “It is lit. Count the flashes with me: one... two... three. Then a pause.”\n\nPip: “Three flashes and a pause. I can remember that.”\n\nOndo: “Good. Write it in the log, and note the time beside it.”",
+    "listenFor": [
+      "Whether Pip’s quick questions sound different from Ondo’s measured replies.",
+      "Whether each character’s name is pronounced consistently throughout the scene.",
+      "Whether the change of speaker is easy to recognize when the lines play in order.",
+      "How question marks and the ellipsis in Ondo’s counting affect intonation and pauses."
+    ],
+    "reproduce": [
+      "Copy only Pip’s lines into the text box and audition them with a voice such as Emma or Guy.",
+      "Copy only Ondo’s lines and audition them with a different voice, such as Davis or Christopher.",
+      "Choose one voice for Pip and a contrasting voice for Ondo.",
+      "Open the two-voice dialogue tool at /voice-dialogue.",
+      "Enter the four lines in the order of the scene, without the name labels. Set the speaker for each Pip line to Speaker A and each Ondo line to Speaker B, then assign the chosen voice to each speaker.",
+      "Play the dialogue from the first line, check the order, and repeat with the alternate scene."
+    ],
+    "faqs": [
+      {
+        "question": "Can each character have a different voice?",
+        "answer": "Yes. In the two-voice dialogue tool, assign one Microsoft neural voice to Speaker A and another to Speaker B. The lines play from top to bottom in the order you enter them."
+      },
+      {
+        "question": "Should I include the character names before each line?",
+        "answer": "Remove the names “Pip:” and “Ondo:” before playback if you want only the spoken dialogue. The speaker assignment identifies each role, so the labels do not need to be read aloud."
+      }
+    ]
+  },
+  {
+    "slug": "deep",
+    "title": "Deep Voice Generator for Trailers and Directions | AI Readers",
+    "description": "Compare naturally low Microsoft neural voices at matched loudness on a trailer line and ordinary directions.",
+    "h1": "Deep voice generator: compare low voices on a trailer and directions",
+    "intro": "Audition voices with a naturally low register on two kinds of text: a dramatic trailer and a set of ordinary directions. Christopher is described by Microsoft as deep and warm, and Adam Multilingual is described as warm, engaging and deep. Compare them at the same playback speed and at matched loudness. Judge depth from the voice itself, with the speed held constant.",
+    "script": "Beyond the northern ridge, the last signal tower has gone dark. One engineer has seven days to cross the frozen valley. One message must reach the city before the thaw. This winter, the road home runs through the storm.",
+    "alternateScript": "Leave the library by the side door and turn left onto Mill Street. At the second traffic light, turn right. The community center is the brick building beside the pharmacy. Visitor parking is behind the building, and the front desk is open until 5 p.m.",
+    "listenFor": [
+      "How low each voice sounds on the opening words of the trailer.",
+      "Whether the low register stays clear on “frozen valley,” “signal tower” and “thaw.”",
+      "Whether the directions remain easy to follow, including “second traffic light” and “5 p.m.”",
+      "Whether a difference in loudness or playback speed is influencing your impression of depth."
+    ],
+    "reproduce": [
+      "Paste the trailer script into the text box.",
+      "Generate it with Christopher at a playback speed of 1x.",
+      "Generate it with Adam Multilingual at the same playback speed.",
+      "Set the playback volume so the two readings sound similarly loud, then compare their register.",
+      "Replace the trailer with the directions and repeat the comparison at 1x.",
+      "If a low-pitch version of a clip is offered, check its label and treat it as processed audio when comparing it with the original voice."
+    ],
+    "faqs": [
+      {
+        "question": "Does slowing a voice down make it deeper?",
+        "answer": "Slowing playback changes the pace and can change how a voice is perceived. For a fair comparison of depth, keep both voices at 1x and match their loudness."
+      },
+      {
+        "question": "Why test deep voices on ordinary directions?",
+        "answer": "Directions show whether a low voice stays intelligible on street names, turns and times. A voice that suits a trailer can be checked on practical wording with the second script."
+      }
+    ]
+  },
+  {
+    "slug": "female",
+    "title": "Female Text to Speech: Compare Voices on Long Text | AI Readers",
+    "description": "Compare several female Microsoft neural voices on a long paragraph and a brief announcement using the same text.",
+    "h1": "Female text to speech voices for long paragraphs and announcements",
+    "intro": "Compare female Microsoft neural voices over a longer passage, where consistency, pacing and listening comfort become easier to judge. Ava, Emma, Aria and Jenny are US English options, and Sonia is a UK English option. Listen to the full paragraph with each voice, then use the short announcement to hear how the same voices handle a compact notice with a time and a room number.",
+    "script": "The community garden on Alder Street began as an empty lot beside the bus depot. In the first spring, neighbors cleared broken paving stones and carried soil in borrowed buckets. By June, rows of beans climbed along the fence, and a group of students had built three raised beds from old scaffolding boards. Every Saturday morning, volunteers meet at the gate to water the beds, repair the paths and divide the harvest. Some of the vegetables go home with the volunteers. The rest are packed into crates for the food pantry two streets away. This year, the garden committee plans to add a rain barrel, a shaded bench and a small shed for tools. New volunteers are welcome, and no gardening experience is required. Gloves and tools are available at the shed beside the entrance.",
+    "alternateScript": "Reminder: the garden committee meets today at 5:30 p.m. in Room 204 of the Alder Street library. Please bring your volunteer list.",
+    "listenFor": [
+      "Whether the pacing stays comfortable from the first sentence to the last sentence of the paragraph.",
+      "How each voice handles commas and the ends of longer sentences.",
+      "Clarity of names and details such as Alder Street, June and three raised beds.",
+      "How the brief announcement delivers 5:30 p.m. and Room 204 compared with the longer reading."
+    ],
+    "reproduce": [
+      "Paste the long garden paragraph into the text box.",
+      "Generate it with Ava, then with Emma, at the same playback speed and volume.",
+      "Generate it with Aria or Jenny for another comparison, and with Sonia if you want to hear a UK English voice.",
+      "Listen to each version through to the end and note where the pacing or pronunciation differs.",
+      "Replace the paragraph with the brief announcement and generate it with the same voices.",
+      "Choose the voice that stays clear on both the long paragraph and the announcement."
+    ],
+    "faqs": [
+      {
+        "question": "Why compare female voices on a long paragraph?",
+        "answer": "A long paragraph reveals pacing across several sentences, repeated phrasing and how comfortable the voice is for extended listening. A short sample alone may miss those differences."
+      },
+      {
+        "question": "Can I use my own long text?",
+        "answer": "Yes. Replace the example with your paragraph, keep it within the text limit shown by the generator, and generate it with each voice you want to compare at the same speed."
+      }
+    ]
+  },
+  {
+    "slug": "indian-english",
+    "title": "Indian English Text to Speech for Addresses and Rupees | AI Readers",
+    "description": "Hear English (India) neural voices read an Indian address, place names and rupee amounts in English text.",
+    "h1": "Indian English text to speech for local addresses and currency",
+    "intro": "Test English (India) Microsoft neural voices on an English delivery message containing an Indian address, local place names and amounts in rupees. Generate the message with Neerja and Prabhat, the en-IN voices. The text stays in English throughout. For text written in Hindi, use the separate Hindi language page.",
+    "script": "Please deliver the parcel to Flat 3B, Shanti Residency, 27 Lake View Road, Koramangala, Bengaluru, Karnataka 560034. Ask for Ananya Krishnan at the reception desk near Indiranagar Metro Station if the gate is closed. The invoice total is ₹2,450, including ₹150 for delivery. A balance of ₹1,25,000 is listed for the annual maintenance contract. Call 080 5550 0142 between 10 a.m. and 6 p.m.",
+    "alternateScript": "Our office has moved to the second floor of Prestige Arcade on MG Road, near Church Street. Visitors travelling from Hyderabad, Pune or Thiruvananthapuram can take a cab from the railway station. The registration fee is ₹750 per person, payable at the front desk.",
+    "listenFor": [
+      "Pronunciation of Koramangala, Bengaluru, Karnataka, Indiranagar and Ananya Krishnan.",
+      "How ₹2,450, ₹150 and ₹1,25,000 are spoken, including whether the currency is named as rupees.",
+      "How the Indian digit grouping in ₹1,25,000 is read.",
+      "How the PIN code 560034, Flat 3B and the phone number 080 5550 0142 are grouped."
+    ],
+    "reproduce": [
+      "Paste the English delivery message into the text box.",
+      "Select Neerja, the English (India) voice with locale en-IN, and generate the audio.",
+      "Select Prabhat, the English (India) voice with locale en-IN, and generate the same message.",
+      "Keep the speed and volume the same and compare the place names and rupee amounts.",
+      "Repeat with the office notice to hear Hyderabad, Pune, Thiruvananthapuram and ₹750.",
+      "If an amount is read unexpectedly, rewrite it in words, such as “one lakh twenty-five thousand rupees,” and generate that version."
+    ],
+    "faqs": [
+      {
+        "question": "Is Indian English text to speech the same as Hindi text to speech?",
+        "answer": "Indian English voices read English text with an English (India) locale, en-IN. Hindi uses its own language voices and script. Use the Hindi language page when the text itself is in Hindi."
+      },
+      {
+        "question": "How can I make ₹1,25,000 easier to understand?",
+        "answer": "Listen to how Neerja and Prabhat read the amount. If needed, write it as “one lakh twenty-five thousand rupees” or “125,000 rupees” and compare the new reading with the original."
+      }
+    ]
+  },
+  {
+    "slug": "male",
+    "title": "Male Text to Speech: Neutral and Expressive Readings | AI Readers",
+    "description": "Compare male Microsoft neural voices in neutral and expressive readings at matched speed and volume.",
+    "h1": "Male text to speech: compare neutral and expressive readings",
+    "intro": "Compare male Microsoft neural voices across a neutral reading and a more expressive reading. Andrew, Christopher, Davis and Guy offer different registers for this test. The celebration message uses exclamation marks and enthusiastic wording to invite a livelier delivery. Andrew also offers an empathetic speaking style that you can compare with his standard reading. Keep the playback speed and volume matched so you can compare the delivery of the words.",
+    "script": "The workshop begins at 10 a.m. in the east studio. Participants should collect a name badge at the front desk and bring a notebook. The first session covers planning a short audio project. A break is scheduled for 11:15 a.m.",
+    "alternateScript": "We did it! The finished recording is ready, and the whole team stayed to hear the final mix. Thank you to everyone who rehearsed, edited and checked every line. Join us in the east studio at 4 p.m. to celebrate!",
+    "listenFor": [
+      "The register of each male voice on the neutral workshop notice.",
+      "How much the pitch and emphasis vary in the expressive celebration message.",
+      "Whether Andrew’s empathetic speaking style changes the delivery compared with his standard reading.",
+      "Clarity of 10 a.m., 11:15 a.m. and 4 p.m. at the matched speed."
+    ],
+    "reproduce": [
+      "Paste the neutral workshop notice into the text box.",
+      "Generate it with Andrew, Christopher and Davis, using a playback speed of 1x and the same volume.",
+      "Replace the text with the celebration message and generate it with the same voices and settings.",
+      "Generate the celebration message with Andrew using the empathetic style, then generate it again with Andrew’s standard reading.",
+      "Compare the neutral and expressive readings without changing speed or volume.",
+      "Choose the voice and style that fit the purpose of your text."
+    ],
+    "faqs": [
+      {
+        "question": "Which male voices can I compare?",
+        "answer": "Try Andrew, Christopher, Davis and Guy on the same script. Use identical speed and volume settings for each reading so differences in register and expression are easier to hear."
+      },
+      {
+        "question": "How do I hear an expressive reading?",
+        "answer": "Use the celebration message, which contains exclamation marks and enthusiastic wording. Generate it with Andrew’s empathetic style and compare that reading with Andrew’s standard reading of the same message, at the same speed and volume."
+      }
+    ]
+  },
+  {
+    "slug": "narrator",
+    "title": "Narrator Voice Generator for Fiction and Explanations | AI Readers",
+    "description": "Compare narration voices on a fiction paragraph and an explanation, and check pace and pauses for longer listening.",
+    "h1": "Narrator voice generator for fiction and explanatory text",
+    "intro": "A narrator can sound different on a story and on an explanation. Use the fiction paragraph and the explanatory paragraph below for an A/B comparison with two narration voices. Adam Multilingual is tagged by Microsoft for narration and audiobooks, and Aria offers a narration-professional speaking style. Listen for pace, pauses at paragraph and sentence boundaries, and comfort over a longer session. You can replace either paragraph with your own text.",
+    "script": "Jonas reached the orchard just before sunrise. Frost silvered the grass between the apple trees, and the gate leaned open as though someone had passed through moments earlier. He set down his basket and listened. Far off, beyond the stone wall, a cart wheel creaked along the lane. Jonas waited, counting his breaths, until a small figure in a red scarf appeared at the far end of the rows and raised one hand in greeting.",
+    "alternateScript": "A compass needle aligns with Earth’s magnetic field. The needle is a small magnet that can rotate freely on a pivot. Its north-seeking end points toward magnetic north, which is close to, but separate from, the geographic North Pole. For that reason, map users adjust a compass reading by the local magnetic declination. Metal objects and electrical currents nearby can also deflect the needle, so a reading is most reliable away from those sources.",
+    "listenFor": [
+      "Pace and pauses in the fiction paragraph, especially around “He set down his basket and listened.”",
+      "Whether the explanation keeps technical phrases such as “magnetic declination” and “geographic North Pole” clear.",
+      "How each voice separates sentences and changes tone between storytelling and explanation.",
+      "Whether the voice remains comfortable to follow across both paragraphs played one after another."
+    ],
+    "reproduce": [
+      "Paste the fiction paragraph into the text box.",
+      "Generate it with Adam Multilingual at 1x.",
+      "Generate it with Aria using the narration-professional style if that style is available.",
+      "Replace the fiction with the explanation and generate it with both voices at the same speed and volume.",
+      "Compare pace, pauses and clarity across the four readings.",
+      "Paste a longer passage of your own and listen for several minutes to judge comfort during extended narration. For chapter playback, continue with the text to audiobook tool."
+    ],
+    "faqs": [
+      {
+        "question": "Should fiction and explanations use the same narrator voice?",
+        "answer": "Compare both text types before choosing. A voice that suits the rhythm of the fiction paragraph may handle the explanatory paragraph differently, so listen to each voice on both scripts."
+      },
+      {
+        "question": "Can I narrate my own chapter?",
+        "answer": "Yes. Paste your text into the player and generate it with the voice you selected. For longer reading with chapter navigation, use the text to audiobook page."
+      }
+    ]
+  },
+  {
+    "slug": "scary",
+    "title": "Scary Voice Generator for an Original Spooky Scene | AI Readers",
+    "description": "Create audio for an original spooky scene and compare a neutral reading with whispering or suspenseful voice styles.",
+    "h1": "Scary voice generator for an original suspense scene",
+    "intro": "Turn an original spooky scene into audio and compare how different deliveries change its mood. Start with a neutral reading, then try expressive Microsoft speaking styles where they are available, such as Aria’s whispering or terrified style, or Davis’s whispering style. Punctuation, short sentences and line breaks control the pauses that build suspense.",
+    "script": "The cottage at the end of Wexley Lane had been empty for eleven years.\n\nAt midnight, Nella saw a light in the upstairs window.\n\nShe crossed the wet garden and tried the door. It opened without a sound.\n\nInside, the hallway smelled of dust and cold ashes.\n\nThen, from the room above, came three slow knocks.\n\nNella held her breath.\n\nSomething on the stairs whispered her name.",
+    "alternateScript": "The night clerk checked the guest book again. Room 6 was listed as vacant, yet the key was missing from its hook. At 2:10 a.m., the bell on the front desk rang once. The clerk looked up. The lobby was empty, and the key to Room 6 lay beside the bell, still swinging on its ring.",
+    "listenFor": [
+      "The difference between Aria’s neutral reading and her whispering or terrified style on the same scene.",
+      "Whether pauses at line breaks and after “Nella held her breath.” leave space for suspense.",
+      "How the final sentence, “Something on the stairs whispered her name,” is delivered.",
+      "Whether quiet or whispered speech remains intelligible, including “Wexley Lane,” “eleven years” and “2:10 a.m.”"
+    ],
+    "reproduce": [
+      "Paste the spooky scene into the text box and keep the line breaks.",
+      "Generate it with Aria using the neutral style.",
+      "Generate the same scene with Aria using the whispering style, and again with the terrified style if those styles are available.",
+      "Generate it with Davis using the whispering style for another comparison.",
+      "Match the playback volume, since whispered readings can be quieter, and compare the deliveries.",
+      "Adjust suspense by adding or removing line breaks and ellipses, then repeat with the night clerk scene."
+    ],
+    "faqs": [
+      {
+        "question": "Which voice styles can make a scene sound suspenseful?",
+        "answer": "Compare Aria’s neutral reading with her whispering and terrified styles, and try Davis with the whispering style. Use whichever of these styles the voice options provide, and listen to each on the same scene."
+      },
+      {
+        "question": "How can I add longer pauses to a scary story?",
+        "answer": "Place important sentences on separate lines, and add ellipses before a reveal. Generate the scene again after each edit to hear how the pauses change the pacing."
+      }
+    ]
+  }
+]

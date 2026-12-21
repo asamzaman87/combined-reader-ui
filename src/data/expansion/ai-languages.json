@@ -1,0 +1,1198 @@
+[
+  {
+    "slug": "arabic",
+    "languageName": "Arabic",
+    "nativeName": "العربية",
+    "title": "Arabic Text to Speech: Saudi and Egyptian Voices | AI Readers",
+    "description": "Hear Arabic text to speech with Saudi and Egyptian Microsoft neural voices. Compare directions with and without vowel marks, then choose a reader.",
+    "h1": "Arabic text to speech with Saudi and Egyptian voices",
+    "intro": "Paste Arabic text and listen with Microsoft neural voices for Saudi Arabia and Egypt. The two direction samples below use the same wording: the first is written without short-vowel marks, as most everyday Arabic is, and the second adds those marks so the intended vowels are explicit. Listen to how each voice handles the script, then decide which reader extension to keep for longer listening. This page reads the Arabic you enter. It does not translate text from another language.",
+    "direction": "rtl",
+    "script": "Arabic",
+    "samples": [
+      {
+        "label": "Directions without vowel marks",
+        "text": "اتجه إلى اليمين عند الصيدلية، ثم تابع سيرًا إلى الأمام حتى تصل إلى محطة الحافلات على يسارك. إذا تجاوزت المخبز، فقد ابتعدت عن الطريق.",
+        "englishMeaning": "Turn right at the pharmacy, then keep walking straight ahead until you reach the bus stop on your left. If you pass the bakery, you have gone too far."
+      },
+      {
+        "label": "The same directions with vowel marks",
+        "text": "اِتَّجِهْ إِلَى الْيَمِينِ عِنْدَ الصَّيْدَلِيَّةِ، ثُمَّ تَابِعْ سَيْرًا إِلَى الْأَمَامِ حَتَّى تَصِلَ إِلَى مَحَطَّةِ الْحَافِلَاتِ عَلَى يَسَارِكَ. إِذَا تَجَاوَزْتَ الْمَخْبَزَ، فَقَدِ ابْتَعَدْتَ عَنِ الطَّرِيقِ.",
+        "englishMeaning": "Turn right at the pharmacy, then keep walking straight ahead until you reach the bus stop on your left. If you pass the bakery, you have gone too far."
+      }
+    ],
+    "edgeCase": {
+      "text": "رفع الطالب علم المدرسة بعد أن علم موعد الحفل.",
+      "rewritten": "رَفَعَ الطَّالِبُ عَلَمَ الْمَدْرَسَةِ بَعْدَ أَنْ عَلِمَ مَوْعِدَ الْحَفْلِ.",
+      "explanation": "Without vowel marks, علم can be read as عَلَم (flag) or عَلِمَ (he knew). The sentence uses both meanings. Adding the vowel marks shows which reading belongs to each occurrence: عَلَمَ for the flag and عَلِمَ for “knew”. The rewrite means: “The student raised the school flag after he learned the date of the ceremony.”"
+    },
+    "regionalNote": "The Saudi Arabia candidates are ar-SA-HamedNeural (Hamed, male) and ar-SA-ZariyahNeural (Zariyah, female). The Egypt candidates are ar-EG-SalmaNeural (Salma, female) and ar-EG-ShakirNeural (Shakir, male). Play the same direction passage with one voice from each locale and listen for differences in rhythm and consonants, including how the letter ج is pronounced. A regional voice changes the accent used to read the written text. It does not convert Modern Standard Arabic into Egyptian colloquial Arabic, and it does not translate the passage. Arabic runs from right to left. When Arabic is mixed with Western digits such as 2026 or a time such as 10:30, check that the digits stay in the expected order on screen and are spoken in the order you intend.",
+    "setup": [
+      "Load the directions without vowel marks into the editor and choose a Saudi voice, such as ar-SA-HamedNeural or ar-SA-ZariyahNeural.",
+      "Generate the audio and follow the written text from right to left while you listen.",
+      "Replace the passage with the vowelled version, keep the same voice, and compare whether the added marks change any word you noticed.",
+      "Play both passages again with an Egyptian voice, ar-EG-SalmaNeural or ar-EG-ShakirNeural.",
+      "To keep listening to articles or documents, paste this same Arabic passage into a reader extension from the AI Readers catalog and check whether its voice list offers an Arabic voice before you keep that extension. For a ChatGPT reply in Arabic, use GPT Reader on chatgpt.com."
+    ],
+    "faqs": [
+      {
+        "question": "Will vowel marks make Arabic text to speech more accurate?",
+        "answer": "Vowel marks remove some ambiguity because unvowelled Arabic leaves short vowels unwritten. They are useful for words such as علم, where the vowels decide between “flag” and “knew”. Many ordinary sentences are clear from context without marks, so compare the two direction samples and keep marks only where a word could be read more than one way."
+      },
+      {
+        "question": "Does choosing an Egyptian voice translate the text into Egyptian Arabic?",
+        "answer": "No. An Egyptian voice reads the Arabic text that is in the editor with an Egyptian regional voice. It does not rewrite Modern Standard Arabic as colloquial Egyptian, and this page does not translate English or any other language into Arabic."
+      }
+    ]
+  },
+  {
+    "slug": "bengali",
+    "languageName": "Bengali",
+    "nativeName": "বাংলা",
+    "title": "Bengali Text to Speech: Bangladesh and India Voices | AI Readers",
+    "description": "Compare Bengali text to speech with Bangladesh and India voices. Hear times written in Bengali digits and spelled out in words.",
+    "h1": "Bengali text to speech for digits and spoken times",
+    "intro": "Listen to Bengali text with Microsoft neural voices for Bangladesh and India. Use the two timetable samples to compare a time written with Bengali digits and the same time written out in Bengali words. Play each version with both regional voices before you choose a reader extension for continued listening.",
+    "direction": "ltr",
+    "script": "Bengali",
+    "samples": [
+      {
+        "label": "Time written with Bengali digits",
+        "text": "আজকের আলোচনা সভা সন্ধ্যা ৭:৩০-এ শুরু হবে। অনুগ্রহ করে ৭:২০-এর মধ্যে হলে পৌঁছান। শেষ বাস রাত ৯:১৫-তে ছাড়বে।",
+        "englishMeaning": "Today’s discussion meeting will begin at 7:30 in the evening. Please reach the hall by 7:20. The last bus will leave at 9:15 at night."
+      },
+      {
+        "label": "The same times spelled out in words",
+        "text": "আজকের আলোচনা সভা সন্ধ্যা সাতটা ত্রিশ মিনিটে শুরু হবে। অনুগ্রহ করে সাতটা কুড়ি মিনিটের মধ্যে হলে পৌঁছান। শেষ বাস রাত নয়টা পনেরো মিনিটে ছাড়বে।",
+        "englishMeaning": "Today’s discussion meeting will begin at seven thirty in the evening. Please reach the hall by seven twenty. The last bus will leave at nine fifteen at night."
+      }
+    ],
+    "edgeCase": {
+      "text": "ট্রেনটি ১২:০৫-এ ছাড়বে।",
+      "rewritten": "ট্রেনটি বারোটা পাঁচ মিনিটে ছাড়বে।",
+      "explanation": "The digits ১২:০৫ can be read digit by digit or as a clock time, and the leading zero before ৫ makes the spoken form less predictable. Writing বারোটা পাঁচ মিনিটে states the intended reading, “at five past twelve”. Listen to both versions to check which one matches the time you mean."
+    },
+    "regionalNote": "The Bangladesh candidates are bn-BD-NabanitaNeural (Nabanita, female) and bn-BD-PradeepNeural (Pradeep, male). The India candidates are bn-IN-BashkarNeural (Bashkar, male) and bn-IN-TanishaaNeural (Tanishaa, female). Bengali is spoken in Bangladesh and in West Bengal and other parts of India, and vocabulary and pronunciation can differ between those regions. Use the same timetable text with a Bangladesh voice and an India voice so the comparison depends on the voice rather than on different wording. Bengali digits ০, ১, ২, ৩, ৪, ৫, ৬, ৭, ৮ and ৯ correspond to 0 through 9.",
+    "setup": [
+      "Put the sample with Bengali digits in the editor and select bn-BD-NabanitaNeural or bn-BD-PradeepNeural.",
+      "Listen to ৭:৩০, ৭:২০ and ৯:১৫ and note how each time is spoken.",
+      "Switch to the spelled-out sample and listen with the same voice.",
+      "Repeat both samples with bn-IN-BashkarNeural or bn-IN-TanishaaNeural and compare the regional readings.",
+      "If you want to continue with documents or web pages, test this Bengali passage in a reader extension from the AI Readers catalog and confirm that a Bengali voice is listed there. To hear a Bengali ChatGPT answer, use GPT Reader on chatgpt.com."
+    ],
+    "faqs": [
+      {
+        "question": "Should I write Bengali times with digits or words?",
+        "answer": "Both are normal in writing. Digits such as ৭:৩০ are compact, while সাতটা ত্রিশ মিনিটে spells out the spoken form. If a time with digits sounds different from what you expect, replace it with the word form and listen again."
+      },
+      {
+        "question": "Can I compare Bangladeshi and Indian Bengali on this page?",
+        "answer": "Yes. Choose a bn-BD voice and a bn-IN voice and play the same sample with each. Keep the text unchanged so you can hear the regional voice difference directly."
+      }
+    ]
+  },
+  {
+    "slug": "cantonese",
+    "languageName": "Cantonese",
+    "nativeName": "廣東話",
+    "title": "Cantonese Text to Speech: Hong Kong Voices and Prices | AI Readers",
+    "description": "Listen to natural written Cantonese with Hong Kong Microsoft neural voices, including a price, and see why a Mandarin voice reads it differently.",
+    "h1": "Cantonese text to speech with Hong Kong voices",
+    "intro": "Hear written Cantonese read by Microsoft neural voices for Hong Kong. The samples use everyday Cantonese wording, including particles such as 嘅 and 唔, and a food order with prices in 蚊. Use the Hong Kong voices for this text. A Mandarin voice reads the same characters with Mandarin pronunciations, which is a different spoken language.",
+    "direction": "ltr",
+    "script": "Traditional Chinese characters, written Cantonese",
+    "samples": [
+      {
+        "label": "Ordering food with a price",
+        "text": "唔該，我想要一碗雲吞麵同一杯凍檸茶。雲吞麵四十八蚊，凍檸茶十二蚊，加埋係六十蚊，啱唔啱？",
+        "englishMeaning": "Excuse me, I’d like a bowl of wonton noodles and a glass of iced lemon tea. The wonton noodles are 48 dollars and the iced lemon tea is 12 dollars, so together that’s 60 dollars, right?"
+      },
+      {
+        "label": "Asking about payment",
+        "text": "請問你哋收唔收八達通？如果唔收，我可以用現金畀錢。麻煩你幫我打包呢份燒賣，唔該晒。",
+        "englishMeaning": "Do you accept Octopus? If not, I can pay in cash. Please pack this portion of siu mai to take away. Thank you."
+      }
+    ],
+    "edgeCase": {
+      "text": "呢碟叉燒飯要五十二蚊。",
+      "rewritten": "呢碟叉燒飯要五十二蚊港幣。",
+      "explanation": "In Hong Kong Cantonese, 蚊 is the everyday word for dollars and is pronounced man1. A Mandarin reading of the same character is wén, which refers to a mosquito or a pattern, so the price would sound wrong. Adding 港幣 makes the currency explicit as Hong Kong dollars, which helps a listener understand the amount. For Cantonese pronunciation, keep a Hong Kong Cantonese voice selected."
+    },
+    "regionalNote": "The Cantonese candidates are zh-HK-HiuGaaiNeural (HiuGaai, female) and zh-HK-HiuMaanNeural (HiuMaan, female), both listed for Chinese (Cantonese, Traditional). Mandarin voices, including the zh-CN and zh-TW voices on the Mandarin Chinese page, pronounce Chinese characters in Mandarin. Written Cantonese also uses characters and grammar that differ from standard written Chinese, such as 唔 for “not”, 嘅 as a possessive particle, 佢 for “he” or “she”, and 喺 for “at”. Hearing those words with Mandarin readings changes the spoken result even when the characters are displayed correctly.",
+    "setup": [
+      "Load the food-order sample and choose zh-HK-HiuGaaiNeural or zh-HK-HiuMaanNeural.",
+      "Listen for the Cantonese particles 唔, 嘅 and 哋, and for the price 四十八蚊.",
+      "Play the payment sample with the other Hong Kong voice and compare the two voices.",
+      "If you want to hear the contrast, play the same text once with a Mandarin voice from the Mandarin Chinese page, then return to a Hong Kong voice for Cantonese.",
+      "Before keeping a reader extension for Cantonese pages or documents, paste this passage into it and check that its voice menu includes a Cantonese voice. For Cantonese in a ChatGPT conversation, use GPT Reader on chatgpt.com and listen to whether the reply is read in Cantonese."
+    ],
+    "faqs": [
+      {
+        "question": "Why does a Mandarin voice sound wrong for written Cantonese?",
+        "answer": "Mandarin and Cantonese assign different pronunciations to many of the same characters. For example, 蚊 is man1 in Cantonese when it means dollars, and wén in Mandarin. A Mandarin preset therefore reads Cantonese text in Mandarin. Select zh-HK-HiuGaaiNeural or zh-HK-HiuMaanNeural for Cantonese."
+      },
+      {
+        "question": "What does 蚊 mean in a Cantonese price?",
+        "answer": "In Hong Kong speech, 蚊 is a colloquial word for a dollar. 四十八蚊 means 48 dollars. The rewritten example adds 港幣 to identify Hong Kong dollars explicitly."
+      }
+    ]
+  },
+  {
+    "slug": "chinese",
+    "languageName": "Mandarin Chinese",
+    "nativeName": "普通话",
+    "title": "Mandarin Chinese Text to Speech: Dates and Two Scripts | AI Readers",
+    "description": "Try Mandarin text to speech in simplified and traditional characters. Hear a date and a character with more than one reading, using Mainland and Taiwan voices.",
+    "h1": "Mandarin Chinese text to speech in simplified and traditional script",
+    "intro": "Listen to Mandarin Chinese with Microsoft neural voices for Mainland China and Taiwan. The samples include a date and the character 行, whose pronunciation depends on context. One sample uses simplified characters and the other uses traditional characters. Mandarin and Cantonese are different spoken languages, so use the Cantonese page when you want Hong Kong Cantonese.",
+    "direction": "ltr",
+    "script": "Simplified Chinese and Traditional Chinese",
+    "samples": [
+      {
+        "label": "Simplified characters: date and 行 in context",
+        "text": "会议定在2026年12月20日上午九点。请先去银行取一份表格，再步行到会议中心。如果你觉得这个安排行，请回复确认。",
+        "englishMeaning": "The meeting is set for 9 a.m. on December 20, 2026. Please go to the bank first to collect a form, then walk to the conference center. If you think this arrangement is fine, please reply to confirm."
+      },
+      {
+        "label": "Traditional characters: date and 行 in context",
+        "text": "會議定在2026年12月20日上午九點。請先去銀行取一份表格，再步行到會議中心。如果你覺得這個安排行，請回覆確認。",
+        "englishMeaning": "The meeting is set for 9 a.m. on December 20, 2026. Please go to the bank first to collect a form, then walk to the conference center. If you think this arrangement is fine, please reply to confirm."
+      }
+    ],
+    "edgeCase": {
+      "text": "他在银行工作，每天步行上班，大家都说他很行。",
+      "rewritten": "他在银行（yínháng）工作，每天步行（bùxíng）上班，大家都说他很行（xíng）。",
+      "explanation": "The character 行 has more than one Mandarin reading. In 银行, “bank”, it is read háng. In 步行, “walk”, and in 很行, “very capable”, it is read xíng. The pinyin in the rewrite shows the intended reading of each occurrence. Pinyin annotations are a guide for the listener; if a voice reads the Latin letters aloud, remove them before generating the final audio and rely on the surrounding words to set the reading."
+    },
+    "regionalNote": "The Mainland China candidates are zh-CN-Maroonallegro:DragonHDOmniLatestNeural and zh-CN-Xiaochen:DragonHDFlashLatestNeural, listed for Chinese (Mandarin, Simplified). The Taiwan candidates are zh-TW-HsiaoChenNeural (HsiaoChen, female) and zh-TW-HsiaoYuNeural (HsiaoYu, female), listed for Chinese (Taiwanese Mandarin, Traditional). Simplified and traditional scripts represent the same Mandarin words in these samples, while Mainland and Taiwan Mandarin can differ in pronunciation and vocabulary. Play each script with both regional voices. Cantonese uses different pronunciations and is covered by the Hong Kong voices zh-HK-HiuGaaiNeural and zh-HK-HiuMaanNeural on the Cantonese page. The date 2026年12月20日 is normally read as 二零二六年十二月二十日.",
+    "setup": [
+      "Load the simplified sample and select zh-CN-Maroonallegro:DragonHDOmniLatestNeural or zh-CN-Xiaochen:DragonHDFlashLatestNeural.",
+      "Listen to the date 2026年12月20日 and to 银行, 步行 and 行 near the end.",
+      "Load the traditional sample and select zh-TW-HsiaoChenNeural or zh-TW-HsiaoYuNeural.",
+      "Compare the traditional reading with the simplified reading, then try each script with the other region’s voice.",
+      "To continue listening to Mandarin documents or web pages, try the same sample in a reader extension from the AI Readers catalog and check its voice list for Mandarin. For a Mandarin answer from ChatGPT, use GPT Reader on chatgpt.com."
+    ],
+    "faqs": [
+      {
+        "question": "Can I use traditional characters with a Mainland Mandarin voice?",
+        "answer": "You can paste either script into the editor and listen. Traditional and simplified characters usually represent the same Mandarin words, as in the two samples here. Compare zh-CN and zh-TW voices on the same script if you want to hear regional Mandarin differences."
+      },
+      {
+        "question": "Is Mandarin Chinese the same as Cantonese?",
+        "answer": "No. They share written characters but have different pronunciations, tones and, in everyday writing, different vocabulary. This page uses Mandarin voices. For Cantonese, use the Cantonese page and the Hong Kong voices."
+      }
+    ]
+  },
+  {
+    "slug": "dutch",
+    "languageName": "Dutch",
+    "nativeName": "Nederlands",
+    "title": "Dutch Text to Speech: Netherlands and Flemish Voices | AI Readers",
+    "description": "Compare Dutch text to speech from the Netherlands and Belgium. Listen to routes with street names and decimal fares in euros.",
+    "h1": "Dutch text to speech for routes, street names and fares",
+    "intro": "Listen to Dutch directions with Microsoft neural voices from the Netherlands and Belgium. Each sample describes a route that includes street names and a fare written with a decimal comma. Play the same route with voices from both regions, then choose which reader extension to use for longer Dutch text.",
+    "direction": "ltr",
+    "script": "Latin",
+    "samples": [
+      {
+        "label": "Route in Amsterdam",
+        "text": "Loop vanaf Amsterdam Centraal via de Nieuwendijk naar de Dam. Sla daarna rechtsaf de Kalverstraat in en ga verder tot aan het Spui. Een tramkaartje voor deze rit kost € 3,40.",
+        "englishMeaning": "Walk from Amsterdam Central via the Nieuwendijk to the Dam. Then turn right into the Kalverstraat and continue to the Spui. A tram ticket for this trip costs €3.40."
+      },
+      {
+        "label": "Route in Ghent",
+        "text": "Neem vanaf station Gent-Sint-Pieters tram 1 naar de Korenmarkt. Wandel daarna door de Veldstraat naar de Graslei en steek de brug over naar de Korenlei. Een ticket kost € 2,50.",
+        "englishMeaning": "From Gent-Sint-Pieters station, take tram 1 to the Korenmarkt. Then walk through the Veldstraat to the Graslei and cross the bridge to the Korenlei. A ticket costs €2.50."
+      }
+    ],
+    "edgeCase": {
+      "text": "Stap uit bij de halte in de Kerkstr. 8 en betaal € 2,75.",
+      "rewritten": "Stap uit bij de halte in de Kerkstraat nummer acht en betaal twee euro vijfenzeventig.",
+      "explanation": "Kerkstr. abbreviates Kerkstraat, and a voice may read the abbreviation as written instead of expanding it. The decimal comma in € 2,75 separates euros from cents. The rewrite spells out the street name, the house number and the fare as “Kerkstraat nummer acht” and “twee euro vijfenzeventig”, so the intended spoken form is clear."
+    },
+    "regionalNote": "The Netherlands candidates are nl-NL-ColetteNeural (Colette, female) and nl-NL-FennaNeural (Fenna, female). The Belgium candidates are nl-BE-ArnaudNeural (Arnaud, male) and nl-BE-DenaNeural (Dena, female), for Dutch as spoken in Flanders. Dutch in the Netherlands and Flemish in Belgium share a written standard, while pronunciation, intonation and some vocabulary differ. Street names such as Nieuwendijk and Korenmarkt are useful for hearing how each voice handles local names. In Dutch, prices use a comma as the decimal separator, so € 3,40 means three euros and forty cents.",
+    "setup": [
+      "Load the Amsterdam route and choose nl-NL-ColetteNeural or nl-NL-FennaNeural.",
+      "Listen to the street names and to the fare € 3,40.",
+      "Play the same Amsterdam route with nl-BE-ArnaudNeural or nl-BE-DenaNeural.",
+      "Repeat the comparison with the Ghent route so both regions’ street names are included.",
+      "To keep listening to Dutch articles or documents, paste one route into a reader extension from the AI Readers catalog and see which Dutch voices it offers. For Dutch replies in ChatGPT, use GPT Reader on chatgpt.com."
+    ],
+    "faqs": [
+      {
+        "question": "How is a Dutch fare such as € 3,40 read?",
+        "answer": "Dutch uses a comma between euros and cents. € 3,40 is three euros and forty cents, commonly spoken as “drie euro veertig”. If you want that wording exactly, write “drie euro veertig” in the text."
+      },
+      {
+        "question": "What is the difference between the Dutch and Flemish voices?",
+        "answer": "The nl-NL voices represent Dutch from the Netherlands, and the nl-BE voices represent Dutch from Belgium. Play either route with one voice from each locale and compare pronunciation and intonation on the street names."
+      }
+    ]
+  },
+  {
+    "slug": "english",
+    "languageName": "English",
+    "nativeName": "English",
+    "title": "English Text to Speech: American and British Accents | AI Readers",
+    "description": "Compare American and British English text to speech on the same time, address and date. Hear how US and UK voices read dates and abbreviations.",
+    "h1": "English text to speech in American and British accents",
+    "intro": "Listen to the same English appointment details with Microsoft neural voices for the United States and the United Kingdom. The passage contains a time, a street address and a numeric date, which American and British readers can interpret differently. Compare the accents, then choose a reader extension for continued listening.",
+    "direction": "ltr",
+    "script": "Latin",
+    "samples": [
+      {
+        "label": "American accent section: time, address and date",
+        "text": "Your appointment is at 3:15 p.m. on 04/05/2026 at 128 St. James's Rd., Suite 4, Boston. Please arrive ten minutes early and bring your confirmation number.",
+        "englishMeaning": "Your appointment is at 3:15 p.m. on 04/05/2026 at 128 St. James's Rd., Suite 4, Boston. Please arrive ten minutes early and bring your confirmation number."
+      },
+      {
+        "label": "British accent section: the same time, address and date",
+        "text": "Your appointment is at 3:15 p.m. on 04/05/2026 at 128 St. James's Rd., Suite 4, Boston. Please arrive ten minutes early and bring your confirmation number.",
+        "englishMeaning": "Your appointment is at 3:15 p.m. on 04/05/2026 at 128 St. James's Rd., Suite 4, Boston. Please arrive ten minutes early and bring your confirmation number."
+      }
+    ],
+    "edgeCase": {
+      "text": "Meet me on 04/05/2026 at 128 St. James's Rd.",
+      "rewritten": "Meet me on the fourth of May, twenty twenty-six, at one hundred and twenty-eight Saint James's Road.",
+      "explanation": "In the United States, 04/05/2026 is usually read as April 5, 2026. In the United Kingdom, it is usually read as 4 May 2026. The abbreviation St. can mean Saint or Street, and Rd. means Road. The rewrite states the British date and expands both abbreviations. For the American date, write “April fifth, twenty twenty-six” instead."
+    },
+    "regionalNote": "American accent: the United States candidates are en-US-Adam:DragonHDLatestNeural and en-US-AdamMultilingualNeural, both male voices named Adam. British accent: the United Kingdom candidates are en-GB-AbbiNeural (Abbi, female) and en-GB-Ada:DragonHDLatestNeural (Ada, female). Use the identical appointment text in both accent sections so differences come from the voice. Listen to vowels, the pronunciation of the final consonant in words, and the way each voice reads 04/05/2026, p.m., St. and Rd. Writing the month as a word removes the date ambiguity for either accent.",
+    "setup": [
+      "For the American accent section, load the appointment and select en-US-Adam:DragonHDLatestNeural or en-US-AdamMultilingualNeural.",
+      "Listen to the time 3:15 p.m., the date 04/05/2026 and the address 128 St. James's Rd.",
+      "For the British accent section, keep the same text and select en-GB-AbbiNeural or en-GB-Ada:DragonHDLatestNeural.",
+      "Compare the date reading and the accent, then try the rewritten version with the date and abbreviations spelled out.",
+      "To continue listening to English web pages or documents, test this passage in a reader extension from the AI Readers catalog and choose the accent you prefer from its available voices. For English ChatGPT replies, use GPT Reader on chatgpt.com."
+    ],
+    "faqs": [
+      {
+        "question": "Why might US and UK voices read 04/05/2026 differently?",
+        "answer": "American usage commonly puts the month first, so 04/05 means April 5. British usage commonly puts the day first, so 04/05 means 4 May. Write the month as “April” or “May” when the date must be unambiguous."
+      },
+      {
+        "question": "Which voices can I compare for American and British English?",
+        "answer": "For American English, use en-US-Adam:DragonHDLatestNeural or en-US-AdamMultilingualNeural. For British English, use en-GB-AbbiNeural or en-GB-Ada:DragonHDLatestNeural. Play the same appointment text with each."
+      }
+    ]
+  },
+  {
+    "slug": "filipino",
+    "languageName": "Filipino",
+    "nativeName": "Filipino",
+    "title": "Filipino Text to Speech with English Product Names | AI Readers",
+    "description": "Hear Filipino text to speech with Microsoft neural voices. Try a Filipino sentence containing an English product name and review code-switching limits.",
+    "h1": "Filipino text to speech with mixed English names",
+    "intro": "Listen to Filipino sentences with Microsoft neural voices for the Philippines. The samples include English product names inside Filipino sentences, a common form of code-switching. Listen to how the Filipino voice pronounces those English words, and use a rewrite if a name is unclear.",
+    "direction": "ltr",
+    "script": "Latin",
+    "samples": [
+      {
+        "label": "Filipino sentence with an English product name",
+        "text": "Kahapon ay bumili ako ng bagong laptop na may Microsoft Office para sa aking proyekto sa paaralan. Na-install ko na rin ang Google Drive para maibahagi ko ang mga file sa aking mga kaklase.",
+        "englishMeaning": "Yesterday I bought a new laptop with Microsoft Office for my school project. I have also installed Google Drive so I can share the files with my classmates."
+      },
+      {
+        "label": "Everyday Filipino with a brand name",
+        "text": "Pagkatapos ng klase, kumain kami sa Jollibee malapit sa simbahan. Umorder ako ng Chickenjoy at isang basong pineapple juice, saka kami umuwi bago umulan.",
+        "englishMeaning": "After class, we ate at Jollibee near the church. I ordered Chickenjoy and a glass of pineapple juice, and then we went home before it rained."
+      }
+    ],
+    "edgeCase": {
+      "text": "I-download mo ang file sa Google Drive bago mag-submit ng report.",
+      "rewritten": "Kunin mo ang dokumento sa Google Drive bago mo ipasa ang ulat.",
+      "explanation": "The original mixes English verbs with Filipino affixes: i-download and mag-submit. This Taglish style is common in conversation, but a Filipino voice may pronounce the English parts with Filipino sound patterns, and the hyphenated forms can affect how the words are grouped. The rewrite uses Filipino verbs, kunin and ipasa, and keeps only the product name Google Drive in English. Use it when you want fewer switches between languages."
+    },
+    "regionalNote": "The Filipino candidates are fil-PH-Angelo:DragonHDLatestNeural and fil-PH-AngeloNeural, both male voices named Angelo for Filipino (Philippines). These are two versions of the same named voice, so compare them on delivery rather than expecting two regions. Filipino and English are frequently mixed in speech in the Philippines. A Filipino voice is intended for Filipino text, and English names or phrases inside that text may be pronounced differently from an English voice. If an English term matters, listen to it in the sentence and, if needed, replace it with a Filipino equivalent or spell it in a way that is easier to pronounce.",
+    "setup": [
+      "Load the sentence with Microsoft Office and Google Drive and select fil-PH-AngeloNeural.",
+      "Listen to the English product names inside the Filipino sentence.",
+      "Play the Jollibee sample with fil-PH-Angelo:DragonHDLatestNeural and compare the two versions of Angelo.",
+      "Try the code-switching edge case and its Filipino rewrite with the same voice.",
+      "To keep listening to Filipino text on websites or in documents, paste a sample into a reader extension from the AI Readers catalog and check whether it lists a Filipino voice. For Filipino answers in ChatGPT, use GPT Reader on chatgpt.com."
+    ],
+    "faqs": [
+      {
+        "question": "How does Filipino text to speech handle English product names?",
+        "answer": "English names such as Microsoft Office, Google Drive and Jollibee remain in the Filipino sentence, and the Filipino voice reads them as part of that sentence. Their pronunciation may differ from an English voice. Listen to each name and rewrite the surrounding sentence if the mixed wording is hard to follow."
+      },
+      {
+        "question": "What are the limits of code-switching in Filipino speech?",
+        "answer": "Mixing Filipino and English is natural for many speakers, including forms such as i-download and mag-submit. A voice set for Filipino may apply Filipino pronunciation to the English portions. When clarity matters, use Filipino wording around a necessary English name, as in the rewrite."
+      }
+    ]
+  },
+  {
+    "slug": "french",
+    "languageName": "French",
+    "nativeName": "Français",
+    "title": "French Text to Speech: France and Canadian Voices | AI Readers",
+    "description": "Compare French text to speech from France and Canada. Listen to a booking with a price, liaison and nasal vowels.",
+    "h1": "French text to speech with voices from France and Canada",
+    "intro": "Listen to a French booking with Microsoft neural voices for France and Canada. The samples contain a price, liaisons between words and nasal vowels. Play the same booking with voices from both regions and hear how each one connects and colors the sounds.",
+    "direction": "ltr",
+    "script": "Latin",
+    "samples": [
+      {
+        "label": "Hotel booking with a price",
+        "text": "Nous avons réservé une chambre pour deux personnes du vingt et un au vingt-trois janvier. Le prix total est de cent vingt-cinq euros, petit déjeuner compris. Les enfants de moins de six ans sont les bienvenus.",
+        "englishMeaning": "We booked a room for two people from January 21 to January 23. The total price is one hundred and twenty-five euros, breakfast included. Children under six are welcome."
+      },
+      {
+        "label": "Restaurant reservation with nasal vowels",
+        "text": "Bonjour, je voudrais confirmer une table pour cinq personnes lundi prochain à vingt heures. Nous prendrons un vin blanc et un pain complet en attendant le plat principal.",
+        "englishMeaning": "Hello, I would like to confirm a table for five people next Monday at eight in the evening. We will have a white wine and a wholemeal bread while waiting for the main course."
+      }
+    ],
+    "edgeCase": {
+      "text": "Nous avons deux enfants et un ami à inviter.",
+      "rewritten": "Nous avons deux enfants, et un ami, à inviter.",
+      "explanation": "Liaison links a normally silent final consonant to the vowel at the start of the next word. In nous avons, the s of nous is heard as a z sound before avons. In deux enfants, the x of deux is heard as z before enfants. In un ami, the n of un is linked to ami. The commas in the rewrite add short pauses that can reduce linking across phrase boundaries, while the required liaisons inside nous avons, deux enfants and un ami remain. Listen to both versions and choose the phrasing that sounds natural to you."
+    },
+    "regionalNote": "The France candidates are fr-FR-AlainNeural (Alain, male) and fr-FR-BrigitteNeural (Brigitte, female). The Canada candidates are fr-CA-AntoineNeural (Antoine, male) and fr-CA-JeanNeural (Jean, male). French from France and Canadian French share spelling but differ in vowel quality, intonation and some everyday words. Nasal vowels appear in words such as un, vingt, janvier, compris, bon, vin, blanc, pain and attendant. Listen to those words in both regional voices. In Quebec, déjeuner can refer to breakfast, while in France it usually means lunch, so wording can carry regional meaning independently of accent.",
+    "setup": [
+      "Load the hotel booking and select fr-FR-AlainNeural or fr-FR-BrigitteNeural.",
+      "Listen to the liaison in nous avons, deux personnes and vingt et un, and to the nasal vowels in un, vingt, janvier and compris.",
+      "Play the same booking with fr-CA-AntoineNeural or fr-CA-JeanNeural.",
+      "Repeat the comparison with the restaurant reservation and its price-free wording, listening to bon, vin, blanc and pain.",
+      "To continue with French documents or web pages, try a booking sample in a reader extension from the AI Readers catalog and check for French voices from the region you want. For French ChatGPT replies, use GPT Reader on chatgpt.com."
+    ],
+    "faqs": [
+      {
+        "question": "Where can I hear liaison and nasal vowels in these French samples?",
+        "answer": "Liaison occurs in phrases such as nous avons, deux personnes, deux enfants and un ami. Nasal vowels occur in un, vingt, janvier, compris, bon, vin, blanc and pain. Play the samples with a France voice and a Canadian voice to compare them."
+      },
+      {
+        "question": "Can I compare French from France with Canadian French?",
+        "answer": "Yes. Use fr-FR-AlainNeural or fr-FR-BrigitteNeural for France, and fr-CA-AntoineNeural or fr-CA-JeanNeural for Canada. Keep the booking text the same for both."
+      }
+    ]
+  },
+  {
+    "slug": "german",
+    "languageName": "German",
+    "nativeName": "Deutsch",
+    "title": "German Text to Speech: Compounds, Streets and Timetables | AI Readers",
+    "description": "Listen to German text to speech with voices from Germany and Austria. Test compound nouns, abbreviated street names and timetable times.",
+    "h1": "German text to speech for compound nouns and timetables",
+    "intro": "Hear German travel information with Microsoft neural voices for Germany and Austria. The samples combine long compound nouns, an abbreviated street name and timetable times. Compare the original text with expanded wording to hear how numbers and abbreviations are spoken.",
+    "direction": "ltr",
+    "script": "Latin",
+    "samples": [
+      {
+        "label": "Compound noun, abbreviated street and departure time",
+        "text": "Der Zug nach München fährt um 14:35 Uhr vom Hauptbahnhof ab. Den Fahrkartenautomaten finden Sie am Eingang in der Bahnhofstr. 12. Bitte beachten Sie die Gleisänderung.",
+        "englishMeaning": "The train to Munich departs at 14:35 from the main station. You will find the ticket machine at the entrance at Bahnhofstr. 12. Please note the platform change."
+      },
+      {
+        "label": "Austrian connection with a compound noun",
+        "text": "Die Schnellbahnverbindung nach Wien Westbahnhof hat heute Verspätung. Der nächste Zug fährt um 16:20 Uhr von der Haltestelle in der Mariahilfer Straße ab.",
+        "englishMeaning": "The rapid transit connection to Wien Westbahnhof is delayed today. The next train leaves at 16:20 from the stop on Mariahilfer Straße."
+      }
+    ],
+    "edgeCase": {
+      "text": "Abfahrt um 14:35 Uhr, Bahnhofstr. 12.",
+      "rewritten": "Abfahrt um vierzehn Uhr fünfunddreißig, Bahnhofstraße Nummer zwölf.",
+      "explanation": "German timetables use the 24-hour clock, and 14:35 is spoken as “vierzehn Uhr fünfunddreißig”. Bahnhofstr. is an abbreviation of Bahnhofstraße. The rewrite expands the time, the street abbreviation and the house number into words. Compound nouns such as Fahrkartenautomat and Schnellbahnverbindung are single words built from several parts; listen for stress on the first part and clear pronunciation of each component."
+    },
+    "regionalNote": "The Germany candidates are de-DE-AmalaNeural (Amala, female) and de-DE-BerndNeural (Bernd, male). The Austria candidates are de-AT-IngridNeural (Ingrid, female) and de-AT-JonasNeural (Jonas, male). Standard German is written similarly in both countries, while pronunciation and some vocabulary differ. Austrian usage includes Jänner for January and words such as Erdäpfel for potatoes. Number expansion follows German order: in fünfunddreißig, the units come before the tens, “five and thirty”. Play the timetable with a German and an Austrian voice to compare regional pronunciation.",
+    "setup": [
+      "Load the Munich departure sample and select de-DE-AmalaNeural or de-DE-BerndNeural.",
+      "Listen to Fahrkartenautomaten, Hauptbahnhof, Bahnhofstr. and 14:35 Uhr.",
+      "Play the expanded edge-case rewrite with the same voice and compare the time and street name.",
+      "Play the Vienna sample and the Munich sample with de-AT-IngridNeural or de-AT-JonasNeural.",
+      "To keep reading German pages or documents aloud, test the timetable in a reader extension from the AI Readers catalog and check its German voice options. For German ChatGPT answers, use GPT Reader on chatgpt.com."
+    ],
+    "faqs": [
+      {
+        "question": "How are German timetable times such as 14:35 expanded?",
+        "answer": "14:35 Uhr is spoken as “vierzehn Uhr fünfunddreißig”. German places the unit before the ten in numbers from 21 to 99, so 35 is fünf und dreißig joined as fünfunddreißig. Write the time in words if you want to fix that spoken form."
+      },
+      {
+        "question": "Will the abbreviation Bahnhofstr. be read as Bahnhofstraße?",
+        "answer": "An abbreviation may be read differently from the full word. Write Bahnhofstraße in full when you want the street name spoken completely, as in the rewritten example."
+      }
+    ]
+  },
+  {
+    "slug": "hindi",
+    "languageName": "Hindi",
+    "nativeName": "हिन्दी",
+    "title": "Hindi Text to Speech: Devanagari and Romanized Text | AI Readers",
+    "description": "Listen to Hindi text to speech in Devanagari with an English station name, and compare it with the same sentence typed in Latin letters.",
+    "h1": "Hindi text to speech in Devanagari and transliteration",
+    "intro": "Hear Hindi with Microsoft neural voices for India. The first sample is written in Devanagari and includes the English station name New Delhi Railway Station. The second writes the same sentence in Latin letters. Compare how the Hindi voices read each script.",
+    "direction": "ltr",
+    "script": "Devanagari, with Latin-script transliteration for comparison",
+    "samples": [
+      {
+        "label": "Devanagari with an English station name",
+        "text": "कल सुबह मैं New Delhi Railway Station से लखनऊ जाऊँगा। मेरी ट्रेन प्लेटफ़ॉर्म नंबर छह से छूटेगी, इसलिए मैं आठ बजे तक स्टेशन पहुँच जाऊँगा।",
+        "englishMeaning": "Tomorrow morning I will travel from New Delhi Railway Station to Lucknow. My train will leave from platform number six, so I will reach the station by eight o’clock."
+      },
+      {
+        "label": "The same sentence transliterated into Latin letters",
+        "text": "Kal subah main New Delhi Railway Station se Lucknow jaunga. Meri train platform number chhah se chhutegi, isliye main aath baje tak station pahunch jaunga.",
+        "englishMeaning": "Tomorrow morning I will travel from New Delhi Railway Station to Lucknow. My train will leave from platform number six, so I will reach the station by eight o’clock."
+      }
+    ],
+    "edgeCase": {
+      "text": "Main kal Hazrat Nizamuddin station par milunga.",
+      "rewritten": "मैं कल हज़रत निज़ामुद्दीन स्टेशन पर मिलूँगा।",
+      "explanation": "Romanized Hindi does not consistently mark vowel length, aspiration or retroflex sounds. Main can represent मैं, “I”, and the spelling of station names varies between writers. Devanagari shows these distinctions directly: मैं, हज़रत निज़ामुद्दीन and मिलूँगा. Use Devanagari when pronunciation of Hindi words matters, and keep an English name in Latin letters only if you want it displayed that way."
+    },
+    "regionalNote": "The Hindi candidates are hi-IN-AaravNeural (Aarav, male) and hi-IN-AartiNeural (Aarti, female), both for Hindi (India). Compare the two voices on the Devanagari sample, including the mixed English name New Delhi Railway Station. Transliteration into Latin script is informal and has no single spelling standard, so words such as jaunga and pahunch omit marks that Devanagari represents with जाऊँगा and पहुँच. Hindi written in Devanagari is the clearer input for these voices.",
+    "setup": [
+      "Load the Devanagari sample and select hi-IN-AaravNeural or hi-IN-AartiNeural.",
+      "Listen to the Hindi sentence and to the English name New Delhi Railway Station within it.",
+      "Load the transliterated sample and play it with the same voice.",
+      "Compare the two scripts, then repeat with the other Hindi voice.",
+      "To continue listening to Hindi articles or documents, paste the Devanagari sample into a reader extension from the AI Readers catalog and check for a Hindi voice. For Hindi replies from ChatGPT, use GPT Reader on chatgpt.com."
+    ],
+    "faqs": [
+      {
+        "question": "Is Devanagari or transliterated Hindi better for text to speech?",
+        "answer": "Devanagari records Hindi vowels and consonants more precisely. Latin-letter spellings such as main, jaunga and pahunch vary and leave out distinctions that the script shows. Compare both samples, and prefer Devanagari for reliable Hindi pronunciation."
+      },
+      {
+        "question": "Can a Hindi voice read an English station name?",
+        "answer": "The sample places New Delhi Railway Station inside a Hindi sentence so you can hear how the Hindi voice reads that English name. If the result is unclear, you can write the name in Devanagari as न्यू दिल्ली रेलवे स्टेशन and compare."
+      }
+    ]
+  },
+  {
+    "slug": "indonesian",
+    "languageName": "Indonesian",
+    "nativeName": "Bahasa Indonesia",
+    "title": "Indonesian Text to Speech: Abbreviations and Rupiah Prices | AI Readers",
+    "description": "Hear Indonesian text to speech with common abbreviations and rupiah prices, then compare each abbreviation with its expanded wording.",
+    "h1": "Indonesian text to speech for abbreviations and rupiah",
+    "intro": "Listen to Indonesian with Microsoft neural voices. The samples use common written abbreviations and prices in rupiah. Compare them with expanded equivalents so you can hear the full words and amounts that the shortened forms stand for.",
+    "direction": "ltr",
+    "script": "Latin",
+    "samples": [
+      {
+        "label": "Abbreviations and a rupiah price",
+        "text": "Harga tiket masuk Rp25.000 per orang. Pendaftaran ditutup tgl 12 Januari, dan peserta yg datang dgn rombongan harap membawa kartu identitas, formulir, dll.",
+        "englishMeaning": "The admission ticket costs Rp25,000 per person. Registration closes on January 12, and participants who come with a group should bring an identity card, a form, and so on."
+      },
+      {
+        "label": "Expanded equivalents",
+        "text": "Harga tiket masuk dua puluh lima ribu rupiah per orang. Pendaftaran ditutup tanggal 12 Januari, dan peserta yang datang dengan rombongan harap membawa kartu identitas, formulir, dan lain-lain.",
+        "englishMeaning": "The admission ticket costs twenty-five thousand rupiah per person. Registration closes on January 12, and participants who come with a group should bring an identity card, a form, and so on."
+      }
+    ],
+    "edgeCase": {
+      "text": "Biaya parkir Rp5.000 s.d. pukul 21.00 WIB.",
+      "rewritten": "Biaya parkir lima ribu rupiah sampai dengan pukul dua puluh satu Waktu Indonesia Barat.",
+      "explanation": "Rp abbreviates rupiah, and Indonesian uses a period as the thousands separator, so Rp5.000 means five thousand rupiah. The abbreviation s.d. means sampai dengan, “up to”. WIB means Waktu Indonesia Barat, Western Indonesian Time. The rewrite expands each abbreviation and writes the amount and hour in words."
+    },
+    "regionalNote": "The Indonesian candidates are id-ID-Ardi:DragonHDLatestNeural and id-ID-ArdiNeural, both male voices named Ardi for Indonesian (Indonesia). They are two versions of one named voice, so compare their delivery on the same text. Common Indonesian abbreviations include yg for yang, dgn for dengan, tgl for tanggal, dll. for dan lain-lain, s.d. for sampai dengan and Rp for rupiah. In rupiah amounts, a period groups thousands: Rp25.000 is 25,000 rupiah. Indonesian is used across Indonesia, and these voices use the id-ID locale.",
+    "setup": [
+      "Load the sample with abbreviations and select id-ID-ArdiNeural.",
+      "Listen to Rp25.000, tgl, yg, dgn and dll.",
+      "Load the expanded sample and compare it with the abbreviated version.",
+      "Repeat both samples with id-ID-Ardi:DragonHDLatestNeural.",
+      "To continue listening to Indonesian documents or web pages, try the expanded text in a reader extension from the AI Readers catalog and check for an Indonesian voice. For Indonesian answers in ChatGPT, use GPT Reader on chatgpt.com."
+    ],
+    "faqs": [
+      {
+        "question": "How should I write rupiah prices for Indonesian speech?",
+        "answer": "Rp25.000 uses a period to separate thousands and means 25,000 rupiah. To make the spoken amount explicit, write “dua puluh lima ribu rupiah”, as in the expanded sample."
+      },
+      {
+        "question": "What do yg, dgn, tgl and dll. mean?",
+        "answer": "They stand for yang, “which” or “who”; dengan, “with”; tanggal, “date”; and dan lain-lain, “and so on”. The expanded sample replaces them with the full words."
+      }
+    ]
+  },
+  {
+    "slug": "italian",
+    "languageName": "Italian",
+    "nativeName": "Italiano",
+    "title": "Italian Text to Speech: Double Consonants and Menu Prices | AI Readers",
+    "description": "Listen to Italian text to speech with double consonants and a menu price. Compare word stress using a pronunciation-friendly rewrite.",
+    "h1": "Italian text to speech for double consonants and prices",
+    "intro": "Hear Italian with Microsoft neural voices. The menu samples include double consonants, which distinguish Italian words, and a price in euros. Use the stress example to compare a word whose meaning changes with stress against a rewritten phrase that makes the meaning clear.",
+    "direction": "ltr",
+    "script": "Latin",
+    "samples": [
+      {
+        "label": "Menu order with double consonants and a price",
+        "text": "Per pranzo abbiamo ordinato un piatto di penne all'arrabbiata, due cappuccini e una fetta di torta al cioccolato. Il conto è di € 24,50, servizio incluso.",
+        "englishMeaning": "For lunch we ordered a plate of penne all’arrabbiata, two cappuccinos and a slice of chocolate cake. The bill is €24.50, service included."
+      },
+      {
+        "label": "Menu description with double consonants",
+        "text": "Stasera il nonno prepara gli spaghetti alla carbonara e il pollo arrosto con patate. Il dolce della casa è la panna cotta, che costa sette euro.",
+        "englishMeaning": "Tonight Grandpa is preparing spaghetti alla carbonara and roast chicken with potatoes. The house dessert is panna cotta, which costs seven euros."
+      }
+    ],
+    "edgeCase": {
+      "text": "La nave ha gettato l'ancora vicino al porto, e noi siamo ancora a bordo.",
+      "rewritten": "La nave ha gettato l'àncora vicino al porto, e noi siamo ancóra a bordo.",
+      "explanation": "Italian ancora has two meanings depending on stress. With stress on the first syllable, àncora means “anchor”. With stress on the second syllable, ancóra means “still” or “again”. The sentence uses both. The accent marks in the rewrite show the intended stress. Double consonants also change meaning: nonno means “grandfather”, while nono means “ninth”. Listen for the longer consonant in penne, arrabbiata, cappuccini, spaghetti, nonno, sette and cotta. The price € 24,50 uses a decimal comma and is read “ventiquattro euro e cinquanta”."
+    },
+    "regionalNote": "The Italian candidates are it-IT-Alessio:DragonHDLatestNeural and it-IT-AlessioMultilingualNeural, both male voices named Alessio for Italian (Italy). Compare these two versions on the same menu text. Italian pronunciation varies across regions of Italy, but both candidates belong to the it-IT locale. Written Italian normally marks stress only in certain cases, such as città and però, so stress in words like ancora is understood from context. Prices use a comma for cents: € 24,50 is twenty-four euros and fifty cents.",
+    "setup": [
+      "Load the lunch order and select it-IT-AlessioMultilingualNeural.",
+      "Listen to the double consonants in penne, arrabbiata and cappuccini, and to the price € 24,50.",
+      "Play the dinner menu with it-IT-Alessio:DragonHDLatestNeural and listen to nonno, spaghetti and sette.",
+      "Compare the ancora sentence with its accented rewrite using the same voice.",
+      "To keep listening to Italian articles or documents, paste a menu sample into a reader extension from the AI Readers catalog and check for an Italian voice. For Italian ChatGPT replies, use GPT Reader on chatgpt.com."
+    ],
+    "faqs": [
+      {
+        "question": "Why do double consonants matter in Italian text to speech?",
+        "answer": "Double consonants are held longer and can distinguish words. Nonno means grandfather, and nono means ninth. The menu samples include penne, cappuccini, spaghetti, sette and panna cotta so you can listen for that length."
+      },
+      {
+        "question": "How is the menu price € 24,50 spoken in Italian?",
+        "answer": "The comma separates euros and cents. € 24,50 is “ventiquattro euro e cinquanta”. Write the amount in words if you want to specify that reading."
+      }
+    ]
+  },
+  {
+    "slug": "japanese",
+    "languageName": "Japanese",
+    "nativeName": "日本語",
+    "title": "Japanese Text to Speech: Kanji Readings, Counters and Stations | AI Readers",
+    "description": "Listen to Japanese text to speech and compare ambiguous kanji with a kana rewrite. Check counters and station names with two Japanese voices.",
+    "h1": "Japanese text to speech for kanji, counters and station names",
+    "intro": "Hear Japanese with Microsoft neural voices. Kanji can have more than one reading, so the samples include station names and counters, and the edge case compares ambiguous kanji with a version written in kana. Listen to how each reading fits its context.",
+    "direction": "ltr",
+    "script": "Japanese: kanji, hiragana and katakana",
+    "samples": [
+      {
+        "label": "Station names and counters",
+        "text": "明日の午後、新宿駅の東口で友人二人と待ち合わせます。日本橋へ行く電車は三番線から出ます。切符は一人一枚ずつ買ってください。",
+        "englishMeaning": "Tomorrow afternoon, I will meet two friends at the east exit of Shinjuku Station. The train to Nihonbashi leaves from platform 3. Please buy one ticket per person."
+      },
+      {
+        "label": "Station announcement with counters",
+        "text": "まもなく、二番線に東京駅行きの電車が到着します。お飲み物は一本ずつ、お弁当は二個までお持ち込みいただけます。",
+        "englishMeaning": "Shortly, the train for Tokyo Station will arrive at platform 2. You may bring one drink each and up to two boxed meals."
+      }
+    ],
+    "edgeCase": {
+      "text": "一日に日本橋の店で生ビールを頼みました。",
+      "rewritten": "ついたちに にほんばしの みせで なまビールを たのみました。",
+      "explanation": "一日 can be read ついたち when it means the first day of the month, or いちにち when it means one day. 日本橋 in Tokyo is read にほんばし, while the station of the same name in Osaka is read にっぽんばし. 生ビール is なまビール, “draft beer”. The kana rewrite fixes the readings intended here: the first of the month, Nihonbashi in Tokyo, and draft beer. Spaces in the kana version separate phrases for readability."
+    },
+    "regionalNote": "The Japanese candidates are ja-JP-AoiNeural (Aoi, female) and ja-JP-DaichiNeural (Daichi, male), both for Japanese (Japan). Compare them on the station samples. Japanese counters change pronunciation with the number: 一人 is ひとり, 二人 is ふたり, 三番線 is さんばんせん, 一本 is いっぽん and 二個 is にこ. Station names can have local readings, as with 日本橋. When a kanji reading is uncertain, writing the word in hiragana or katakana specifies the pronunciation.",
+    "setup": [
+      "Load the meeting sample and select ja-JP-AoiNeural or ja-JP-DaichiNeural.",
+      "Listen to 新宿駅, 日本橋, 二人, 三番線 and 一人一枚.",
+      "Play the announcement and listen to 二番線, 一本 and 二個.",
+      "Compare the kanji edge case with its kana rewrite using the same voice.",
+      "To continue listening to Japanese pages or documents, test a station sample in a reader extension from the AI Readers catalog and check for a Japanese voice. For Japanese answers from ChatGPT, use GPT Reader on chatgpt.com."
+    ],
+    "faqs": [
+      {
+        "question": "How can I control the reading of ambiguous Japanese kanji?",
+        "answer": "Write the word in kana. For example, 一日 can be written ついたち for the first of the month or いちにち for one day. Kana shows the pronunciation directly."
+      },
+      {
+        "question": "How are Japanese counters such as 二人 and 一本 read?",
+        "answer": "二人 is ふたり and 一人 is ひとり. 一本 is いっぽん, with a sound change in the counter. 二個 is にこ. The samples include these counters so you can check them in context."
+      }
+    ]
+  },
+  {
+    "slug": "korean",
+    "languageName": "Korean",
+    "nativeName": "한국어",
+    "title": "Korean Text to Speech: Phone Numbers and Counters | AI Readers",
+    "description": "Listen to Korean text to speech in Hangul with a phone number and counted items. Compare digits with natural Korean number rewrites.",
+    "h1": "Korean text to speech for phone numbers and counts",
+    "intro": "Hear Korean written in Hangul with Microsoft neural voices. The samples include a phone number and items counted with Korean counters. Compare the digits with rewrites that spell out how the numbers are naturally spoken.",
+    "direction": "ltr",
+    "script": "Hangul",
+    "samples": [
+      {
+        "label": "Phone number and counted items",
+        "text": "예약 문의 전화는 010-2345-6789입니다. 모임에 가져갈 사과 3개와 우유 2개를 미리 준비해 주세요. 참석자는 모두 5명입니다.",
+        "englishMeaning": "The phone number for reservation inquiries is 010-2345-6789. Please prepare in advance 3 apples and 2 cartons of milk to bring to the gathering. There are 5 attendees in total."
+      },
+      {
+        "label": "Natural number rewrites",
+        "text": "예약 문의 전화는 공일공에 이삼사오에 육칠팔구입니다. 모임에 가져갈 사과 세 개와 우유 두 개를 미리 준비해 주세요. 참석자는 모두 다섯 명입니다.",
+        "englishMeaning": "The phone number for reservation inquiries is 010-2345-6789, read digit by digit. Please prepare in advance three apples and two cartons of milk to bring to the gathering. There are five attendees in total."
+      }
+    ],
+    "edgeCase": {
+      "text": "오후 3시에 커피 2잔을 주문했습니다.",
+      "rewritten": "오후 세 시에 커피 두 잔을 주문했습니다.",
+      "explanation": "Korean uses two number systems. Hours with 시 and counted items with 개, 잔 or 명 normally use native Korean numbers: 세 시, 두 잔, 세 개, 두 개 and 다섯 명. Phone numbers are read digit by digit with Sino-Korean numbers, and 0 is commonly 공. The rewrite writes 세 시 and 두 잔 so the native forms are explicit."
+    },
+    "regionalNote": "The Korean candidates are ko-KR-BongJinNeural (BongJin, male) and ko-KR-GookMinNeural (GookMin, male), both for Korean (Korea). Compare both voices on the Hangul samples. In South Korean usage, phone number digits use Sino-Korean readings such as 공, 일, 이, 삼, 사, 오, 육, 칠, 팔 and 구. Before counters, native numbers take shortened forms: 하나 becomes 한, 둘 becomes 두, 셋 becomes 세 and 넷 becomes 네. Writing those forms in Hangul makes the intended reading clear.",
+    "setup": [
+      "Load the sample with digits and select ko-KR-BongJinNeural or ko-KR-GookMinNeural.",
+      "Listen to 010-2345-6789, 사과 3개, 우유 2개 and 5명.",
+      "Load the rewritten sample and compare 공일공, 세 개, 두 개 and 다섯 명.",
+      "Repeat with the other Korean voice.",
+      "To keep listening to Korean documents or web pages, paste the Hangul sample into a reader extension from the AI Readers catalog and check for a Korean voice. For Korean ChatGPT replies, use GPT Reader on chatgpt.com."
+    ],
+    "faqs": [
+      {
+        "question": "How are Korean phone numbers read aloud?",
+        "answer": "Phone numbers are usually read one digit at a time with Sino-Korean numbers. 010 is 공일공. The rewritten sample spells the full example number as 공일공에 이삼사오에 육칠팔구."
+      },
+      {
+        "question": "Which Korean numbers are used with counters?",
+        "answer": "Counters such as 개, 잔 and 명 use native Korean numbers, with shortened forms before the counter: 두 개, 세 개, 두 잔 and 다섯 명. Hours with 시 also use native numbers, as in 세 시."
+      }
+    ]
+  },
+  {
+    "slug": "persian",
+    "languageName": "Persian",
+    "nativeName": "فارسی",
+    "title": "Persian Text to Speech: RTL Appointments and Numerals | AI Readers",
+    "description": "Listen to Persian text to speech from right to left. Check Persian punctuation, Persian numerals and half-spaces in an appointment.",
+    "h1": "Persian text to speech for right-to-left appointments",
+    "intro": "Hear a Persian appointment with Microsoft neural voices for Iran. Persian is written from right to left and uses its own punctuation and numerals. The samples also contain half-spaces, the invisible separators inside words such as می‌شود and پنج‌شنبه. Check the displayed text and listen to the times and numbers.",
+    "direction": "rtl",
+    "script": "Persian (Arabic-based script)",
+    "samples": [
+      {
+        "label": "Appointment with Persian numerals",
+        "text": "قرار ملاقات شما روز پنج‌شنبه، ساعت ۱۰:۳۰، در ساختمان شمارهٔ ۱۲ ثبت شده است. لطفاً پانزده دقیقه زودتر مراجعه کنید؛ پذیرش از ساعت ۱۰ آغاز می‌شود.",
+        "englishMeaning": "Your appointment is scheduled for Thursday at 10:30 in building number 12. Please arrive fifteen minutes early; reception opens at 10."
+      },
+      {
+        "label": "Appointment reminder with half-spaces and a question",
+        "text": "آیا می‌توانید فردا ساعت ۱۴:۱۵ به دفتر ما بیایید؟ کتاب‌ها و مدارک‌تان را همراه داشته باشید. نشانی ما خیابان ولیعصر، پلاک ۲۵ است.",
+        "englishMeaning": "Can you come to our office tomorrow at 14:15? Please bring your books and documents. Our address is Valiasr Street, number 25."
+      }
+    ],
+    "edgeCase": {
+      "text": "جلسه ساعت ۱۰:۳۰ در اتاق ۱۲ برگزار میشود.",
+      "rewritten": "جلسه ساعت ده‌ و نیم در اتاق دوازده برگزار می‌شود.",
+      "explanation": "The original writes میشود without the half-space that standard Persian spelling places between می and شود. The rewrite uses می‌شود with a half-space (zero-width non-joiner), which keeps the parts visually separate without adding a full space. It also writes the time as ده‌ و نیم, “half past ten”, and the room number as دوازده. Persian punctuation includes the comma ،, the semicolon ؛ and the question mark ؟. Check that these marks appear at the correct end of each right-to-left phrase."
+    },
+    "regionalNote": "The Persian candidates are fa-IR-DilaraNeural (Dilara, female) and fa-IR-FaridNeural (Farid, male), both for Persian (Iran). Persian numerals are ۰, ۱, ۲, ۳, ۴, ۵, ۶, ۷, ۸ and ۹. They differ in shape from some Arabic-Indic digits, notably ۴, ۵ and ۶. Half-spaces appear in verb forms such as می‌شود and می‌توانید, in plural forms such as کتاب‌ها, and in compounds such as پنج‌شنبه. Persian text flows from right to left, while numbers within it read from left to right. Check mixed text such as ساعت ۱۰:۳۰ to confirm the digits appear in order.",
+    "setup": [
+      "Load the appointment and confirm that the editor displays it from right to left.",
+      "Select fa-IR-DilaraNeural or fa-IR-FaridNeural and listen to ۱۰:۳۰, ۱۲ and ۱۰.",
+      "Check the Persian comma ، and semicolon ؛ in the first sample, and the question mark ؟ in the second.",
+      "Compare میشود with می‌شود in the edge case, and listen to the spelled-out time.",
+      "To continue listening to Persian documents or pages, paste the appointment into a reader extension from the AI Readers catalog and check that it displays right-to-left text correctly and offers a Persian voice. For Persian ChatGPT replies, use GPT Reader on chatgpt.com."
+    ],
+    "faqs": [
+      {
+        "question": "What is a half-space in Persian text?",
+        "answer": "A half-space, or zero-width non-joiner, separates parts of a word without inserting a visible space. It appears in می‌شود, می‌توانید, کتاب‌ها and پنج‌شنبه. Standard spelling uses it in these forms."
+      },
+      {
+        "question": "Does Persian text to speech read Persian numerals?",
+        "answer": "The appointment uses Persian numerals such as ۱۰:۳۰ and ۱۲ so you can listen to how the Persian voices read them. If you want a specific spoken time, write it in words, such as ده‌ و نیم for half past ten."
+      }
+    ]
+  },
+  {
+    "slug": "polish",
+    "languageName": "Polish",
+    "nativeName": "Polski",
+    "title": "Polish Text to Speech: ł, ś, Times and Acronyms | AI Readers",
+    "description": "Listen to Polish text to speech with ł and ś, a time expression and acronyms. Compare acronyms with pronunciation-friendly wording.",
+    "h1": "Polish text to speech with ł, ś and acronyms",
+    "intro": "Hear Polish with Microsoft neural voices. The samples include the letters ł and ś, a time written in the 24-hour format and Polish acronyms. Listen to how the letters and acronyms are pronounced, and compare an acronym with a rewritten form.",
+    "direction": "ltr",
+    "script": "Latin with Polish letters",
+    "samples": [
+      {
+        "label": "Meeting time with ł, ś and acronyms",
+        "text": "W środę o godzinie 15:45 spotykamy się przy ulicy Świętokrzyskiej. Proszę przynieść dokument z numerem PESEL i zaświadczenie z ZUS.",
+        "englishMeaning": "On Wednesday at 15:45 we will meet on Świętokrzyska Street. Please bring a document with your PESEL number and a certificate from ZUS."
+      },
+      {
+        "label": "Travel notice with ł and ś",
+        "text": "Pociąg do Łodzi Fabrycznej odjeżdża o godzinie ósmej piętnaście z peronu śląskiego. Prosimy o wcześniejsze przybycie na dworzec.",
+        "englishMeaning": "The train to Łódź Fabryczna departs at 8:15 from the Silesian platform. Please arrive at the station early."
+      }
+    ],
+    "edgeCase": {
+      "text": "Spotkanie PKP i ZUS odbędzie się o 15:45.",
+      "rewritten": "Spotkanie Pe Ka Pe i ZUS-u odbędzie się o godzinie piętnastej czterdzieści pięć.",
+      "explanation": "Polish acronyms are pronounced in different ways. PKP is usually spelled out by letter names, “pe ka pe”. ZUS is pronounced as a word, and in this sentence it takes the genitive ending, ZUS-u, pronounced roughly “zusu”. PESEL is also pronounced as a word, “pesel”. The time 15:45 is “piętnasta czterdzieści pięć”. The letter ł sounds like English w, as in Łodzi, and ś is a soft sound, as in środę and Świętokrzyskiej."
+    },
+    "regionalNote": "The Polish candidates are pl-PL-AgnieszkaNeural (Agnieszka, female) and pl-PL-MarekNeural (Marek, male), both for Polish (Poland). Compare the two voices on the letters ł, ś, ę and ó in words such as Łodzi, środę, Świętokrzyskiej, piętnaście and pociąg. Polish uses the 24-hour clock in formal notices. Street names decline: ulica Świętokrzyska becomes przy ulicy Świętokrzyskiej. Acronyms can also take endings, as in ZUS-u.",
+    "setup": [
+      "Load the meeting sample and select pl-PL-AgnieszkaNeural or pl-PL-MarekNeural.",
+      "Listen to środę, Świętokrzyskiej, 15:45, PESEL and ZUS.",
+      "Play the travel notice and listen to Łodzi and śląskiego.",
+      "Compare the acronym edge case with its rewrite.",
+      "To continue listening to Polish documents or web pages, try a sample in a reader extension from the AI Readers catalog and check for a Polish voice. For Polish answers in ChatGPT, use GPT Reader on chatgpt.com."
+    ],
+    "faqs": [
+      {
+        "question": "How are Polish acronyms such as PKP, ZUS and PESEL pronounced?",
+        "answer": "PKP is normally read by its letter names, “pe ka pe”. ZUS and PESEL are pronounced as words. When ZUS takes a case ending, as in ZUS-u, the ending is pronounced too."
+      },
+      {
+        "question": "How do ł and ś sound in Polish?",
+        "answer": "The letter ł is pronounced like the English w, as in Łódź. The letter ś is a soft, hushed sound, as in środa and Świętokrzyska. Both appear in the samples."
+      }
+    ]
+  },
+  {
+    "slug": "portuguese",
+    "languageName": "Portuguese",
+    "nativeName": "Português",
+    "title": "Portuguese Text to Speech: Brazilian and European Accents | AI Readers",
+    "description": "Compare Brazilian and European Portuguese text to speech on a shopping list with pão, manhã and a price.",
+    "h1": "Portuguese text to speech in Brazilian and European accents",
+    "intro": "Listen to a Portuguese shopping list with Microsoft neural voices for Brazil and Portugal. The list includes pão and manhã, which contain nasal sounds, and a price. Play the same wording with both accents, then compare wording that is typical of each region.",
+    "direction": "ltr",
+    "script": "Latin",
+    "samples": [
+      {
+        "label": "Brazilian shopping list",
+        "text": "Amanhã de manhã vou à padaria comprar dois pães, um quilo de maçãs e um litro de leite. Depois passo no mercado para comprar café. A lista toda deve custar R$ 38,90.",
+        "englishMeaning": "Tomorrow morning I will go to the bakery to buy two loaves of bread, a kilo of apples and a liter of milk. Then I will stop at the market to buy coffee. The whole list should cost R$38.90."
+      },
+      {
+        "label": "European Portuguese shopping list",
+        "text": "Amanhã de manhã vou à padaria comprar dois pães, um quilo de maçãs e um litro de leite. Depois passo no supermercado para comprar café. A lista toda deve custar 38,90 €.",
+        "englishMeaning": "Tomorrow morning I will go to the bakery to buy two loaves of bread, a kilo of apples and a liter of milk. Then I will stop at the supermarket to buy coffee. The whole list should cost €38.90."
+      }
+    ],
+    "edgeCase": {
+      "text": "Amanhã de manhã compro pão por 1,50.",
+      "rewritten": "Amanhã de manhã compro um pão por um euro e cinquenta cêntimos.",
+      "explanation": "The words amanhã, manhã and pão contain nasal vowels marked by ã and ão, and the plural pães uses ãe. The price 1,50 has no currency, so a listener cannot tell whether it is euros or reais. The rewrite names euros and spells out “um euro e cinquenta cêntimos”, which suits Portugal. For Brazil, write “um real e cinquenta centavos”. Listen to the nasal vowels with a Brazilian voice and a Portuguese voice."
+    },
+    "regionalNote": "The Brazilian candidates are pt-BR-AntonioNeural (Antonio, male) and pt-BR-BrendaNeural (Brenda, female). The Portugal candidates are pt-PT-DuarteNeural (Duarte, male) and pt-PT-FernandaNeural (Fernanda, female). Brazilian and European Portuguese differ in vowel pronunciation, rhythm and vocabulary. Brazil uses the real, written R$, and Portugal uses the euro. Vocabulary examples include ônibus in Brazil and autocarro in Portugal for bus, and trem in Brazil and comboio in Portugal for train. Play the first shopping list with voices from both regions to compare accent on identical words such as pão and manhã.",
+    "setup": [
+      "Load the Brazilian shopping list and select pt-BR-AntonioNeural or pt-BR-BrendaNeural.",
+      "Listen to amanhã, manhã, pães, maçãs and R$ 38,90.",
+      "Play the same Brazilian list with pt-PT-DuarteNeural or pt-PT-FernandaNeural to compare accents on the same words.",
+      "Play the European list with a Portugal voice and listen to 38,90 €.",
+      "To keep listening to Portuguese documents or pages, test the shopping list in a reader extension from the AI Readers catalog and check which Portuguese regional voices it offers. For Portuguese ChatGPT replies, use GPT Reader on chatgpt.com."
+    ],
+    "faqs": [
+      {
+        "question": "Can I hear Brazilian and European Portuguese on the same text?",
+        "answer": "Yes. Play the shopping list with a pt-BR voice and a pt-PT voice. Identical words such as pão, manhã and amanhã let you compare the nasal sounds and rhythm of each accent."
+      },
+      {
+        "question": "How are Portuguese prices written in Brazil and Portugal?",
+        "answer": "Both use a comma before the cents. Brazil writes the real as R$ 38,90, and Portugal writes the euro as 38,90 €. Name the currency in words when the symbol could be unclear."
+      }
+    ]
+  },
+  {
+    "slug": "russian",
+    "languageName": "Russian",
+    "nativeName": "Русский",
+    "title": "Russian Text to Speech: Letter ё and Word Stress | AI Readers",
+    "description": "Listen to Russian text to speech in a station announcement. Check the letter ё and words whose stress changes their meaning.",
+    "h1": "Russian text to speech with ё and contextual stress",
+    "intro": "Hear a Russian station announcement with Microsoft neural voices. The samples include the letter ё and words whose stress depends on meaning. Compare text that writes ё with text that replaces it with е, and listen to stress in context.",
+    "direction": "ltr",
+    "script": "Cyrillic",
+    "samples": [
+      {
+        "label": "Station announcement with ё",
+        "text": "Уважаемые пассажиры, поезд прибывает на станцию «Берёзовая Роща». Следующая остановка — платформа «Новые Черёмушки». Выход из вагонов налево. Всё необходимое для поездки можно купить в киоске на платформе.",
+        "englishMeaning": "Dear passengers, the train is arriving at Beryozovaya Roshcha station. The next stop is Novye Cheryomushki platform. Exit from the carriages is on the left. Everything you need for the trip can be bought at the kiosk on the platform."
+      },
+      {
+        "label": "Announcement about a delayed departure",
+        "text": "Внимание! Отправление поезда на Тёплый Стан задерживается на пятнадцать минут. Просим пассажиров оставаться на платформе. Ещё раз благодарим за понимание.",
+        "englishMeaning": "Attention! The departure of the train to Tyoply Stan is delayed by fifteen minutes. Passengers are asked to remain on the platform. Once again, thank you for your understanding."
+      }
+    ],
+    "edgeCase": {
+      "text": "Все уже сели в поезд, и все готово к отправлению. На двери старый замок.",
+      "rewritten": "Все уже сели в поезд, и всё готово к отправлению. На двери старый замóк.",
+      "explanation": "Russian writing often replaces ё with е. Все means “everyone”, while всё means “everything”. The original sentence intends всё готово, “everything is ready”, so the rewrite restores ё. Stress also distinguishes words: зáмок means “castle”, and замóк means “lock”. The context of a door points to замóк, and the acute mark in the rewrite shows that stress. Stress marks are guides for readers; if they affect the audio unexpectedly, remove them and keep the surrounding context."
+    },
+    "regionalNote": "The Russian candidates are ru-RU-DariyaNeural (Dariya, female) and ru-RU-DmitryNeural (Dmitry, male), both for Russian (Russia). Compare them on the station names Берёзовая Роща, Новые Черёмушки and Тёплый Стан, each of which contains ё. The letter ё is always stressed and is pronounced roughly “yo”. Other stress contrasts include мукá, “flour”, and мýка, “torment”. Writing ё where it belongs and keeping ambiguous words in a clear sentence helps the intended reading.",
+    "setup": [
+      "Load the station announcement and select ru-RU-DariyaNeural or ru-RU-DmitryNeural.",
+      "Listen to Берёзовая, Черёмушки and Всё.",
+      "Play the delayed-departure announcement and listen to Тёплый and Ещё.",
+      "Compare the edge case with and without ё and the stress mark.",
+      "To continue listening to Russian documents or web pages, paste an announcement into a reader extension from the AI Readers catalog and check for a Russian voice. For Russian ChatGPT answers, use GPT Reader on chatgpt.com."
+    ],
+    "faqs": [
+      {
+        "question": "Does it matter if Russian text uses е instead of ё?",
+        "answer": "It can. Все means “everyone” and всё means “everything”. Writing ё shows the intended word and its pronunciation. The station names in the samples also use ё."
+      },
+      {
+        "question": "How can context help with Russian stress?",
+        "answer": "Some words differ only by stress. Замок on a door is замóк, “lock”, while a castle is зáмок. A sentence that makes the meaning clear helps identify the intended stress."
+      }
+    ]
+  },
+  {
+    "slug": "spanish",
+    "languageName": "Spanish",
+    "nativeName": "Español",
+    "title": "Spanish Text to Speech: Mexican and Spain Voices | AI Readers",
+    "description": "Compare Spanish text to speech from Mexico and Spain with a train announcement containing gracias, estación and an inverted question.",
+    "h1": "Spanish text to speech with Mexican and Spain voices",
+    "intro": "Listen to a Spanish train announcement with Microsoft neural voices for Mexico and Spain. The announcement includes gracias, estación and a question that begins with an inverted question mark. Play it with both regional voices to compare pronunciation.",
+    "direction": "ltr",
+    "script": "Latin",
+    "samples": [
+      {
+        "label": "Train announcement with an inverted question",
+        "text": "Atención, pasajeros: el tren con destino a la estación de Atocha saldrá del andén número cuatro en cinco minutos. ¿Han revisado todos su equipaje antes de subir? Gracias por viajar con nosotros.",
+        "englishMeaning": "Attention, passengers: the train to Atocha station will leave from platform number four in five minutes. Have you all checked your luggage before boarding? Thank you for traveling with us."
+      },
+      {
+        "label": "Station announcement in Mexico",
+        "text": "Pasajeros con destino a la estación Buenavista, favor de acercarse al andén dos. ¿Necesitan ayuda con sus maletas? Nuestro personal está a su disposición. Gracias por su preferencia.",
+        "englishMeaning": "Passengers traveling to Buenavista station, please go to platform two. Do you need help with your bags? Our staff is available to assist you. Thank you for choosing us."
+      }
+    ],
+    "edgeCase": {
+      "text": "Han revisado su equipaje. Gracias.",
+      "rewritten": "¿Han revisado su equipaje? Gracias.",
+      "explanation": "Spanish questions that do not begin with a question word can have the same words as statements. The opening inverted question mark ¿ signals a question from the start, which supports rising question intonation. Without it, “Han revisado su equipaje” can sound like the statement “You have checked your luggage.” The words gracias and estación contain c before i, which is pronounced like s in Mexico and most of Latin America, and like the th in English “think” in much of Spain. Listen to both regional voices on these words."
+    },
+    "regionalNote": "The Mexico candidates are es-MX-BeatrizNeural (Beatriz, female) and es-MX-CandelaNeural (Candela, female). The Spain candidates are es-ES-AbrilNeural (Abril, female) and es-ES-AlvaroNeural (Álvaro, male). In most of Spain, z and c before e or i are pronounced with a th sound, as in estación, gracias and cinco. In Mexico and Latin America, these are pronounced as s. Spain commonly uses vosotros for informal plural “you”, while Latin America uses ustedes. Play the same announcement with a Mexican and a Spain voice to hear the difference.",
+    "setup": [
+      "Load the Atocha announcement and select es-MX-BeatrizNeural or es-MX-CandelaNeural.",
+      "Listen to estación, gracias, cinco and the question ¿Han revisado todos su equipaje antes de subir?",
+      "Play the same announcement with es-ES-AbrilNeural or es-ES-AlvaroNeural.",
+      "Play the Buenavista announcement with both regions, then compare the question with and without ¿.",
+      "To keep listening to Spanish articles or documents, try the announcement in a reader extension from the AI Readers catalog and check for the regional Spanish voice you prefer. For Spanish ChatGPT replies, use GPT Reader on chatgpt.com."
+    ],
+    "faqs": [
+      {
+        "question": "How do Mexican and Spain voices differ on gracias and estación?",
+        "answer": "Mexican Spanish pronounces the c before i in gracias and estación as s. Much of Spain pronounces it like the th in “think”. Play the announcement with es-MX and es-ES voices to compare."
+      },
+      {
+        "question": "Why does the inverted question mark matter?",
+        "answer": "The mark ¿ shows from the beginning that a sentence is a question. A question such as ¿Han revisado su equipaje? has the same words as a statement apart from punctuation, so the punctuation helps indicate question intonation."
+      }
+    ]
+  },
+  {
+    "slug": "tamil",
+    "languageName": "Tamil",
+    "nativeName": "தமிழ்",
+    "title": "Tamil Text to Speech: India and Sri Lanka Voices | AI Readers",
+    "description": "Compare Tamil text to speech with voices from India and Sri Lanka. Hear a family message in Tamil script and a sentence with a mixed-language name.",
+    "h1": "Tamil text to speech for family messages and names",
+    "intro": "Listen to Tamil with Microsoft neural voices for India and Sri Lanka. One sample is a family message written entirely in Tamil script. The other includes personal names written in Latin letters. Compare how the regional voices read both kinds of text.",
+    "direction": "ltr",
+    "script": "Tamil, with Latin-script names for comparison",
+    "samples": [
+      {
+        "label": "Family message in Tamil script",
+        "text": "அம்மா, நான் இன்று மாலை ஏழு மணிக்கு வீட்டுக்கு வந்துவிடுவேன். அண்ணன் வந்தால், இரவு உணவை அவருடன் சேர்ந்து சாப்பிடுவோம் என்று சொல்லுங்கள். அப்பாவுக்கும் என் வணக்கத்தைத் தெரிவியுங்கள்.",
+        "englishMeaning": "Mother, I will come home at seven this evening. If elder brother comes, tell him that we will have dinner together with him. Please also give my regards to Father."
+      },
+      {
+        "label": "Message with mixed-language names",
+        "text": "இன்று மாலை Rahul மற்றும் Priya நம் வீட்டுக்கு வருகிறார்கள். அவர்கள் Microsoft Teams மூலம் அனுப்பிய புகைப்படங்களைப் பார்க்க விரும்புகிறார்கள். தயவுசெய்து தேநீர் தயாராக வையுங்கள்.",
+        "englishMeaning": "This evening Rahul and Priya are coming to our house. They want to see the photos they sent through Microsoft Teams. Please keep tea ready."
+      }
+    ],
+    "edgeCase": {
+      "text": "நாளை காலை Priya வீட்டுக்கு வருவார்.",
+      "rewritten": "நாளை காலை பிரியா வீட்டுக்கு வருவார்.",
+      "explanation": "The name Priya is written in Latin letters inside a Tamil sentence. Writing it in Tamil script as பிரியா gives the Tamil voice the spelling in its own script. Listen to both versions and keep the spelling that sounds closer to the name as you say it. The respectful verb வருவார் agrees with a person addressed politely."
+    },
+    "regionalNote": "The India candidates are ta-IN-PallaviNeural (Pallavi, female) and ta-IN-ValluvarNeural (Valluvar, male). The Sri Lanka candidates are ta-LK-KumarNeural (Kumar, male) and ta-LK-SaranyaNeural (Saranya, female). Tamil is spoken in Tamil Nadu and elsewhere in India, and in Sri Lanka, and pronunciation and vocabulary can vary between these communities. Play the family message with an Indian voice and a Sri Lankan voice to compare them. Names and product names such as Rahul, Priya and Microsoft Teams often appear in Latin letters in Tamil messages; Tamil-script spellings such as ராகுல் and பிரியா are an alternative.",
+    "setup": [
+      "Load the family message and select ta-IN-PallaviNeural or ta-IN-ValluvarNeural.",
+      "Listen to the Tamil-script message, including அம்மா, அண்ணன் and அப்பா.",
+      "Play the same message with ta-LK-KumarNeural or ta-LK-SaranyaNeural.",
+      "Play the mixed-name message and compare Priya with பிரியா.",
+      "To continue listening to Tamil documents or web pages, paste the family message into a reader extension from the AI Readers catalog and check for a Tamil voice. For Tamil answers from ChatGPT, use GPT Reader on chatgpt.com."
+    ],
+    "faqs": [
+      {
+        "question": "Can I compare Tamil voices from India and Sri Lanka?",
+        "answer": "Yes. Use ta-IN-PallaviNeural or ta-IN-ValluvarNeural for India, and ta-LK-KumarNeural or ta-LK-SaranyaNeural for Sri Lanka. Play the same family message with each."
+      },
+      {
+        "question": "Should names in a Tamil message stay in Latin letters?",
+        "answer": "Both forms occur. A Latin-script name such as Priya can be written in Tamil as பிரியா. Compare the two spellings with the Tamil voice and choose the one that matches the pronunciation you want."
+      }
+    ]
+  },
+  {
+    "slug": "telugu",
+    "languageName": "Telugu",
+    "nativeName": "తెలుగు",
+    "title": "Telugu Text to Speech: Invitations, Dates and Initials | AI Readers",
+    "description": "Listen to a Telugu event invitation with a date and a name initial, then compare the initial with its expanded name.",
+    "h1": "Telugu text to speech for invitations and initials",
+    "intro": "Hear a Telugu event invitation with Microsoft neural voices. The invitation includes a date and a personal name that begins with an initial. Compare the initial with a version that writes the full name, so you can hear how each form is spoken.",
+    "direction": "ltr",
+    "script": "Telugu",
+    "samples": [
+      {
+        "label": "Invitation with a date and an initial",
+        "text": "శ్రీ కె. రామారావు గారి నూతన గృహప్రవేశ కార్యక్రమం 2026 జనవరి 18న ఉదయం 10 గంటలకు జరుగుతుంది. మీరు కుటుంబ సమేతంగా విచ్చేసి నూతన దంపతులను ఆశీర్వదించవలసిందిగా ఆహ్వానిస్తున్నాము.",
+        "englishMeaning": "The housewarming ceremony of Sri K. Ramarao will take place on January 18, 2026, at 10 in the morning. We invite you to attend with your family and bless the couple in their new home."
+      },
+      {
+        "label": "The invitation with the initial expanded",
+        "text": "శ్రీ కృష్ణ రామారావు గారి నూతన గృహప్రవేశ కార్యక్రమం రెండు వేల ఇరవై ఆరు, జనవరి పద్దెనిమిదిన ఉదయం పది గంటలకు జరుగుతుంది. మీరు కుటుంబ సమేతంగా విచ్చేసి నూతన దంపతులను ఆశీర్వదించవలసిందిగా ఆహ్వానిస్తున్నాము.",
+        "englishMeaning": "The housewarming ceremony of Sri Krishna Ramarao will take place on January 18, 2026, at 10 in the morning. We invite you to attend with your family and bless the couple in their new home."
+      }
+    ],
+    "edgeCase": {
+      "text": "ఈ కార్యక్రమానికి శ్రీ కె. రామారావు గారు ముఖ్య అతిథిగా వస్తారు.",
+      "rewritten": "ఈ కార్యక్రమానికి శ్రీ కృష్ణ రామారావు గారు ముఖ్య అతిథిగా వస్తారు.",
+      "explanation": "Telugu names often begin with an initial that stands for a family name, village name or another given name. కె. is the Telugu letter name for K and is read as that letter. An initial alone does not reveal the full name. In this example, కె. stands for కృష్ణ, so the rewrite uses కృష్ణ రామారావు. Expand an initial only when you know the name it represents. The second sample also writes the date and time in words: రెండు వేల ఇరవై ఆరు, జనవరి పద్దెనిమిదిన and పది గంటలకు."
+    },
+    "regionalNote": "The Telugu candidates are te-IN-MohanNeural (Mohan, male) and te-IN-ShrutiNeural (Shruti, female), both for Telugu (India). Compare the two voices on the invitation, the date 2026 జనవరి 18న and the initial కె. Telugu is spoken mainly in Andhra Pradesh and Telangana, with regional differences in everyday speech. Formal invitations commonly use respectful forms such as గారు and విచ్చేయవలసిందిగా. Initials are written in Telugu letters, such as కె., or sometimes in Latin letters, such as K.",
+    "setup": [
+      "Load the invitation with the initial and select te-IN-MohanNeural or te-IN-ShrutiNeural.",
+      "Listen to కె. రామారావు, the date 2026 జనవరి 18న and ఉదయం 10 గంటలకు.",
+      "Load the expanded invitation and compare కృష్ణ రామారావు and the date written in words.",
+      "Repeat with the other Telugu voice.",
+      "To keep listening to Telugu documents or web pages, try the invitation in a reader extension from the AI Readers catalog and check for a Telugu voice. For Telugu ChatGPT replies, use GPT Reader on chatgpt.com."
+    ],
+    "faqs": [
+      {
+        "question": "How is an initial such as కె. read in a Telugu name?",
+        "answer": "కె. is read as the name of the Telugu letter for K. It does not show the full name behind it. If you know that name, write it out, as కృష్ణ రామారావు does in the expanded invitation."
+      },
+      {
+        "question": "Can I write the invitation date in Telugu words?",
+        "answer": "Yes. The expanded sample writes 2026 జనవరి 18న as రెండు వేల ఇరవై ఆరు, జనవరి పద్దెనిమిదిన, and 10 గంటలకు as పది గంటలకు. Compare it with the numeric version."
+      }
+    ]
+  },
+  {
+    "slug": "thai",
+    "languageName": "Thai",
+    "nativeName": "ภาษาไทย",
+    "title": "Thai Text to Speech: Phrase Boundaries and Thai Digits | AI Readers",
+    "description": "Listen to a Thai travel notice with Thai digits. Compare text without spaces and text separated into phrases to hear the pauses.",
+    "h1": "Thai text to speech for phrase boundaries and Thai digits",
+    "intro": "Hear a short Thai travel notice with Microsoft neural voices. Thai is usually written without spaces between words, and spaces can mark boundaries between phrases. Compare a continuous notice with a version divided into phrases, and listen to the Thai digits.",
+    "direction": "ltr",
+    "script": "Thai",
+    "samples": [
+      {
+        "label": "Travel notice without added phrase spacing",
+        "text": "ประกาศการเดินทางรถโดยสารเที่ยวเวลา๑๔.๓๐น.จะออกจากชานชาลาที่๓กรุณามาถึงก่อนเวลาออกเดินทางอย่างน้อย๑๕นาทีและเตรียมตั๋วโดยสารให้พร้อม",
+        "englishMeaning": "Travel announcement: the bus departing at 14:30 will leave from platform 3. Please arrive at least 15 minutes before departure and have your ticket ready."
+      },
+      {
+        "label": "The same notice divided into phrases",
+        "text": "ประกาศการเดินทาง รถโดยสารเที่ยวเวลา ๑๔.๓๐ น. จะออกจากชานชาลาที่ ๓ กรุณามาถึงก่อนเวลาออกเดินทางอย่างน้อย ๑๕ นาที และเตรียมตั๋วโดยสารให้พร้อม",
+        "englishMeaning": "Travel announcement: the bus departing at 14:30 will leave from platform 3. Please arrive at least 15 minutes before departure and have your ticket ready."
+      }
+    ],
+    "edgeCase": {
+      "text": "รถไฟออกเวลา ๑๖.๔๕ น. จากชานชาลาที่ ๕",
+      "rewritten": "รถไฟออก เวลา สิบหก นาฬิกา สี่สิบห้า นาที จากชานชาลาที่ ห้า",
+      "explanation": "Thai digits ๐ ๑ ๒ ๓ ๔ ๕ ๖ ๗ ๘ ๙ correspond to 0 through 9. The abbreviation น. after a time stands for นาฬิกา, “o’clock”. The rewrite writes the time in Thai words, สิบหก นาฬิกา สี่สิบห้า นาที, “sixteen hours forty-five minutes”, and the platform number as ห้า. Spaces separate the phrases so you can compare pauses with the original."
+    },
+    "regionalNote": "The Thai candidates are th-TH-AcharaNeural (Achara, female) and th-TH-NiwatNeural (Niwat, male), both for Thai (Thailand). Thai writing does not put spaces between individual words. Spaces usually separate phrases, clauses or sentences, and they can influence where a reader pauses. Compare the two versions of the notice to hear whether the spacing changes the phrasing. Thai notices may use Thai digits or Arabic digits such as 14.30; both represent the same numbers. Thai is a tonal language, and tone marks appear in words such as นั่ง and ห้า.",
+    "setup": [
+      "Load the continuous travel notice and select th-TH-AcharaNeural or th-TH-NiwatNeural.",
+      "Listen to ๑๔.๓๐, ๓ and ๑๕, and note where the voice pauses.",
+      "Load the notice divided into phrases and compare the pauses.",
+      "Play the edge case and its word-based rewrite with the other Thai voice.",
+      "To continue listening to Thai documents or web pages, paste the notice into a reader extension from the AI Readers catalog and check for a Thai voice. For Thai replies in ChatGPT, use GPT Reader on chatgpt.com."
+    ],
+    "faqs": [
+      {
+        "question": "Why add spaces to Thai text before listening?",
+        "answer": "Thai does not separate words with spaces, but spaces can divide phrases. Adding them at phrase boundaries in a notice can change where pauses fall. Compare the continuous and spaced samples to hear the difference."
+      },
+      {
+        "question": "What do Thai digits such as ๑๔.๓๐ mean?",
+        "answer": "Thai digits have the same values as Arabic digits: ๑๔.๓๐ is 14.30. The abbreviation น. after the time means นาฬิกา. The rewrite spells the time out as สิบหก นาฬิกา สี่สิบห้า นาที."
+      }
+    ]
+  },
+  {
+    "slug": "turkish",
+    "languageName": "Turkish",
+    "nativeName": "Türkçe",
+    "title": "Turkish Text to Speech: Dotted i and Place-Name Suffixes | AI Readers",
+    "description": "Listen to Turkish text to speech with dotted and dotless i and suffixes attached to place names such as İstanbul and Diyarbakır.",
+    "h1": "Turkish text to speech for dotted i and place names",
+    "intro": "Hear Turkish travel text with Microsoft neural voices. Turkish distinguishes the dotted i and the dotless ı, including in capital letters. The samples attach suffixes to place names, where an apostrophe separates the name from its ending.",
+    "direction": "ltr",
+    "script": "Latin with Turkish letters",
+    "samples": [
+      {
+        "label": "Place names with suffixes and both forms of i",
+        "text": "İzmir'den İstanbul'a giden otobüs yarın sabah yola çıkacak. Yolcuların bir kısmı Iğdır'dan gelecek ve Diyarbakır'daki aktarma noktasında otobüse binecek.",
+        "englishMeaning": "The bus from İzmir to İstanbul will depart tomorrow morning. Some of the passengers will come from Iğdır and will board the bus at the transfer point in Diyarbakır."
+      },
+      {
+        "label": "City notice with dotted and dotless i",
+        "text": "Ilık bir ilkbahar sabahında İzmir'in kıyısında yürüyüş yaptık. Ardından İstanbul'daki arkadaşlarımızı arayıp ışıklar içindeki şehri anlattık.",
+        "englishMeaning": "On a warm spring morning, we walked along the shore of İzmir. Afterwards, we called our friends in İstanbul and told them about the city full of lights."
+      }
+    ],
+    "edgeCase": {
+      "text": "Yarın ISTANBUL'A ve IZMIR'E gideceğiz, sonra DIYARBAKIR'DAN döneceğiz.",
+      "rewritten": "Yarın İstanbul'a ve İzmir'e gideceğiz, sonra Diyarbakır'dan döneceğiz.",
+      "explanation": "Turkish has two separate letters: dotted i/İ and dotless ı/I. The capital of dotted i is İ, and the capital of dotless ı is I. Writing ISTANBUL and IZMIR with a dotless capital I changes the letter, because the city names begin with İ: İstanbul and İzmir. Uppercase text can also hide the distinction in suffixes. The rewrite restores İstanbul'a, İzmir'e and Diyarbakır'dan. Suffix vowels follow vowel harmony: İstanbul'a, İzmir'e, Iğdır'dan and Diyarbakır'daki."
+    },
+    "regionalNote": "The Turkish candidates are tr-TR-AhmetNeural (Ahmet, male) and tr-TR-EmelNeural (Emel, female), both for Turkish (Türkiye). Compare them on İzmir, İstanbul, Iğdır, Ilık, ışıklar and Diyarbakır. Dotted i is pronounced like the i in “machine”, and dotless ı is a vowel farther back in the mouth. In Turkish spelling, proper names take an apostrophe before suffixes: İstanbul'a means “to İstanbul”, and İzmir'den means “from İzmir”. Other Turkish letters in the samples include ğ, ş, ç and ı.",
+    "setup": [
+      "Load the travel sample and select tr-TR-AhmetNeural or tr-TR-EmelNeural.",
+      "Listen to İzmir'den, İstanbul'a, Iğdır'dan and Diyarbakır'daki.",
+      "Play the city notice and compare Ilık and ışıklar with İzmir'in and İstanbul'daki.",
+      "Compare the uppercase edge case with its corrected rewrite.",
+      "To continue listening to Turkish documents or web pages, paste a sample into a reader extension from the AI Readers catalog and check for a Turkish voice. For Turkish answers from ChatGPT, use GPT Reader on chatgpt.com."
+    ],
+    "faqs": [
+      {
+        "question": "Why does the difference between İ and I matter in Turkish?",
+        "answer": "They are capitals of different letters. İ is the capital of dotted i, and I is the capital of dotless ı. İstanbul and İzmir begin with İ, so writing them as ISTANBUL and IZMIR substitutes the dotless letter."
+      },
+      {
+        "question": "How are suffixes written on Turkish place names?",
+        "answer": "An apostrophe separates a proper name from its suffix, as in İstanbul'a, İzmir'den and Diyarbakır'daki. The suffix vowel changes to harmonize with the vowels of the name."
+      }
+    ]
+  },
+  {
+    "slug": "ukrainian",
+    "languageName": "Ukrainian",
+    "nativeName": "Українська",
+    "title": "Ukrainian Text to Speech: Apostrophes and Place Names | AI Readers",
+    "description": "Listen to a Ukrainian travel announcement with an apostrophe and place names such as Кам’янець-Подільський, Львів and Київ.",
+    "h1": "Ukrainian text to speech for travel announcements",
+    "intro": "Hear an original Ukrainian travel announcement with Microsoft neural voices. The announcement includes the Ukrainian apostrophe and several place names. Listen to how the apostrophe separates sounds and how the place names are pronounced in their grammatical forms.",
+    "direction": "ltr",
+    "script": "Cyrillic (Ukrainian)",
+    "samples": [
+      {
+        "label": "Bus announcement with an apostrophe and place names",
+        "text": "Шановні пасажири, автобус до Кам’янця-Подільського вирушає о п’ятнадцятій годині з п’ятої платформи. Дорогою автобус зупиниться у Львові та Тернополі. Просимо завчасно зайняти свої місця.",
+        "englishMeaning": "Dear passengers, the bus to Kamianets-Podilskyi departs at three in the afternoon from platform five. On the way, the bus will stop in Lviv and Ternopil. Please take your seats in advance."
+      },
+      {
+        "label": "Train announcement with Ukrainian cities",
+        "text": "Поїзд сполученням Київ — Ужгород прибуває на другу колію. Наступна зупинка — станція Львів. Пасажирам до Зв’ягеля слід пересісти на приміський поїзд.",
+        "englishMeaning": "The Kyiv–Uzhhorod train is arriving on track two. The next stop is Lviv station. Passengers traveling to Zviahel should change to a suburban train."
+      }
+    ],
+    "edgeCase": {
+      "text": "Автобус до Камянця-Подільського вирушає о пятнадцятій годині.",
+      "rewritten": "Автобус до Кам’янця-Подільського вирушає о п’ятнадцятій годині.",
+      "explanation": "The Ukrainian apostrophe shows that the preceding consonant is pronounced separately from the following iotated vowel, which keeps its y sound. Кам’янця and п’ятнадцятій need the apostrophe. Omitting it, as in Камянця and пятнадцятій, is a spelling error and can change how the syllables are read. Place names also change form by case: Кам’янець-Подільський becomes до Кам’янця-Подільського, and Львів becomes у Львові."
+    },
+    "regionalNote": "The Ukrainian candidates are uk-UA-OstapNeural (Ostap, male) and uk-UA-PolinaNeural (Polina, female), both for Ukrainian (Ukraine). Listen to the apostrophe in Кам’янця, п’ятнадцятій, п’ятої and Зв’ягеля. Ukrainian uses letters that distinguish it from Russian, including і, ї, є and ґ. Ukrainian city names have Ukrainian forms, such as Київ, Львів, Харків and Ужгород. Use these forms in Ukrainian text. Apostrophes may appear as ’, ' or ʼ; use one form consistently.",
+    "setup": [
+      "Load the bus announcement and select uk-UA-OstapNeural or uk-UA-PolinaNeural.",
+      "Listen to Кам’янця-Подільського, п’ятнадцятій, п’ятої, Львові and Тернополі.",
+      "Play the train announcement and listen to Київ, Ужгород, Львів and Зв’ягеля.",
+      "Compare the edge case without apostrophes with the corrected rewrite.",
+      "To continue listening to Ukrainian documents or web pages, try an announcement in a reader extension from the AI Readers catalog and check for a Ukrainian voice. For Ukrainian ChatGPT replies, use GPT Reader on chatgpt.com."
+    ],
+    "faqs": [
+      {
+        "question": "What does the apostrophe do in Ukrainian?",
+        "answer": "It separates a consonant from a following iotated vowel such as я, ю, є or ї, so the vowel keeps its y sound. It appears in п’ять, Кам’янець and Зв’ягель."
+      },
+      {
+        "question": "Why do Ukrainian place names change endings in announcements?",
+        "answer": "Ukrainian nouns decline according to their role in the sentence. “To Kamianets-Podilskyi” is до Кам’янця-Подільського, and “in Lviv” is у Львові. The announcements use these grammatical forms."
+      }
+    ]
+  },
+  {
+    "slug": "urdu",
+    "languageName": "Urdu",
+    "nativeName": "اردو",
+    "title": "Urdu Text to Speech: Pakistan and India Voices | AI Readers",
+    "description": "Listen to a right-to-left Urdu greeting with a time and place name. Compare Urdu-script and Roman Urdu, and check mixed digits.",
+    "h1": "Urdu text to speech in right-to-left Urdu script",
+    "intro": "Hear an Urdu greeting with Microsoft neural voices for Pakistan and India. The greeting is written in Urdu script from right to left and includes a time and a place name. Compare it with Roman Urdu, and check how digits appear and sound inside right-to-left text.",
+    "direction": "rtl",
+    "script": "Urdu (Perso-Arabic script), with Roman Urdu for comparison",
+    "samples": [
+      {
+        "label": "Urdu-script greeting with a time and place",
+        "text": "السلام علیکم! ہماری ملاقات کل شام 5:30 بجے لاہور کے گلبرگ میں ہوگی۔ براہِ کرم وقت پر تشریف لائیں اور اپنے ساتھ ضروری دستاویزات لے آئیں۔",
+        "englishMeaning": "Peace be upon you! Our meeting will be tomorrow at 5:30 in the evening in Gulberg, Lahore. Please come on time and bring the necessary documents with you."
+      },
+      {
+        "label": "The same greeting with Urdu digits",
+        "text": "السلام علیکم! ہماری ملاقات کل شام ۵:۳۰ بجے لاہور کے گلبرگ میں ہوگی۔ براہِ کرم وقت پر تشریف لائیں اور اپنے ساتھ ضروری دستاویزات لے آئیں۔",
+        "englishMeaning": "Peace be upon you! Our meeting will be tomorrow at 5:30 in the evening in Gulberg, Lahore. Please come on time and bring the necessary documents with you."
+      }
+    ],
+    "edgeCase": {
+      "text": "Assalam o alaikum! Humari mulaqat kal shaam 5:30 baje Lahore ke Gulberg mein hogi.",
+      "rewritten": "السلام علیکم! ہماری ملاقات کل شام ساڑھے پانچ بجے لاہور کے گلبرگ میں ہوگی۔",
+      "explanation": "Roman Urdu writes Urdu with Latin letters, and spellings vary: mulaqat, mulaaqat and mulaqaat can represent the same word. Latin spelling does not reliably show Urdu vowel length or consonants such as ق and خ. The rewrite uses Urdu script and writes the time as ساڑھے پانچ بجے, “half past five”. Urdu sentences end with the Urdu full stop ۔. In right-to-left text, check that digits such as 5:30 remain in left-to-right order."
+    },
+    "regionalNote": "The Pakistan candidates are ur-PK-AsadNeural (Asad, male) and ur-PK-UzmaNeural (Uzma, female). The India candidates are ur-IN-GulNeural (Gul, female) and ur-IN-SalmanNeural (Salman, male). Urdu is written from right to left in a Perso-Arabic script. Play the greeting with a Pakistan voice and an India voice to compare regional pronunciation. The first sample uses Western digits, 5:30, and the second uses Urdu digits, ۵:۳۰. Both appear inside right-to-left text, so check their order on screen and listen to how each is read. Roman Urdu is common in messages, but Urdu script represents pronunciation more consistently.",
+    "setup": [
+      "Load the Urdu-script greeting and confirm that it is displayed from right to left.",
+      "Select ur-PK-AsadNeural or ur-PK-UzmaNeural and listen to السلام علیکم, 5:30, لاہور and گلبرگ.",
+      "Check that the digits in 5:30 appear in order, then play the version with ۵:۳۰.",
+      "Play both versions with ur-IN-GulNeural or ur-IN-SalmanNeural, and compare the Roman Urdu edge case with its Urdu-script rewrite.",
+      "To continue listening to Urdu documents or web pages, paste the greeting into a reader extension from the AI Readers catalog and check right-to-left display and the availability of an Urdu voice. For Urdu replies in ChatGPT, use GPT Reader on chatgpt.com."
+    ],
+    "faqs": [
+      {
+        "question": "Can Urdu text to speech read Roman Urdu?",
+        "answer": "You can enter Roman Urdu, but its spelling is inconsistent and omits distinctions that Urdu script shows. Compare the Roman Urdu example with the Urdu-script rewrite, and use Urdu script when pronunciation matters."
+      },
+      {
+        "question": "How do digits behave in right-to-left Urdu text?",
+        "answer": "Urdu runs from right to left, while a number such as 5:30 is read from left to right. Check that mixed digits display in the intended order. The samples include Western digits 5:30 and Urdu digits ۵:۳۰ for comparison."
+      }
+    ]
+  },
+  {
+    "slug": "vietnamese",
+    "languageName": "Vietnamese",
+    "nativeName": "Tiếng Việt",
+    "title": "Vietnamese Text to Speech: Tone Marks in a Market Dialogue | AI Readers",
+    "description": "Listen to Vietnamese text to speech in a short market conversation. Hear how tone marks distinguish words such as ma, má, mà and mạ.",
+    "h1": "Vietnamese text to speech with tone marks",
+    "intro": "Hear a Vietnamese market conversation with Microsoft neural voices. Vietnamese uses tone marks and vowel marks that change the meaning of words. Listen to the tones in the conversation, then compare words that differ only by their marks.",
+    "direction": "ltr",
+    "script": "Latin with Vietnamese diacritics",
+    "samples": [
+      {
+        "label": "Market conversation about tomatoes",
+        "text": "— Chị ơi, một cân cà chua này giá bao nhiêu ạ?\n— Dạ, ba mươi nghìn đồng một cân. Hôm nay cà chua còn tươi lắm, chị mua thêm nhé.\n— Vâng, chị bán cho em hai cân và thêm một bó rau muống ạ.",
+        "englishMeaning": "“Excuse me, how much is a kilo of these tomatoes?” “Thirty thousand dong per kilo. The tomatoes are very fresh today, so please buy some more.” “All right, please give me two kilos and a bunch of water spinach.”"
+      },
+      {
+        "label": "Market conversation about fruit",
+        "text": "— Bác ơi, xoài này ngọt không ạ?\n— Ngọt lắm cháu ạ, xoài chín cây đấy. Mỗi cân bốn mươi lăm nghìn đồng.\n— Thế bác cân cho cháu một cân rưỡi nhé. Cảm ơn bác.",
+        "englishMeaning": "“Uncle, are these mangoes sweet?” “Very sweet, dear, these mangoes ripened on the tree. Forty-five thousand dong per kilo.” “Then please weigh one and a half kilos for me. Thank you.”"
+      }
+    ],
+    "edgeCase": {
+      "text": "Ma, má, mà, mả, mã và mạ là sáu tiếng khác nhau.",
+      "rewritten": "Con ma trong truyện làm mọi người sợ. Má của em bị đau. Trời mưa mà em vẫn đi chợ. Ngôi mả nằm ở cuối làng. Con mã trong bàn cờ đã bị ăn. Mạ non đang xanh trên ruộng.",
+      "explanation": "Vietnamese has six tones. The syllables ma, má, mà, mả, mã and mạ share the same letters and differ by tone: ma can mean “ghost”, má “cheek” or “mother”, mà “but”, mả “tomb”, mã “horse” in chess or “code”, and mạ “rice seedling”. The rewrite places each word in a sentence that shows its meaning. Vowel marks also matter: a, ă and â are different vowels, as are o, ô and ơ, and u and ư. Keep all tone and vowel marks when entering Vietnamese."
+    },
+    "regionalNote": "The Vietnamese candidates are vi-VN-HoaiMyNeural (Hoài My, female) and vi-VN-NamMinhNeural (Nam Minh, male), both for Vietnamese (Vietnam). Northern, central and southern Vietnamese differ in pronunciation, including how some tones and consonants are realized. Both candidates use the vi-VN locale, so compare them as two voices rather than as labeled regional accents. The market conversations use polite particles such as ạ and nhé, and forms of address such as chị and bác. Prices are given in đồng, as in ba mươi nghìn đồng.",
+    "setup": [
+      "Load the tomato conversation and select vi-VN-HoaiMyNeural or vi-VN-NamMinhNeural.",
+      "Listen to the tone marks in cà chua, bao nhiêu, tươi and rau muống.",
+      "Play the mango conversation with the other Vietnamese voice.",
+      "Compare the six syllables ma, má, mà, mả, mã and mạ with the sentences that place each one in context.",
+      "To continue listening to Vietnamese documents or web pages, paste a conversation into a reader extension from the AI Readers catalog and check for a Vietnamese voice. For Vietnamese ChatGPT answers, use GPT Reader on chatgpt.com."
+    ],
+    "faqs": [
+      {
+        "question": "Why are tone marks important in Vietnamese text to speech?",
+        "answer": "Tone marks distinguish words with the same letters. Ma, má, mà, mả, mã and mạ have different meanings. Missing or incorrect marks can change the word that is read."
+      },
+      {
+        "question": "What should I listen for in the Vietnamese market conversation?",
+        "answer": "Listen to tones and vowel marks in words such as cà chua, xoài, ngọt, nghìn and đồng, and to the polite particles ạ and nhé. Compare both Vietnamese voices on the same conversation."
+      }
+    ]
+  }
+]

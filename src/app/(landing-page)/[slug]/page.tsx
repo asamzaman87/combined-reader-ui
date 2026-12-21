@@ -7,6 +7,9 @@ import {
   SEO_FUNNEL_PAGES,
 } from "@/data/seo-funnel-pages";
 import { notFound } from "next/navigation";
+import { Container, Stack } from "@mui/material";
+import ReviewSections from "@/components/review/review-sections";
+import { reviewFor } from "@/data/review-content";
 
 export function generateStaticParams() {
   return [
@@ -56,7 +59,19 @@ export default function SlugPage({
 }) {
   const extension = getExtensionBySlug(params.slug);
   if (extension) {
-    return <ExtensionDetail extension={extension} />;
+    const sections = reviewFor(`/${extension.slug}`);
+    return (
+      <>
+        <ExtensionDetail extension={extension} />
+        {sections.length > 0 && (
+          <Container maxWidth="md" sx={{ pb: { xs: 6, sm: 10 } }}>
+            <Stack spacing={4}>
+              <ReviewSections sections={sections} />
+            </Stack>
+          </Container>
+        )}
+      </>
+    );
   }
 
   const funnel = getFunnelBySlug(params.slug);
@@ -81,6 +96,13 @@ export default function SlugPage({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
         />
         <FunnelPageView page={funnel} />
+        {reviewFor(`/${funnel.slug}`).length > 0 && (
+          <Container maxWidth="md" sx={{ pb: { xs: 6, sm: 10 } }}>
+            <Stack spacing={4}>
+              <ReviewSections sections={reviewFor(`/${funnel.slug}`)} />
+            </Stack>
+          </Container>
+        )}
       </>
     );
   }

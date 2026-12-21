@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import { EXTENSIONS } from "@/data/extensions";
 import { SEO_FUNNEL_PAGES } from "@/data/seo-funnel-pages";
+import languages from "@/data/expansion/ai-languages.json";
+import voices from "@/data/expansion/ai-voices.json";
 
 const SITE_URL = "https://www.ai-readers.com";
 
@@ -51,6 +53,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       "/naturalreader-alternative",
       "/speechify-alternative",
       "/voice-dialogue",
+      "/languages",
+      "/voices",
+      "/voice-over-generator",
+      "/voicemail-greeting-generator",
+      "/word-reader-aloud",
+      "/youtube-voice-over",
+      ...languages.map((language) => `/language/${language.slug}`),
+      ...voices.map((voice) => `/voices/${voice.slug}`),
     ].map((route) => ({
       url: `${SITE_URL}${route}`,
       changeFrequency: "monthly" as const,

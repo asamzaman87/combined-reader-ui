@@ -10,6 +10,7 @@ export class AugloopClient {
     rate?: string;
     pitch?: string;
     breakMs?: number;
+    style?: string;
     fetchWordBoundaries?: boolean;
   }): Promise<{ bytes: Buffer | Uint8Array; durationInSeconds?: number }>;
   close(): void;

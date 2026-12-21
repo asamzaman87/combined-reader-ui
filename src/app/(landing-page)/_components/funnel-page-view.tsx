@@ -1,4 +1,5 @@
 "use client";
+import PageBreadcrumbs from "@/components/review/page-breadcrumbs";
 
 import { getExtensionBySlug } from "@/data/extensions";
 import {
@@ -47,6 +48,7 @@ export default function FunnelPageView({ page }: { page: SeoFunnelPage }) {
       })}
     >
       <LandingTopBar />
+      <PageBreadcrumbs />
       <Container sx={{ py: { xs: 4, sm: 6 } }}>
         <Stack spacing={4}>
           {extension && (
@@ -58,7 +60,7 @@ export default function FunnelPageView({ page }: { page: SeoFunnelPage }) {
                 height={56}
                 style={{ borderRadius: "50%" }}
               />
-              <Typography variant="h5" color="text.primary">
+              <Typography component="p" variant="h5" color="text.primary">
                 {extension.name}
               </Typography>
             </Stack>
@@ -80,7 +82,7 @@ export default function FunnelPageView({ page }: { page: SeoFunnelPage }) {
           <Link component={NextLink} href="/free-text-to-speech">Try your text with browser voices</Link>
           <DesktopLink path={"/" + page.extensionSlug} />
           <Card variant="outlined" sx={{ p: 3 }}>
-            <Typography variant="h5" color="text.primary" gutterBottom>
+            <Typography component="h2" variant="h5" color="text.primary" gutterBottom>
               How to listen with {page.platformName} Reader
             </Typography>
             <Stack component="ol" spacing={0.5} sx={{ pl: 3, m: 0 }}>
@@ -112,7 +114,7 @@ export default function FunnelPageView({ page }: { page: SeoFunnelPage }) {
           )}
 
           <Stack spacing={2}>
-            <Typography variant="h5" color="text.primary">
+            <Typography component="h2" variant="h5" color="text.primary">
               Install {page.platformName} Reader
             </Typography>
             <Stack direction={{ xs: "column", sm: "row" }} spacing={1.5}>
@@ -139,13 +141,13 @@ export default function FunnelPageView({ page }: { page: SeoFunnelPage }) {
           </Stack>
 
           <Box>
-            <Typography variant="h5" color="text.primary" gutterBottom>
+            <Typography component="h2" variant="h5" color="text.primary" gutterBottom>
               Frequently asked questions
             </Typography>
             <Stack spacing={2}>
               {page.faqs.map((faq) => (
                 <Box key={faq.question}>
-                  <Typography variant="subtitle1">{faq.question}</Typography>
+                  <Typography component="h3" variant="subtitle1">{faq.question}</Typography>
                   <Typography variant="body2" color="text.secondary">
                     {faq.answer}
                   </Typography>
@@ -155,7 +157,7 @@ export default function FunnelPageView({ page }: { page: SeoFunnelPage }) {
           </Box>
 
           <Box>
-            <Typography variant="h6" color="text.primary" gutterBottom>
+            <Typography component="h2" variant="h6" color="text.primary" gutterBottom>
               More platform guides
             </Typography>
             <Stack component="ol" spacing={0.5} sx={{ pl: 3, m: 0 }}>

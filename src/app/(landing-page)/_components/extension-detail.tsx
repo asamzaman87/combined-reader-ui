@@ -1,4 +1,5 @@
 "use client";
+import PageBreadcrumbs from "@/components/review/page-breadcrumbs";
 
 import { type ReaderExtension } from "@/data/extensions";
 import { EXTENSION_PREVIEWS } from "@/data/homepage-previews";
@@ -73,6 +74,7 @@ export default function ExtensionDetail({
       })}
     >
       <LandingTopBar />
+      <PageBreadcrumbs />
       <Container
         sx={{
           pt: { xs: 4, sm: 6 },
@@ -107,13 +109,14 @@ export default function ExtensionDetail({
             {" · "}
             <Link component={NextLink} href="/free-text-to-speech">Try browser speech</Link>
           </Typography>
-          <Typography variant="h5" color="text.secondary">
+          <Typography component="p" variant="h5" color="text.secondary">
             {extension.tagline}
           </Typography>
 
           <Grid container my={1} spacing={5} alignItems="center">
             <Grid item xs={12} md={extension.youtubeEmbed ? 7 : 12}>
               <Typography
+                component="h2"
                 variant="h5"
                 color="text.primary"
                 textAlign="left"
@@ -121,7 +124,7 @@ export default function ExtensionDetail({
               >
                 Listen with {extension.name}
               </Typography>
-              <Typography
+              <Typography component="p"
                 variant="subtitle2"
                 color="text.secondary"
                 textAlign="left"

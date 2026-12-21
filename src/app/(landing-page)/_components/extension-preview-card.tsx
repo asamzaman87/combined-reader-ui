@@ -78,7 +78,7 @@ export default function ExtensionPreviewCard({
         </Box>
 
         <Box>
-          <Typography variant="h6" color="text.primary">
+          <Typography component="h3" variant="h6" color="text.primary">
             {extension.name}
           </Typography>
           <Typography variant="body2" color="text.secondary">

@@ -1,4 +1,6 @@
 import { pageMetadata } from "@/app/page-metadata";
+import ReviewSections from "@/components/review/review-sections";
+import { reviewFor } from "@/data/review-content";
 import { Typography } from "@mui/material";
 import Link from "next/link";
 import GrowthPage, { Section } from "@/components/growth/page-shell";
@@ -28,6 +30,7 @@ export default function DialoguePage() {
         <Typography>Lines play from top to bottom. Empty lines are skipped. Question marks and exclamation marks stay in the text so the voice can use them for intonation. If a line fails, playback stops and names that line.</Typography>
         <Typography>With Microsoft neural voices, the generated dialogue can be downloaded as voice-dialogue.mp3. Browser voice playback does not create a downloadable file. For a single passage, use <Link href="/text-to-mp3">text to MP3</Link>.</Typography>
       </Section>
+    <ReviewSections sections={reviewFor("/voice-dialogue")} />
     </GrowthPage>
   );
 }

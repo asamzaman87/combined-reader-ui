@@ -1,4 +1,5 @@
 "use client";
+import PageBreadcrumbs from "@/components/review/page-breadcrumbs";
 
 import { useThemeContext } from "@/components/context/theme-context";
 import { ToggleColorMode } from "@/app/(landing-page)/_components/toggle-color-mode";
@@ -54,10 +55,11 @@ export default function LegalPageShell({
         maxWidth="md"
         sx={{ pt: { xs: 4, sm: 6 }, pb: { xs: 8, sm: 12 } }}
       >
+        <PageBreadcrumbs />
         <Typography component="h1" variant="h3" color="text.primary" mb={1}>
           {title}
         </Typography>
-        <Typography variant="subtitle2" color="text.secondary" mb={4}>
+        <Typography component="p" variant="subtitle2" color="text.secondary" mb={4}>
           Effective Date: {effectiveDate}
         </Typography>
         <Box

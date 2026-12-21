@@ -1,4 +1,6 @@
 import { pageMetadata } from "@/app/page-metadata";
+import ReviewSections from "@/components/review/review-sections";
+import { reviewFor } from "@/data/review-content";
 import Link from "next/link";
 import { Typography } from "@mui/material";
 import GrowthPage, { Section } from "@/components/growth/page-shell";
@@ -27,7 +29,7 @@ export default function TextToMp3Page() {
       <Section title="How to download text as an MP3">
         <Typography component="ol" sx={{ pl: 3 }}>
           <li>Paste your text, or open a .txt file.</li>
-          <li>Keep “Microsoft neural voice” selected and choose Ava, Andrew, Emma or Sonia.</li>
+          <li>Keep “Microsoft neural voice” selected and choose a voice, such as Ava, Andrew, Emma or Sonia. Voices for other languages are listed in the language directory below.</li>
           <li>Select “Generate and play”. The page shows the file size when the MP3 is ready.</li>
           <li>Use the position and speed controls to check the audio, then select “Download MP3”.</li>
         </Typography>
@@ -54,6 +56,7 @@ export default function TextToMp3Page() {
           For audio saved inside ChatGPT, see <Link href="https://www.gpt-reader.com/download-chatgpt-audio">how to download ChatGPT audio</Link>.
         </Typography>
       </Section>
+    <ReviewSections sections={reviewFor("/text-to-mp3")} />
     </GrowthPage>
   );
 }

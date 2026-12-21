@@ -1,3 +1,7 @@
+import { PITCH_ALLOWLIST, VOICE_ALLOWLIST } from "./voice-registry";
+
+export { VOICE_ALLOWLIST };
+
 /**
  * Server-voice adapter for Microsoft Augloop synthesis.
  *
@@ -20,12 +24,9 @@ export const REQUEST_TIMEOUT_MS = 45_000;
 export const CLIENT_REQUESTS_PER_MINUTE = 8;
 export const CHUNK_BYTES = 2400;
 
-export const VOICE_ALLOWLIST = {
-  "en-US-AvaMultilingualNeural": "en-US",
-  "en-US-AndrewMultilingualNeural": "en-US",
-  "en-GB-SoniaNeural": "en-GB",
-  "en-US-EmmaMultilingualNeural": "en-US",
-} as const;
+export const VOICE_LOCALES: Record<string, string> = Object.fromEntries(
+  Object.entries(VOICE_ALLOWLIST).map(([voice, entry]) => [voice, entry.locale]),
+);
 
 export const RATE_ALLOWLIST = new Set(["0.75", "1", "1.25", "1.5"]);
 
@@ -38,6 +39,8 @@ export type FailureCode =
   | "unsupported_voice"
   | "unsupported_locale"
   | "unsupported_rate"
+  | "unsupported_style"
+  | "unsupported_pitch"
   | "quota_unavailable"
   | "quota_exhausted"
   | "rate_limited"
@@ -53,14 +56,18 @@ export type PreviewRequest = {
   voice?: unknown;
   locale?: unknown;
   rate?: unknown;
+  style?: unknown;
+  pitch?: unknown;
   consent?: unknown;
 };
 
 export type ValidPreview = {
   text: string;
-  voice: keyof typeof VOICE_ALLOWLIST;
+  voice: string;
   locale: string;
   rate: string;
+  style?: string;
+  pitch?: string;
 };
 
 export type ValidationResult =
@@ -97,19 +104,26 @@ export function validatePreview(body: PreviewRequest): ValidationResult {
   if (!Object.prototype.hasOwnProperty.call(VOICE_ALLOWLIST, voice)) {
     return { ok: false, code: "unsupported_voice", status: 400 };
   }
-  const allowedLocale = VOICE_ALLOWLIST[voice as keyof typeof VOICE_ALLOWLIST];
+  const entry = VOICE_ALLOWLIST[voice];
+  const allowedLocale = entry.locale;
   const locale = typeof body.locale === "string" ? body.locale : allowedLocale;
   if (locale !== allowedLocale) return { ok: false, code: "unsupported_locale", status: 400 };
   const rate = body.rate === undefined ? "1" : String(body.rate);
   if (!RATE_ALLOWLIST.has(rate)) return { ok: false, code: "unsupported_rate", status: 400 };
-  return { ok: true, value: { text, voice: voice as keyof typeof VOICE_ALLOWLIST, locale, rate } };
+  const style = body.style === undefined || body.style === "" ? undefined : String(body.style);
+  if (style !== undefined && !entry.styles.includes(style)) return { ok: false, code: "unsupported_style", status: 400 };
+  const pitch = body.pitch === undefined || body.pitch === "" ? "default" : String(body.pitch);
+  if (!PITCH_ALLOWLIST.has(pitch)) return { ok: false, code: "unsupported_pitch", status: 400 };
+  return { ok: true, value: { text, voice, locale, rate, ...(style ? { style } : {}), pitch } };
 }
 
 export function buildPreviewSsml(input: ValidPreview) {
   return (
-    '<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="en-US">' +
+    '<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:mstts="https://www.w3.org/2001/mstts" xml:lang="en-US">' +
     `<voice name="${input.voice}"><lang xml:lang="${input.locale}">` +
-    `<prosody rate="${input.rate}">${escapeSsml(input.text)}</prosody>` +
+    (input.style ? `<mstts:express-as style="${input.style}">` : "") +
+    `<prosody rate="${input.rate}" pitch="${input.pitch && input.pitch !== "default" ? input.pitch : "default"}">${escapeSsml(input.text)}</prosody>` +
+    (input.style ? "</mstts:express-as>" : "") +
     "</lang></voice></speak>"
   );
 }

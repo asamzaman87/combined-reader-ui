@@ -120,7 +120,7 @@ export default function Audiobook() {
             ))}
           </List>
           <Stack spacing={2} sx={{ flex: 1 }}>
-            <Typography variant="subtitle1">{chapter.title}</Typography>
+            <Typography component="h3" variant="subtitle1">{chapter.title}</Typography>
             <Typography sx={{ whiteSpace: "pre-wrap", maxHeight: 240, overflow: "auto" }}>{chapter.text}</Typography>
             <SpeechControls
               speech={speech}

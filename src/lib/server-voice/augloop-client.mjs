@@ -53,7 +53,7 @@ export function buildSsml(
   voiceId,
   text,
   localeCode = DEFAULT_LOCALE,
-  { rate = "1", pitch = "default", breakMs = 0 } = {}
+  { rate = "1", pitch = "default", breakMs = 0, style = "" } = {}
 ) {
   return buildSsmlWithOffsetMap(voiceId, text, localeCode, {
     rate,
@@ -67,7 +67,7 @@ export function buildSsmlWithOffsetMap(
   voiceId,
   plainText,
   localeCode = DEFAULT_LOCALE,
-  { rate = "1", pitch = "default", breakMs = 0 } = {}
+  { rate = "1", pitch = "default", breakMs = 0, style = "" } = {}
 ) {
   const locale = localeCode || DEFAULT_LOCALE;
   const langWrap =
@@ -75,12 +75,15 @@ export function buildSsmlWithOffsetMap(
   const langClose = langWrap ? "</lang>" : "";
   const breakTag =
     breakMs > 0 ? `<break time="${Math.min(5000, Math.max(0, breakMs))}ms"/>` : "";
+  const styleOpen = style ? `<mstts:express-as style="${escapeSsml(String(style))}">` : "";
+  const styleClose = style ? "</mstts:express-as>" : "";
   const prefix =
     '<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:mstts="https://www.w3.org/2001/mstts" xml:lang="en-US">' +
     `<voice name="${voiceId}">` +
     langWrap +
+    styleOpen +
     `<prosody rate="${escapeSsml(String(rate))}" pitch="${escapeSsml(String(pitch))}">`;
-  const suffix = `${breakTag}</prosody>${langClose}</voice></speak>`;
+  const suffix = `${breakTag}</prosody>${styleClose}${langClose}</voice></speak>`;
   const ssmlToPlain = new Array(prefix.length).fill(-1);
   const parts = [prefix];
   for (let i = 0; i < plainText.length; i++) {
@@ -591,6 +594,7 @@ export class AugloopClient {
     rate = "1",
     pitch = "default",
     breakMs = 0,
+    style = "",
   }) {
     await this.ensureConnected();
 
@@ -606,6 +610,7 @@ export class AugloopClient {
       rate,
       pitch,
       breakMs,
+      style,
     });
     const t0 = performance.now();
     const resp = await this.requestAnnotation(

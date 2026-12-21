@@ -1,4 +1,6 @@
 import { pageMetadata } from "@/app/page-metadata";
+import ReviewSections from "@/components/review/review-sections";
+import { reviewFor } from "@/data/review-content";
 import Link from "next/link";
 import { Typography } from "@mui/material";
 import GrowthPage, { Section } from "@/components/growth/page-shell";
@@ -44,6 +46,7 @@ export default function ChatGptVsGeminiPage() {
           Try the same paragraph in each extension after installation if you want a direct comparison of your own text. Open <Link href="/gpt-reader">ChatGPT Reader</Link> or <Link href="/gemini-reader">Gemini Reader</Link> for store links.
         </Typography>
       </Section>
+    <ReviewSections sections={reviewFor("/chatgpt-vs-gemini-text-to-speech")} />
     </GrowthPage>
   );
 }
