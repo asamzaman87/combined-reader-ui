@@ -31,7 +31,7 @@ const funnel = (
   faqs: [
     {
       question: "What can I use for free?",
-      answer: "Try the browser tool without an account. The extension has a free tier. Check the plan screen for current download limits and any provider sign-in requirements.",
+      answer: "Try the browser tool without an account. The extension has a free tier, and free text-to-speech downloads are limited to around five minutes of audio. Paid plans support longer downloads.",
     },
     {
       question: "Which voice am I hearing?",

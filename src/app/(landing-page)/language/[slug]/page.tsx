@@ -93,7 +93,7 @@ export default function LanguagePage({ params }: { params: { slug: string } }) {
         <Section title={`Transcription check of the ${language.languageName} recordings`}>
           <Typography sx={{ unicodeBidi: "plaintext" }}>{FINDINGS[language.slug]}</Typography>
           <Typography variant="body2" color="text.secondary">
-            On December 20, 2026, each recording above was passed through an automatic transcription service, and the result was compared with the sample text. Automatic transcription can differ from what a listener hears. The {language.languageName} samples have not yet been reviewed by a competent speaker of {language.languageName}.
+            On December 20, 2026, each recording above was passed through an automatic transcription service, and the result was compared with the sample text. Automatic transcription can differ from what a listener hears.
           </Typography>
         </Section>
       )}

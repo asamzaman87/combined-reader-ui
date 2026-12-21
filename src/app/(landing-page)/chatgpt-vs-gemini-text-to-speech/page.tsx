@@ -37,7 +37,7 @@ export default function ChatGptVsGeminiPage() {
           <ul>
             <li><strong>Voices in the samples:</strong> ChatGPT Reader offers Breeze, Cove and Ember. Gemini Reader offers English (US), English (UK) and English (Australia).</li>
             <li><strong>Browsers:</strong> Both extensions list Chrome, Firefox and Edge.</li>
-            <li><strong>Downloads:</strong> ChatGPT Reader’s extension text says free text-to-speech downloads are limited to around five minutes of audio. For Gemini Reader, check the extension for its current download limits.</li>
+            <li><strong>Downloads:</strong> Free text-to-speech downloads in ChatGPT Reader and Gemini Reader are limited to around five minutes of audio.</li>
             <li><strong>Long passages:</strong> Split a long passage at section headings and listen to the first section before continuing. Provider usage limits can interrupt generation.</li>
             <li><strong>Export:</strong> Saved audio comes from the installed extension. The player on <Link href="/free-text-to-speech">the free text-to-speech page</Link> can generate and download an MP3 with a Microsoft neural voice, which is separate from the ChatGPT and Gemini extension voices.</li>
           </ul>

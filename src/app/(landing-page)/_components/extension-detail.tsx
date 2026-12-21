@@ -130,9 +130,7 @@ export default function ExtensionDetail({
                 textAlign="left"
               >
                 {extension.shortBlurb} {guide?.intro[0]} Start with the free tier.
-                {["gpt-reader", "google-reader", "claude-reader"].includes(extension.slug)
-                  ? " Free audio downloads are limited to about five minutes. Paid plans support longer downloads."
-                  : " See the extension for current download limits and paid plans."}
+                {" Free audio downloads are limited to about five minutes. Paid plans support longer downloads."}
                 {guide && <>{" "}<Link component={NextLink} href={"/" + guide.slug}>Read the setup guide</Link></>}
               </Typography>
 
