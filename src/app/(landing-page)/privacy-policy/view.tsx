@@ -1,5 +1,6 @@
 "use client";
 
+import { AnalyticsPreference } from "@/app/analytics";
 import LegalPageShell from "../_components/legal-page-shell";
 import Link from "next/link";
 import { Box, Typography } from "@mui/material";
@@ -21,13 +22,14 @@ export default function PrivacyPolicyPage() {
 
       <section>
         <Typography>
-          <strong>Optional website analytics.</strong> If you allow analytics,
-          this website uses Google Analytics cookies to measure visits, referral
-          sources, voice selections, playback outcomes and clicks to extension stores. Google processes
-          this data, including browser and device information. You can decline
-          or withdraw consent using Analytics settings on this page. We store
-          your preference in this browser. This choice applies to the website
-          only.
+          <strong>Website analytics.</strong> We use Google Analytics in cookieless mode
+          to measure page views, referrals, tool usage and extension store clicks.
+          Google receives event, browser and device information. Analytics and advertising
+          cookie storage are disabled. We honor earlier opt-outs, Do Not Track and Global
+          Privacy Control. You can turn measurement off for this site in this browser.
+          We save that preference locally.
+          <br />
+          <AnalyticsPreference />
         </Typography>
         <Typography component="h2">2. Scope of This Policy</Typography>
         <Typography>

@@ -2,12 +2,12 @@
 
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import styles from "./analytics.module.css";
+
 
 const id = "G-8FB9439N1M";
 const domain = "ai-readers.com";
 const key = "analytics-choice-v1";
-type Choice = "yes" | "no" | "ask";
+
 
 declare global {
   interface Window {
@@ -223,7 +223,7 @@ function startAnalytics() {
   if (document.getElementById(id)) return;
   installPrivacyHooks();
   gtag("consent", "default", {
-    analytics_storage: "granted",
+    analytics_storage: "denied",
     ad_storage: "denied",
     ad_user_data: "denied",
     ad_personalization: "denied",
@@ -265,20 +265,10 @@ function trackStore(event: MouseEvent) {
 
 export default function Analytics() {
   const path = usePathname();
-  const [choice, setChoice] = useState<Choice>();
-  const [editing, setEditing] = useState(false);
   useEffect(() => {
     if (![domain, "www." + domain].includes(location.hostname)) return;
-    try {
-      const saved = localStorage.getItem(key);
-      setChoice(saved === "yes" || saved === "no" ? saved : "ask");
-    } catch {
-      setChoice("ask");
-    }
-  }, []);
-
-  useEffect(() => {
-    if (choice !== "yes") return;
+    // Retain earlier refusals. Never upgrade a visitor to cookie-based measurement.
+    if (privacySignal() || optedOut()) return;
     const sensitive = /^\/(appsumo|uninstall|uninstall-feedback|contact|feedback)(\/|$)/.test(path);
     Reflect.set(window, "ga-disable-" + id, sensitive);
     if (sensitive) return;
@@ -292,39 +282,53 @@ export default function Analytics() {
       enabled = false;
       document.removeEventListener("click", trackStore, true);
     };
-  }, [choice, path]);
+  }, [path]);
+  return null;
+}
 
-  function choose(next: Choice) {
+function privacySignal() {
+  return navigator.doNotTrack === "1" || Reflect.get(navigator, "globalPrivacyControl") === true;
+}
+
+function optedOut() {
+  try {
+    return localStorage.getItem(key) === "no";
+  } catch {
+    return true;
+  }
+}
+
+export function AnalyticsPreference() {
+  const [off, setOff] = useState<boolean>();
+  const [message, setMessage] = useState("");
+  useEffect(() => {
+    if (privacySignal()) setMessage("Analytics is off because of your browser privacy settings.");
+    else setOff(optedOut());
+  }, []);
+
+  function toggle() {
     try {
-      localStorage.setItem(key, next);
+      if (off) localStorage.removeItem(key);
+      else localStorage.setItem(key, "no");
     } catch {
-      // Keep the choice in memory when storage is blocked.
+      setMessage("This browser is blocking saved preferences. Analytics is off.");
+      return;
     }
-    setChoice(next);
-    setEditing(false);
-    if (next === "no" && choice === "yes") {
+    if (!off) {
+      enabled = false;
       Reflect.set(window, "ga-disable-" + id, true);
       for (const name of ["_ga", "_ga_" + id.slice(2)]) {
         document.cookie = name + "=; Max-Age=0; Path=/; Domain=" + domain;
       }
-      location.reload();
     }
+    location.reload();
   }
 
-  if (!choice) return null;
-  if (choice !== "ask" && !editing) {
-    return path === "/privacy-policy" ? (
-      <button className={styles.settings} onClick={() => setEditing(true)}>Analytics settings</button>
-    ) : null;
-  }
+  if (message) return <span role="status">{message}</span>;
+  if (off === undefined) return null;
   return (
-    <aside className={styles.prompt} aria-label="Analytics preferences">
-      <p>Allow Google Analytics cookies to measure visits, tool use and store clicks?
-        {" "}<a href="/privacy-policy">Privacy policy</a></p>
-      <div>
-        <button onClick={() => choose("no")}>Decline</button>
-        <button onClick={() => choose("yes")}>Allow</button>
-      </div>
-    </aside>
+    <button type="button" onClick={toggle} style={{ font: "inherit", color: "inherit", background: "transparent", border: "1px solid currentColor", padding: "8px 14px", borderRadius: 8, cursor: "pointer", marginTop: 10 }}>
+      {off ? "Enable cookieless analytics" : "Turn off analytics"}
+    </button>
   );
 }

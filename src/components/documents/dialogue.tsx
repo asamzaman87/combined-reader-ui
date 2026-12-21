@@ -283,13 +283,13 @@ export default function Dialogue() {
         </Select>
       </FormControl>
       {engine === "server" && (
-        <Stack direction={{ xs: "column", sm: "row" }} spacing={2}>
+        <Stack direction={{ xs: "column", md: "row" }} spacing={2} sx={{ "& > *": { minWidth: 0, flex: "1 1 0%" } }}>
           {serverVoiceSelect("Speaker A voice", serverA, setServerA)}
           {serverVoiceSelect("Speaker B voice", serverB, setServerB)}
         </Stack>
       )}
       {engine === "browser" && (
-        <Stack direction={{ xs: "column", sm: "row" }} spacing={2}>
+        <Stack direction={{ xs: "column", md: "row" }} spacing={2} sx={{ "& > *": { minWidth: 0, flex: "1 1 0%" } }}>
           {browserVoiceSelect("Speaker A voice", voiceA, setVoiceA)}
           {browserVoiceSelect("Speaker B voice", voiceB, setVoiceB)}
         </Stack>

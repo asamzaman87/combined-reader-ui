@@ -1,3 +1,4 @@
+import ReaderMenu from "@/components/reader-menu";
 import PageBreadcrumbs from "@/components/review/page-breadcrumbs";
 import Link from "next/link";
 import { Box, Container, Stack, Typography } from "@mui/material";
@@ -83,51 +84,7 @@ export const NAV_GROUPS: { label: string; links: { href: string; label: string }
 ];
 
 export function SiteNavigation() {
-  return (
-    <Box component="nav" aria-label="Tools, voices, languages, extensions and guides" sx={{ px: 2, pt: 1 }}>
-      <Stack direction="row" spacing={{ xs: 1, sm: 2 }} useFlexGap flexWrap="wrap" justifyContent="center" alignItems="flex-start">
-        {NAV_GROUPS.map((group) => (
-          <Box
-            component="details"
-            key={group.label}
-            sx={{
-              position: "relative",
-              "& > summary": { cursor: "pointer", px: 1, py: 0.5, fontSize: "0.875rem", borderRadius: 1 },
-              "& > summary:focus-visible": { outline: "2px solid", outlineColor: "primary.main" },
-              "&[open] > ul": { display: "block" },
-            }}
-          >
-            <summary>{group.label}</summary>
-            <Box
-              component="ul"
-              sx={{
-                position: { xs: "static", sm: "absolute" },
-                zIndex: 10,
-                bgcolor: "background.paper",
-                border: 1,
-                borderColor: "divider",
-                borderRadius: 1,
-                boxShadow: { xs: 0, sm: 2 },
-                m: 0,
-                py: 1,
-                px: 0,
-                pl: 3,
-                minWidth: 230,
-                listStyle: "disc",
-                "& li": { py: 0.25, fontSize: "0.875rem" },
-              }}
-            >
-              {group.links.map((link) => (
-                <li key={link.href}>
-                  {/^https?:/.test(link.href) ? <a href={link.href}>{link.label}</a> : <Link href={link.href}>{link.label}</Link>}
-                </li>
-              ))}
-            </Box>
-          </Box>
-        ))}
-      </Stack>
-    </Box>
-  );
+  return <ReaderMenu groups={NAV_GROUPS} brand="AI Readers" />;
 }
 
 export default function GrowthPage({

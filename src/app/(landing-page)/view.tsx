@@ -124,13 +124,13 @@ const HomePage = () => {
         backgroundRepeat: "no-repeat",
       })}
     >
-      <Box sx={{ float: "right", pt: 2, pr: 2 }}>
+      <Box sx={{ display: "flex", justifyContent: "flex-end", pt: 1, pr: 2 }}>
         <ToggleColorMode mode={mode} toggleColorMode={toggleTheme} />
       </Box>
 
-      <Container component="main" sx={{ pt: { xs: 6, sm: 8 }, pb: { xs: 6, sm: 8 } }}>
+      <Container component="main" sx={{ pt: { xs: 1, sm: 2 }, pb: { xs: 6, sm: 8 } }}>
         <Box textAlign="center" mb={{ xs: 4, sm: 5 }}>
-          <Typography variant="overline" component="p" color="text.secondary" sx={{ letterSpacing: "0.12em", fontWeight: 700 }}>
+          <Typography variant="overline" component="p" color="text.secondary" sx={{ letterSpacing: "0.1em", lineHeight: 1.6, mb: 1.5, fontWeight: 700 }}>
             Free AI text-to-speech browser extensions
           </Typography>
           <Typography
@@ -200,7 +200,7 @@ const HomePage = () => {
           <Grid container spacing={2}>
             {TASKS.map((task) => (
               <Grid item xs={12} sm={6} md={4} key={task.href}>
-                <Box sx={{ p: 2, border: 1, borderColor: "divider", borderRadius: 2, height: "100%", bgcolor: "background.paper" }}>
+                <Box sx={{ p: 2.5, border: 1, borderColor: "divider", borderRadius: 2, height: "100%", bgcolor: "background.paper", "& h3": { mb: 0.75 }, "& a": { textDecoration: "none" }, "& a:hover": { textDecoration: "underline" }, "&:hover": { borderColor: "primary.main" } }}>
                   <Typography component="h3" variant="subtitle1">
                     <Link href={task.href}>{task.title}</Link>
                   </Typography>
@@ -209,7 +209,7 @@ const HomePage = () => {
               </Grid>
             ))}
             <Grid item xs={12} sm={6} md={4}>
-              <Box sx={{ p: 2, border: 1, borderColor: "divider", borderRadius: 2, height: "100%", bgcolor: "background.paper" }}>
+              <Box sx={{ p: 2.5, border: 1, borderColor: "divider", borderRadius: 2, height: "100%", bgcolor: "background.paper", "& h3": { mb: 0.75 }, "& a": { textDecoration: "none" }, "& a:hover": { textDecoration: "underline" }, "&:hover": { borderColor: "primary.main" } }}>
                 <Typography component="h3" variant="subtitle1">
                   <a href="https://www.gpt-reader.com/transcribe-audio-chrome">Transcribe a recording</a>
                 </Typography>
@@ -217,7 +217,7 @@ const HomePage = () => {
               </Box>
             </Grid>
             <Grid item xs={12} sm={6} md={4}>
-              <Box sx={{ p: 2, border: 1, borderColor: "divider", borderRadius: 2, height: "100%", bgcolor: "background.paper" }}>
+              <Box sx={{ p: 2.5, border: 1, borderColor: "divider", borderRadius: 2, height: "100%", bgcolor: "background.paper", "& h3": { mb: 0.75 }, "& a": { textDecoration: "none" }, "& a:hover": { textDecoration: "underline" }, "&:hover": { borderColor: "primary.main" } }}>
                 <Typography component="h3" variant="subtitle1">
                   <Link href="/voice-over-generator">Create a voiceover</Link>
                 </Typography>
@@ -225,7 +225,7 @@ const HomePage = () => {
               </Box>
             </Grid>
             <Grid item xs={12} sm={6} md={4}>
-              <Box sx={{ p: 2, border: 1, borderColor: "divider", borderRadius: 2, height: "100%", bgcolor: "background.paper" }}>
+              <Box sx={{ p: 2.5, border: 1, borderColor: "divider", borderRadius: 2, height: "100%", bgcolor: "background.paper", "& h3": { mb: 0.75 }, "& a": { textDecoration: "none" }, "& a:hover": { textDecoration: "underline" }, "&:hover": { borderColor: "primary.main" } }}>
                 <Typography component="h3" variant="subtitle1">
                   <Link href="/languages">Choose a language</Link>
                 </Typography>
@@ -260,8 +260,8 @@ const HomePage = () => {
           <Typography component="h3" variant="h5" sx={{ mt: 5 }} gutterBottom>
             Compare the nine extensions
           </Typography>
-          <Box sx={{ overflowX: "auto" }}>
-            <Box component="table" sx={{ width: "100%", minWidth: 760, borderCollapse: "collapse", "& th, & td": { border: 1, borderColor: "divider", p: 1, textAlign: "left", verticalAlign: "top", fontSize: "0.875rem" } }}>
+          <Box tabIndex={0} role="region" aria-label="Scrollable extension comparison" sx={{ overflowX: "auto" }}>
+            <Box component="table" sx={{ width: "100%", minWidth: 920, overflowWrap: "normal", borderCollapse: "collapse", "& thead": { bgcolor: "action.hover" }, "& tbody tr:hover": { bgcolor: "action.hover" }, "& th, & td": { border: 1, borderColor: "divider", p: 1, textAlign: "left", verticalAlign: "top", fontSize: "0.875rem" } }}>
               <thead>
                 <tr>
                   <th scope="col">Extension</th>
