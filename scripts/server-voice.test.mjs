@@ -3,9 +3,14 @@ import { readFile } from "node:fs/promises";
 import ts from "typescript";
 
 const source = await readFile(new URL("../src/lib/server-voice/adapter.ts", import.meta.url), "utf8");
-const compiled = ts.transpileModule(source, {
+const registrySource = await readFile(new URL("../src/lib/server-voice/voice-registry.ts", import.meta.url), "utf8");
+const registryCompiled = ts.transpileModule(registrySource, {
   compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 },
 }).outputText;
+const registryUrl = `data:text/javascript;base64,${Buffer.from(registryCompiled).toString("base64")}`;
+const compiled = ts.transpileModule(source, {
+  compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 },
+}).outputText.replaceAll('"./voice-registry"', JSON.stringify(registryUrl));
 const adapter = await import(`data:text/javascript;base64,${Buffer.from(compiled).toString("base64")}`);
 
 const fixture = new Uint8Array(256);
@@ -152,3 +157,27 @@ const exhausted = adapter.instanceQuota({ day: new Date().toISOString().slice(0,
 assert.equal(await exhausted.reserve(1, "fresh"), "quota_exhausted");
 assert.equal(adapter.configuredQuota({}).reserve instanceof Function, true);
 console.log("server voice quota tests passed");
+
+// Multilingual registry: allowed voices keep their own locale; mismatches are rejected.
+{
+  const spanish = adapter.validatePreview({ text: "El tren sale a las ocho.", voice: "es-MX-BeatrizNeural" });
+  assert.equal(spanish.ok, true);
+  assert.equal(spanish.value.locale, "es-MX");
+  const arabic = adapter.validatePreview({ text: "مرحبا", voice: "ar-EG-SalmaNeural", locale: "ar-EG" });
+  assert.equal(arabic.ok, true);
+  assert.equal(adapter.validatePreview({ text: "مرحبا", voice: "ar-EG-SalmaNeural", locale: "ar-SA" }).code, "unsupported_locale");
+  assert.equal(adapter.validatePreview({ text: "Hello", voice: "es-MX-UnknownNeural" }).code, "unsupported_voice");
+  assert.equal(adapter.validatePreview({ text: "Hello", voice: "__proto__" }).code, "unsupported_voice");
+  assert.equal(adapter.validatePreview({ text: "Hello", voice: "constructor" }).code, "unsupported_voice");
+  const styled = adapter.validatePreview({ text: "Hello", voice: "en-US-AriaNeural", style: "terrified" });
+  assert.equal(styled.ok, true);
+  assert.match(adapter.buildPreviewSsml(styled.value), /mstts:express-as style="terrified"/);
+  assert.equal(adapter.validatePreview({ text: "Hello", voice: "en-US-AvaMultilingualNeural", style: "terrified" }).code, "unsupported_style");
+  assert.equal(adapter.validatePreview({ text: "Hello", voice: "en-US-AriaNeural", style: 'x"><break' }).code, "unsupported_style");
+  assert.equal(adapter.validatePreview({ text: "Hello", voice: "en-US-ChristopherNeural", pitch: "-10%" }).ok, true);
+  assert.equal(adapter.validatePreview({ text: "Hello", voice: "en-US-ChristopherNeural", pitch: "-90%" }).code, "unsupported_pitch");
+  const english = adapter.validatePreview({ text: "The last ferry left the island at dusk.", voice: "en-GB-SoniaNeural" });
+  assert.equal(english.ok, true);
+  assert.equal(english.value.locale, "en-GB");
+  console.log("Voice registry checks passed");
+}

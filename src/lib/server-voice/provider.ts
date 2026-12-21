@@ -29,7 +29,8 @@ export async function synthesizeWithAugloop(input: ValidPreview, signal: AbortSi
         voice: input.voice,
         locale: input.locale,
         rate: input.rate,
-        pitch: "default",
+        pitch: input.pitch || "default",
+        style: input.style,
         breakMs: 0,
         fetchWordBoundaries: false,
       });

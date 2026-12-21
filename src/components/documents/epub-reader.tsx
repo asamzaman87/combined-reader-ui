@@ -75,7 +75,7 @@ export default function EpubReader() {
       {chapters.length > 0 && (
         <Stack direction={{ xs: "column", md: "row" }} spacing={2}>
           <Box sx={{ minWidth: { md: 240 } }}>
-            <Typography variant="subtitle1">{title}</Typography>
+            <Typography component="p" variant="subtitle1">{title}</Typography>
             <List aria-label="Chapters" dense>
               {chapters.map((chapter, chapterIndex) => (
                 <ListItemButton key={chapter.href} selected={chapterIndex === index} onClick={() => choose(chapterIndex)}>

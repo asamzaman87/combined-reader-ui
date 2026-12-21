@@ -10,7 +10,7 @@ import NextLink from "next/link";
 
 function Copyright() {
   return (
-    <Typography variant="subtitle2" sx={{ color: "text.secondary", mt: 1 }}>
+    <Typography component="p" variant="subtitle2" sx={{ color: "text.secondary", mt: 1 }}>
       Copyright © AI Readers - {new Date().getFullYear()}
     </Typography>
   );
@@ -49,10 +49,11 @@ export default function Footer() {
           }}
         >
           <Stack sx={{ width: { xs: "100%", md: "60%" } }} spacing={2}>
-            <Typography component="h2" variant="h5" color="text.primary">
+            <Typography component="p" variant="h5" color="text.primary">
               AI Readers
             </Typography>
             <Typography
+              component="p"
               variant="subtitle2"
               sx={{ color: "text.secondary", mb: 2 }}
             >

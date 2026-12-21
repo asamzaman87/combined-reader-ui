@@ -43,10 +43,22 @@ function trackPageView() {
 type ToolEvent =
   | { name: "tool_play_success"; engine?: "device" | "recording" | "server" }
   | { name: "tool_error"; reason: "unsupported" | "playback" | "file" | "sample" | "disabled" | "quota_exhausted" | "provider_failed" }
-  | { name: "provider_selected"; provider: string };
+  | { name: "provider_selected"; provider: string }
+  | { name: "preset_selected"; preset: string }
+  | { name: "audio_source"; source: "sample" | "generation" }
+  | { name: "export_success"; format: "mp3" | "txt" | "docx" | "csv" | "wav" }
+  | { name: "extension_destination"; destination: string };
 
-export function trackTool({ name, ...details }: ToolEvent) {
-  if (enabled) gtag("event", name, { ...details, source_path: location.pathname });
+const SAFE_VALUE = /^[a-z0-9][a-z0-9_.:-]{0,79}$/i;
+
+export function trackTool(event: ToolEvent) {
+  if (!enabled) return;
+  const { name, ...details } = event;
+  const safe: Record<string, string> = {};
+  for (const [key, value] of Object.entries(details)) {
+    if (typeof value === "string" && SAFE_VALUE.test(value)) safe[key] = value;
+  }
+  gtag("event", name, { ...safe, source_path: location.pathname });
 }
 
 function campaignFields() {
@@ -100,6 +112,11 @@ function cleanParams(params: URLSearchParams) {
   }
 }
 
+/** Automatic download measurement includes the downloaded file name and link text. */
+function isFileDownload(params: URLSearchParams, shared?: URLSearchParams) {
+  return (params.get("en") || shared?.get("en")) === "file_download";
+}
+
 function duplicatePageView(params: URLSearchParams, shared?: URLSearchParams) {
   const name = params.get("en") || shared?.get("en");
   if (name !== "page_view") return false;
@@ -121,13 +138,14 @@ function cleanCollect(url: string, body?: string | null) {
     for (const line of lines) {
       const params = new URLSearchParams(line);
       cleanParams(params);
+      if (isFileDownload(params, parsed.searchParams)) continue;
       if (duplicatePageView(params, parsed.searchParams)) continue;
       kept.push(params.toString());
     }
     if (!kept.length) duplicate = true;
     nextBody = kept.join("\r\n");
   } else {
-    duplicate = duplicatePageView(parsed.searchParams);
+    duplicate = duplicatePageView(parsed.searchParams) || isFileDownload(parsed.searchParams);
   }
   return { url: parsed.toString(), body: nextBody, duplicate };
 }
@@ -236,10 +254,12 @@ function trackStore(event: MouseEvent) {
       ? link.pathname.match(/\/detail\/(?:[^/]+\/)?([a-p]{32})\/?$/)
       : null;
   if (!match || link.protocol !== "https:") return;
+  if (!enabled) return;
   gtag("event", "store_click", {
     store,
     listing: match[1],
     source_path: location.pathname,
+    extension_destination: match[1],
   });
 }
 

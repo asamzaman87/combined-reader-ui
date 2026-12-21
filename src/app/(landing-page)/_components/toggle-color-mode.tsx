@@ -14,7 +14,12 @@ export const ToggleColorMode: React.FC<ToggleColorModeProps> = ({
   toggleColorMode,
 }) => {
   return (
-    <IconButton onClick={toggleColorMode} color="primary" size="small">
+    <IconButton
+      onClick={toggleColorMode}
+      color="primary"
+      size="small"
+      aria-label={mode === "dark" ? "Switch to light mode" : "Switch to dark mode"}
+    >
       {mode === "dark" ? (
         <WbSunnyRoundedIcon fontSize="small" />
       ) : (

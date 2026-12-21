@@ -1,4 +1,6 @@
 import { pageMetadata } from "@/app/page-metadata";
+import ReviewSections from "@/components/review/review-sections";
+import { reviewFor } from "@/data/review-content";
 import Link from "next/link";
 import { Typography } from "@mui/material";
 import GrowthPage, { Section } from "@/components/growth/page-shell";
@@ -45,6 +47,7 @@ export default function NaturalReaderAlternativePage() {
         <Typography>NaturalReader’s paid plans include OCR. The PDF tool on this site does not perform optical character recognition, so scanned pages need OCR elsewhere first. If you need MP3 conversion from a web editor or image OCR, a NaturalReader subscription may fit that task better.</Typography>
       </Section>
       <PdfReader compact />
+    <ReviewSections sections={reviewFor("/naturalreader-alternative")} />
     </GrowthPage>
   );
 }

@@ -4,6 +4,7 @@ import { useThemeContext } from "@/components/context/theme-context";
 import { EXTENSIONS } from "@/data/extensions";
 import { EXTENSION_PREVIEWS } from "@/data/homepage-previews";
 import Link from "next/link";
+import Image from "next/image";
 import ExtensionIcon from "@mui/icons-material/Extension";
 import { alpha, Box, Button, Container, Grid, Stack, Typography } from "@mui/material";
 import DemoVideoDialog from "./_components/demo-video-dialog";
@@ -11,6 +12,102 @@ import ExtensionPreviewCard from "./_components/extension-preview-card";
 import { stopSampleVoice } from "./_components/sample-voice-player";
 import { ToggleColorMode } from "./_components/toggle-color-mode";
 import { FeatureTagRow } from "./_components/trust-signals";
+import HomepagePreview from "./_components/homepage-preview";
+import CopyDesktopLink from "./_components/copy-desktop-link";
+
+const TASKS = [
+  { href: "/free-text-to-speech", title: "Listen to pasted text", text: "Type or paste text and generate speech with a Microsoft neural voice, or use a voice on your device." },
+  { href: "/pdf-reader-aloud", title: "Read a PDF aloud", text: "Open a PDF with selectable text in the browser and listen to its pages." },
+  { href: "/epub-reader-aloud", title: "Read an EPUB aloud", text: "Open a DRM-free EPUB and move between its chapters." },
+  { href: "/word-reader-aloud", title: "Read a Word document", text: "Open a DOCX file and choose headings, tables and footnotes to include." },
+  { href: "/text-to-mp3", title: "Save text as MP3", text: "Generate audio from your text and download the MP3 file." },
+  { href: "/compare-voices", title: "Compare voices", text: "Play recorded samples from two reader extensions side by side." },
+];
+
+const SITES: Record<string, string> = {
+  "gpt-reader": "chatgpt.com",
+  "google-reader": "Web pages, through the context menu",
+  "gemini-reader": "gemini.google.com",
+  "claude-reader": "claude.ai",
+  "grok-reader": "grok.com",
+  "qwen-reader": "chat.qwen.ai",
+  "pi-reader": "pi.ai",
+  "mistral-reader": "chat.mistral.ai",
+  "clipchamp-reader": "app.clipchamp.com",
+};
+
+const SIGN_IN: Record<string, string> = {
+  "gpt-reader": "ChatGPT sign-in",
+  "google-reader": "Sign-in for paid membership and promo codes",
+  "gemini-reader": "Gemini account on gemini.google.com",
+  "claude-reader": "Claude sign-in",
+  "grok-reader": "Sign-in for account features such as upgrading",
+  "qwen-reader": "Qwen account on chat.qwen.ai",
+  "pi-reader": "Pi account on pi.ai",
+  "mistral-reader": "Mistral account on chat.mistral.ai",
+  "clipchamp-reader": "Clipchamp account on app.clipchamp.com",
+};
+
+const FAQS = [
+  {
+    question: "Which extension should I install?",
+    answer: "Choose the extension that matches the AI service you use: ChatGPT Reader for chatgpt.com, Gemini Reader for gemini.google.com, Claude Reader for claude.ai, and so on. The comparison table above lists the site for each extension. Listen to the recorded samples on each card before you install.",
+    href: "/#browse-extensions",
+    label: "Browse the nine extensions",
+  },
+  {
+    question: "Do I need an account?",
+    answer: "The free text to speech tool on this site does not need an account. ChatGPT Reader asks you to log in to ChatGPT, and Claude Reader asks you to log in to Claude. Gemini Reader uses the Gemini account signed in on gemini.google.com, and Clipchamp Reader uses the Clipchamp account on app.clipchamp.com. Google Reader and Grok Reader use sign-in for account features such as upgrading. The comparison table above lists the sign-in details for each extension.",
+    href: "/free-text-to-speech",
+    label: "Free text to speech without an account",
+  },
+  {
+    question: "What is free?",
+    answer: "You can generate speech in the free text to speech tool, and each extension has a free tier. Free text-to-speech downloads in the extensions are limited to around 5 minutes of audio, and paid plans support longer downloads.",
+    href: "/text-to-mp3",
+    label: "Download text as MP3",
+  },
+  {
+    question: "Do the samples read text I type?",
+    answer: "No. The clips on the extension cards and on the comparison page are fixed recordings. The two-voice preview near the top plays recorded Microsoft neural voice clips of one sentence. To hear your own text, type it into the free text to speech tool and generate audio.",
+    href: "/free-text-to-speech",
+    label: "Generate speech from your text",
+  },
+  {
+    question: "Where do I open a PDF?",
+    answer: "Use the PDF reader aloud page to open a PDF in your browser. In an extension, the document upload panel lists PDF, DOCX, TXT and EPUB.",
+    href: "/pdf-reader-aloud",
+    label: "Open a PDF",
+  },
+  {
+    question: "Can I download an MP3?",
+    answer: "Yes. The text to MP3 page generates audio and lets you download the MP3 file. The page shows the file size and limits before you download.",
+    href: "/text-to-mp3",
+    label: "Text to MP3",
+  },
+  {
+    question: "Can I use these tools on a phone?",
+    answer: "The browser tools on this site, including free text to speech and the PDF reader, open in a phone browser. The extensions install in desktop versions of Chrome, Firefox and, for some products, Edge. On a phone, copy the desktop link and open it on your computer.",
+    href: "/free-text-to-speech",
+    label: "Use browser speech on a phone",
+  },
+  {
+    question: "Which product turns a recording into text?",
+    answer: "Use GPT Reader & Transcriber on chatgpt.com. It transcribes uploaded audio files and live dictation. The other reader extensions on this site are for listening to text.",
+    href: "https://www.gpt-reader.com/transcribe-audio-chrome",
+    label: "Transcribe a recording with GPT Reader",
+  },
+];
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: FAQS.map((faq) => ({
+    "@type": "Question",
+    name: faq.question,
+    acceptedAnswer: { "@type": "Answer", text: faq.answer },
+  })),
+};
 
 const HomePage = () => {
   const { mode, toggleTheme } = useThemeContext();
@@ -31,123 +128,42 @@ const HomePage = () => {
         <ToggleColorMode mode={mode} toggleColorMode={toggleTheme} />
       </Box>
 
-      <Container
-        sx={{
-          pt: { xs: 6, sm: 8 },
-          pb: { xs: 6, sm: 8 },
-        }}
-      >
-        <Box textAlign="center" mb={{ xs: 4, sm: 6 }}>
-          <Box
-            component="p"
-            sx={(theme) => ({
-              display: "inline-flex",
-              alignItems: "center",
-              justifyContent: "center",
-              gap: { xs: "9px", sm: "12px" },
-              m: 0,
-              mb: { xs: 2, sm: 2.5 },
-              px: { xs: 1.5, sm: 2.25 },
-              py: { xs: 1.1, sm: 1.4 },
-              border: "1px solid",
-              borderColor:
-                theme.palette.mode === "light"
-                  ? "rgba(203, 213, 225, 0.78)"
-                  : "rgba(148, 163, 184, 0.28)",
-              borderRadius: 999,
-              bgcolor:
-                theme.palette.mode === "light"
-                  ? "rgba(255, 255, 255, 0.82)"
-                  : "rgba(255, 255, 255, 0.06)",
-              boxShadow:
-                theme.palette.mode === "light"
-                  ? "0 14px 42px rgba(15, 23, 42, 0.06)"
-                  : "0 14px 42px rgba(0, 0, 0, 0.25)",
-              color:
-                theme.palette.mode === "light"
-                  ? "rgb(90, 80, 69)"
-                  : "rgba(226, 232, 240, 0.9)",
-              fontSize: { xs: 10, sm: 13 },
-              fontWeight: 900,
-              letterSpacing: { xs: "0.12em", sm: "0.2em" },
-              lineHeight: 1,
-              textTransform: "uppercase",
-              "@keyframes heroEyebrowPulse": {
-                "0%": { boxShadow: "0 0 0 0 rgba(59, 130, 246, 0.48)" },
-                "70%": { boxShadow: "0 0 0 9px rgba(59, 130, 246, 0)" },
-                "100%": { boxShadow: "0 0 0 0 rgba(59, 130, 246, 0)" },
-              },
-            })}
-          >
-            <Box
-              component="span"
-              aria-hidden
-              sx={{
-                width: 8,
-                height: 8,
-                flex: "0 0 auto",
-                borderRadius: 999,
-                bgcolor: "rgb(59, 130, 246)",
-                animation: "heroEyebrowPulse 1.8s ease-out infinite",
-              }}
-            />
+      <Container component="main" sx={{ pt: { xs: 6, sm: 8 }, pb: { xs: 6, sm: 8 } }}>
+        <Box textAlign="center" mb={{ xs: 4, sm: 5 }}>
+          <Typography variant="overline" component="p" color="text.secondary" sx={{ letterSpacing: "0.12em", fontWeight: 700 }}>
             Free AI text-to-speech browser extensions
-          </Box>
-
+          </Typography>
           <Typography
             component="h1"
             sx={{
               fontWeight: 800,
               letterSpacing: "-0.03em",
               lineHeight: 1.08,
-              fontSize: { xs: "2.35rem", sm: "3.25rem", md: "4rem" },
+              fontSize: { xs: "2.2rem", sm: "3rem", md: "3.6rem" },
               color: "text.primary",
               maxWidth: 920,
               mx: "auto",
               mb: 2,
             }}
           >
-            Turn text into{" "}
-            <Box
-              component="span"
-              sx={(theme) => ({
-                position: "relative",
-                display: "inline",
-                backgroundImage:
-                  theme.palette.mode === "light"
-                    ? "linear-gradient(180deg, transparent 62%, rgba(250, 204, 21, 0.55) 62%)"
-                    : "linear-gradient(180deg, transparent 62%, rgba(250, 204, 21, 0.35) 62%)",
-              })}
-            >
-              natural AI speech
-            </Box>{" "}
-            for free
+            Hear the same passage in different AI voices
           </Typography>
-
-          <Typography
+          <Typography component="p"
             variant="h6"
             color="text.secondary"
             maxWidth={720}
             mx="auto"
-            mb={1}
             fontWeight={400}
             sx={{ fontSize: { xs: "1rem", sm: "1.15rem" }, lineHeight: 1.55 }}
           >
-            Listen to PDFs, articles and notes with nine reader extensions for
-            Chrome and Firefox. Selected readers also support Edge. Start free
-            and check each extension for download limits and paid features.
+            Compare voices, listen to PDFs, EPUBs, Word documents and notes, and choose one of nine reader extensions for Chrome and Firefox. Selected readers also support Edge.
           </Typography>
-
-          <Stack
-            direction={{ xs: "column", sm: "row" }}
-            spacing={1.5}
-            justifyContent="center"
-            alignItems="center"
-            mt={2.5}
-          >
-            <DemoVideoDialog />
+          <Stack direction={{ xs: "column", sm: "row" }} spacing={1.5} justifyContent="center" alignItems="center" mt={2.5}>
+            <Button component={Link} href="/compare-voices" variant="contained" size="large">
+              Compare voices
+            </Button>
             <Button
-              variant="contained"
+              variant="outlined"
               color="success"
               size="large"
               startIcon={<ExtensionIcon />}
@@ -155,49 +171,80 @@ const HomePage = () => {
               onClick={(event) => {
                 event.preventDefault();
                 stopSampleVoice();
-                document
-                  .getElementById("browse-extensions")
-                  ?.scrollIntoView({ behavior: "smooth", block: "start" });
+                document.getElementById("browse-extensions")?.scrollIntoView({ behavior: "smooth", block: "start" });
               }}
-              sx={{ color: "#fff" }}
             >
-              Install Extensions
+              Install an extension
             </Button>
+            <DemoVideoDialog />
           </Stack>
-
-          <Stack spacing={2} alignItems="center" mt={3} mb={2.5}>
-            <Button component={Link} href="/free-text-to-speech" variant="outlined">
-              Try browser speech without installing
+          <Stack spacing={1} alignItems="center" mt={2}>
+            <Button component={Link} href="/free-text-to-speech" variant="text">
+              Try browser speech with your own text, without installing
             </Button>
             <FeatureTagRow />
           </Stack>
-
-          <Button component={Link} href="/compare-voices">Compare recorded voices</Button>
         </Box>
 
-        <Box
-          id="browse-extensions"
-          component="section"
-          sx={{ scrollMarginTop: 24 }}
-        >
-          <Typography
-            component="h2"
-            variant="h4"
-            color="text.primary"
-            textAlign="center"
-            mb={1}
-          >
+        <Box component="section" aria-labelledby="preview-heading" sx={{ mb: { xs: 5, sm: 7 }, maxWidth: 900, mx: "auto" }}>
+          <Typography id="preview-heading" component="h2" variant="h5" textAlign="center" gutterBottom>
+            Two-voice preview
+          </Typography>
+          <HomepagePreview />
+        </Box>
+
+        <Box component="section" aria-labelledby="tasks-heading" sx={{ mb: { xs: 5, sm: 7 } }}>
+          <Typography id="tasks-heading" component="h2" variant="h4" textAlign="center" gutterBottom>
+            What do you want to do?
+          </Typography>
+          <Grid container spacing={2}>
+            {TASKS.map((task) => (
+              <Grid item xs={12} sm={6} md={4} key={task.href}>
+                <Box sx={{ p: 2, border: 1, borderColor: "divider", borderRadius: 2, height: "100%", bgcolor: "background.paper" }}>
+                  <Typography component="h3" variant="subtitle1">
+                    <Link href={task.href}>{task.title}</Link>
+                  </Typography>
+                  <Typography variant="body2" color="text.secondary">{task.text}</Typography>
+                </Box>
+              </Grid>
+            ))}
+            <Grid item xs={12} sm={6} md={4}>
+              <Box sx={{ p: 2, border: 1, borderColor: "divider", borderRadius: 2, height: "100%", bgcolor: "background.paper" }}>
+                <Typography component="h3" variant="subtitle1">
+                  <a href="https://www.gpt-reader.com/transcribe-audio-chrome">Transcribe a recording</a>
+                </Typography>
+                <Typography variant="body2" color="text.secondary">Transcription is handled by GPT Reader &amp; Transcriber on chatgpt.com.</Typography>
+              </Box>
+            </Grid>
+            <Grid item xs={12} sm={6} md={4}>
+              <Box sx={{ p: 2, border: 1, borderColor: "divider", borderRadius: 2, height: "100%", bgcolor: "background.paper" }}>
+                <Typography component="h3" variant="subtitle1">
+                  <Link href="/voice-over-generator">Create a voiceover</Link>
+                </Typography>
+                <Typography variant="body2" color="text.secondary">Time a script, generate narration and download the MP3.</Typography>
+              </Box>
+            </Grid>
+            <Grid item xs={12} sm={6} md={4}>
+              <Box sx={{ p: 2, border: 1, borderColor: "divider", borderRadius: 2, height: "100%", bgcolor: "background.paper" }}>
+                <Typography component="h3" variant="subtitle1">
+                  <Link href="/languages">Choose a language</Link>
+                </Typography>
+                <Typography variant="body2" color="text.secondary">Browse speech languages, accents and scripts.</Typography>
+              </Box>
+            </Grid>
+          </Grid>
+        </Box>
+
+        <Box id="browse-extensions" component="section" sx={{ scrollMarginTop: 24, mb: { xs: 5, sm: 7 } }}>
+          <Typography component="h2" variant="h4" color="text.primary" textAlign="center" mb={1}>
             Browse Extensions
           </Typography>
-          <Typography
-            variant="body2"
-            color="text.secondary"
-            textAlign="center"
-            mb={3}
-          >
-            Preview sample voices, then install on Chrome, Firefox, or Edge
+          <Typography variant="body2" color="text.secondary" textAlign="center" mb={2}>
+            Preview recorded sample voices, then install on Chrome, Firefox, or Edge
           </Typography>
-
+          <Box sx={{ maxWidth: 560, mx: "auto", mb: 2 }}>
+            <CopyDesktopLink />
+          </Box>
           <Grid container spacing={3} alignItems="stretch">
             {EXTENSIONS.map((ext) => {
               const preview = EXTENSION_PREVIEWS[ext.slug];
@@ -209,8 +256,147 @@ const HomePage = () => {
               );
             })}
           </Grid>
+
+          <Typography component="h3" variant="h5" sx={{ mt: 5 }} gutterBottom>
+            Compare the nine extensions
+          </Typography>
+          <Box sx={{ overflowX: "auto" }}>
+            <Box component="table" sx={{ width: "100%", minWidth: 760, borderCollapse: "collapse", "& th, & td": { border: 1, borderColor: "divider", p: 1, textAlign: "left", verticalAlign: "top", fontSize: "0.875rem" } }}>
+              <thead>
+                <tr>
+                  <th scope="col">Extension</th>
+                  <th scope="col">Browsers</th>
+                  <th scope="col">Works on</th>
+                  <th scope="col">Sign-in</th>
+                  <th scope="col">Input</th>
+                  <th scope="col">Export</th>
+                  <th scope="col">First free action</th>
+                </tr>
+              </thead>
+              <tbody>
+                {EXTENSIONS.map((ext) => (
+                  <tr key={ext.slug}>
+                    <th scope="row"><Link href={`/${ext.slug}`}>{ext.name}</Link></th>
+                    <td>{["Chrome", "Firefox", ...(ext.edge ? ["Edge"] : [])].join(", ")}</td>
+                    <td>{SITES[ext.slug]}</td>
+                    <td>{SIGN_IN[ext.slug]}</td>
+                    <td>Pasted text, selected text, PDF, DOCX, TXT, EPUB</td>
+                    <td>Audio download; free downloads limited to around 5 minutes</td>
+                    <td>Play a recorded sample on its card</td>
+                  </tr>
+                ))}
+              </tbody>
+            </Box>
+          </Box>
+          <Typography variant="caption" color="text.secondary" component="p" sx={{ mt: 1 }}>
+            Browser availability comes from the store listings linked on each card. Input types, download limits and sign-in details come from each extension.
+          </Typography>
+        </Box>
+
+        <Box component="section" aria-labelledby="journey-heading" sx={{ mb: { xs: 5, sm: 7 } }}>
+          <Typography id="journey-heading" component="h2" variant="h4" gutterBottom>
+            From preview to first success with ChatGPT Reader
+          </Typography>
+          <Typography sx={{ mb: 2 }}>
+            Example: select the sentence “The last ferry left the island at dusk.” on a web page, send it to the reader, choose a voice and press Play Voice.
+          </Typography>
+          <Grid container spacing={2}>
+            {[
+              {
+                src: "/images/extension/chrome-pin.png",
+                width: 1024,
+                height: 788,
+                alt: "Chrome extensions menu with the extensions icon marked First and GPT Reader marked Second beside its pin icon",
+                caption: "1. Install the extension and pin it from the Chrome extensions menu.",
+              },
+              {
+                src: "/images/extension/webreader.png",
+                width: 1684,
+                height: 796,
+                alt: "Context menu on selected text showing Read Aloud Using GPT Reader, with Send selected text to GPT Reader",
+                caption: "2. Select text on a page, right-click, open Read Aloud Using GPT Reader and choose Send selected text to GPT Reader.",
+              },
+              {
+                src: "/images/extension/upload-docs-chrome.png",
+                width: 2880,
+                height: 1800,
+                alt: "GPT Reader panel with Play Voice, the voice Ember, MP3 format, and uploads for PDF, DOCX, TXT and EPUB",
+                caption: "3. Choose a voice, then press Play Voice. You can also upload a PDF, DOCX, TXT or EPUB file.",
+              },
+            ].map((shot) => (
+              <Grid item xs={12} md={4} key={shot.src}>
+                <Box component="figure" sx={{ m: 0 }}>
+                  <Image
+                    src={shot.src}
+                    alt={shot.alt}
+                    width={shot.width}
+                    height={shot.height}
+                    sizes="(max-width: 900px) 100vw, 380px"
+                    loading="lazy"
+                    style={{ width: "100%", height: 240, objectFit: "cover", objectPosition: "top", borderRadius: 8, border: "1px solid #ddd" }}
+                  />
+                  <Typography component="figcaption" variant="body2" color="text.secondary" sx={{ mt: 1 }}>{shot.caption}</Typography>
+                </Box>
+              </Grid>
+            ))}
+          </Grid>
+          <Typography sx={{ mt: 2 }}>
+            <Link href="/gpt-reader">ChatGPT Reader details</Link>
+            {" · "}
+            <a href="https://www.gpt-reader.com/install">GPT Reader installation guide</a>
+          </Typography>
+        </Box>
+
+        <Box component="section" aria-labelledby="discover-heading" sx={{ mb: { xs: 5, sm: 7 } }}>
+          <Typography id="discover-heading" component="h2" variant="h4" gutterBottom>
+            Discover languages and voices
+          </Typography>
+          <Grid container spacing={2}>
+            <Grid item xs={12} md={6}>
+              <Typography component="h3" variant="h6" gutterBottom>Languages</Typography>
+              <Stack direction="row" flexWrap="wrap" useFlexGap spacing={1.5}>
+                {["spanish", "french", "arabic", "urdu", "hindi", "japanese"].map((slug) => (
+                  <Link key={slug} href={`/language/${slug}`}>{slug[0].toUpperCase() + slug.slice(1)} text to speech</Link>
+                ))}
+              </Stack>
+              <Typography sx={{ mt: 1 }}><Link href="/languages">All text to speech languages</Link></Typography>
+            </Grid>
+            <Grid item xs={12} md={6}>
+              <Typography component="h3" variant="h6" gutterBottom>Voices</Typography>
+              <Stack direction="row" flexWrap="wrap" useFlexGap spacing={1.5}>
+                <Link href="/voices/british">British voices</Link>
+                <Link href="/voices/american">American voices</Link>
+                <Link href="/voices/deep">Deep voices</Link>
+                <Link href="/voices/narrator">Narrator voices</Link>
+                <Link href="/voices/female">Female voices</Link>
+                <Link href="/voices/male">Male voices</Link>
+              </Stack>
+              <Typography sx={{ mt: 1 }}><Link href="/voices">AI voice library</Link></Typography>
+            </Grid>
+          </Grid>
+        </Box>
+
+        <Box component="section" aria-labelledby="faq-heading" sx={{ mb: { xs: 4, sm: 6 }, maxWidth: 900, mx: "auto" }}>
+          <Typography id="faq-heading" component="h2" variant="h4" gutterBottom>
+            Questions
+          </Typography>
+          <Stack spacing={1}>
+            {FAQS.map((faq) => (
+              <Box component="details" key={faq.question} sx={{ border: 1, borderColor: "divider", borderRadius: 1, p: 1.5, bgcolor: "background.paper" }}>
+                <Typography component="summary" variant="subtitle1" sx={{ cursor: "pointer" }}>{faq.question}</Typography>
+                <Typography sx={{ mt: 1 }}>{faq.answer}</Typography>
+                <Typography sx={{ mt: 1 }}>
+                  {faq.href.startsWith("http") ? <a href={faq.href}>{faq.label}</a> : <Link href={faq.href}>{faq.label}</Link>}
+                </Typography>
+              </Box>
+            ))}
+          </Stack>
+          <Box textAlign="center" sx={{ mt: 4 }}>
+            <Button component={Link} href="/compare-voices" variant="contained" size="large">Compare voices side by side</Button>
+          </Box>
         </Box>
       </Container>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, "\\u003c") }} />
     </Box>
   );
 };

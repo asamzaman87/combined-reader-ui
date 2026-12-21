@@ -1,4 +1,6 @@
 import { pageMetadata } from "@/app/page-metadata";
+import ReviewSections from "@/components/review/review-sections";
+import { reviewFor } from "@/data/review-content";
 import Link from "next/link";
 import { Box, Typography } from "@mui/material";
 import GrowthPage, { Section } from "@/components/growth/page-shell";
@@ -49,6 +51,7 @@ export default function ClaudeVsChatGptPage() {
         <Typography>The extension text for both ChatGPT Reader and Claude Reader says free text-to-speech downloads are limited to around five minutes. Paid plans support longer downloads.</Typography>
         <Typography>If playback stops, refresh the provider page, check that you are signed in, and retry a shorter passage. Use <Link href="/free-text-to-speech">browser speech</Link> if you need to listen while the provider is unavailable.</Typography>
       </Section>
+    <ReviewSections sections={reviewFor("/claude-vs-chatgpt-read-aloud")} />
     </GrowthPage>
   );
 }

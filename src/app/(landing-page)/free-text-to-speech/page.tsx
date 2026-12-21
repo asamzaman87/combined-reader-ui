@@ -1,3 +1,4 @@
+import PageBreadcrumbs from "@/components/review/page-breadcrumbs";
 import { pageMetadata } from "@/app/page-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -16,6 +17,8 @@ import Image from "next/image";
 import FreeTtsWidgetLazy from "@/components/free-tts/free-tts-widget-lazy";
 import { EXTENSIONS } from "@/data/extensions";
 import LandingTopBar from "../_components/landing-top-bar";
+import ReviewSections from "@/components/review/review-sections";
+import { reviewFor } from "@/data/review-content";
 
 const FAQS = [
   {
@@ -67,13 +70,14 @@ export default function FreeTextToSpeechPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
       <LandingTopBar />
+      <PageBreadcrumbs />
       <Container sx={{ py: { xs: 4, sm: 6 } }}>
         <Stack spacing={4}>
           <Box textAlign="center">
             <Typography component="h1" variant="h3" color="text.primary" gutterBottom>
               Free AI Text to Speech Online
             </Typography>
-            <Typography variant="h6" color="text.secondary" maxWidth={760} mx="auto">
+            <Typography component="p" variant="h6" color="text.secondary" maxWidth={760} mx="auto">
               Try text-to-speech in your browser, then pick the Reader extension
               for your favorite AI platform.
             </Typography>
@@ -105,7 +109,7 @@ export default function FreeTextToSpeechPage() {
                           style={{ borderRadius: "50%" }}
                         />
                         <Box>
-                          <Typography variant="subtitle1">{ext.name}</Typography>
+                          <Typography component="h3" variant="subtitle1">{ext.name}</Typography>
                           <Typography variant="body2" color="text.secondary">
                             {ext.shortBlurb}
                           </Typography>
@@ -160,7 +164,7 @@ export default function FreeTextToSpeechPage() {
             <Stack spacing={2}>
               {FAQS.map((faq) => (
                 <Box key={faq.question}>
-                  <Typography variant="subtitle1">{faq.question}</Typography>
+                  <Typography component="h3" variant="subtitle1">{faq.question}</Typography>
                   <Typography variant="body2" color="text.secondary">
                     {faq.answer}
                   </Typography>
@@ -168,6 +172,8 @@ export default function FreeTextToSpeechPage() {
               ))}
             </Stack>
           </Box>
+
+          <ReviewSections sections={reviewFor("/free-text-to-speech")} />
 
           <Box textAlign="center">
             <Typography variant="body2" color="text.secondary" gutterBottom>
