@@ -4,253 +4,337 @@
    "title": "टेक्स्ट को ऑडियो में बदलें",
    "body": "तारीख़ शब्दों में लिखें और सूची के हर बिंदु के बाद पूर्ण विराम दें।",
    "example": "पहले 4/5 सुनें। अगर तारीख़ उलट जाए तो महीने का नाम लिखें।",
-   "partner": "/blog"
+   "partner": "/blog",
+   "topic": "रीडर की तुलना",
+   "tip": "तेज़ आवाज़ ज़्यादा साफ़ लग सकती है। दोनों का वॉल्यूम बराबर रखें। एक ही वाक्य सुनें और बीच में रोककर वहीं से दोबारा चलाएँ।"
   },
   "/blog/how-to-read-pdf-aloud": {
    "title": "PDF सुनें",
    "body": "पहले एक पंक्ति चुनें। स्कैन में टेक्स्ट न चुने तो OCR से अक्षर पहचानें।",
    "example": "दो कॉलम हों तो बायाँ कॉलम अलग सुनें।",
-   "partner": "/blog"
+   "partner": "/blog",
+   "topic": "दस्तावेज़ सुनना",
+   "tip": "अगर कोई अनुच्छेद छूट जाए तो उस हिस्से को सादे टेक्स्ट के रूप में पेस्ट करें। क्रम पहले से गड़बड़ हो तो एक बार में एक कॉलम सुनें।"
   },
   "/blog/text-to-speech-for-students": {
    "title": "पढ़ाई के लिए ऑडियो",
    "body": "नोट्स का एक हिस्सा सुनें और देखे बिना उसका सार बोलें।",
    "example": "दो मुख्य बातें याद न आएँ तो गति घटाएँ और केवल वही हिस्सा दोहराएँ।",
-   "partner": "/blog"
+   "partner": "/blog",
+   "topic": "दोहराकर सीखना",
+   "tip": "जवाब से पहले ऑडियो रोकें और मुख्य बात बोलें। याद न आए तो रफ़्तार बदलने से पहले छोटे हिस्सों में सुनें।"
   },
   "/blog/text-to-speech-on-iphone": {
    "title": "iPhone पर सुनें",
    "body": "ऐक्सेसिबिलिटी सेटिंग में चुना हुआ टेक्स्ट पढ़ने का विकल्प चालू करें।",
    "example": "Safari में एक वाक्य चुनें। MP3 के लिए उसे वेब प्लेयर में चिपकाएँ।",
-   "partner": "/free-text-to-speech"
+   "partner": "/free-text-to-speech",
+   "topic": "डिवाइस और ब्राउज़र",
+   "tip": "आवाज़ सूची में न मिले तो डिवाइस की सेटिंग में उसे सुनें। वहाँ चले तो काम सहेजकर पेज फिर खोलें।"
   },
   "/blog/text-to-speech-on-android": {
    "title": "Android पर सुनें",
    "body": "सिस्टम की टेक्स्ट पढ़ने की सेटिंग में भाषा और आवाज़ चुनें।",
    "example": "आवाज़ न मिले तो उस भाषा का पैक जोड़ें। ऑफ़लाइन सुनने के लिए MP3 सहेजें।",
-   "partner": "/text-to-mp3"
+   "partner": "/text-to-mp3",
+   "topic": "डिवाइस और ब्राउज़र",
+   "tip": "आवाज़ सूची में न मिले तो डिवाइस की सेटिंग में उसे सुनें। वहाँ चले तो काम सहेजकर पेज फिर खोलें।"
   },
   "/blog/read-aloud-on-mac": {
    "title": "Mac पर पढ़वाएँ",
    "body": "ऐक्सेसिबिलिटी में चुने हुए टेक्स्ट को बोलने का विकल्प और उसका शॉर्टकट देखें।",
    "example": "एक अनुच्छेद चुनें। शॉर्टकट न चले तो दूसरी ऐप में आज़माएँ।",
-   "partner": "/read-webpages-aloud"
+   "partner": "/read-webpages-aloud",
+   "topic": "डिवाइस और ब्राउज़र",
+   "tip": "आवाज़ सूची में न मिले तो डिवाइस की सेटिंग में उसे सुनें। वहाँ चले तो काम सहेजकर पेज फिर खोलें।"
   },
   "/blog/edge-read-aloud-vs-extensions": {
    "title": "Edge या एक्सटेंशन",
    "body": "सिर्फ़ सुनना हो तो Edge की अपनी सुविधा आज़माएँ।",
    "example": "PDF का वही पन्ना दोनों में सुनें। फ़ाइल चाहिए तो डाउनलोड का विकल्प अलग से जाँचें।",
-   "partner": "/pdf-reader-aloud"
+   "partner": "/pdf-reader-aloud",
+   "topic": "रीडर की तुलना",
+   "tip": "तेज़ आवाज़ ज़्यादा साफ़ लग सकती है। दोनों का वॉल्यूम बराबर रखें। एक ही वाक्य सुनें और बीच में रोककर वहीं से दोबारा चलाएँ।"
   },
   "/blog/chrome-vs-firefox-for-reading": {
    "title": "Chrome या Firefox",
    "body": "जिस ब्राउज़र में पढ़ते हैं उसमें एक्सटेंशन की उपलब्धता जाँचें।",
    "example": "दोनों में वही लेख खोलें। दोबारा शुरू करने पर जगह छूटती है या नहीं सुनें।",
-   "partner": "/text-to-speech-chrome-extensions"
+   "partner": "/text-to-speech-chrome-extensions",
+   "topic": "रीडर की तुलना",
+   "tip": "तेज़ आवाज़ ज़्यादा साफ़ लग सकती है। दोनों का वॉल्यूम बराबर रखें। एक ही वाक्य सुनें और बीच में रोककर वहीं से दोबारा चलाएँ।"
   },
   "/blog/local-vs-cloud-voices": {
    "title": "डिवाइस या क्लाउड",
    "body": "डिवाइस की हर आवाज़ ऑफ़लाइन नहीं चलती। निजी टेक्स्ट डालने से पहले सेवा की शर्तें देखें।",
    "example": "साधारण वाक्य को इंटरनेट बंद करके सुनें।",
-   "partner": "/free-text-to-speech"
+   "partner": "/free-text-to-speech",
+   "topic": "रीडर की तुलना",
+   "tip": "तेज़ आवाज़ ज़्यादा साफ़ लग सकती है। दोनों का वॉल्यूम बराबर रखें। एक ही वाक्य सुनें और बीच में रोककर वहीं से दोबारा चलाएँ।"
   },
   "/blog/install-system-voices": {
    "title": "नई आवाज़ जोड़ें",
    "body": "सिस्टम की वाचन सेटिंग में अपनी भाषा की आवाज़ डाउनलोड करें।",
    "example": "ब्राउज़र फिर खोलें। कीबोर्ड की भाषा बदलना काफ़ी नहीं है।",
-   "partner": "/help/text-to-speech-not-working"
+   "partner": "/help/text-to-speech-not-working",
+   "topic": "डिवाइस और ब्राउज़र",
+   "tip": "आवाज़ सूची में न मिले तो डिवाइस की सेटिंग में उसे सुनें। वहाँ चले तो काम सहेजकर पेज फिर खोलें।"
   },
   "/blog/listen-to-long-text": {
    "title": "लंबा लेख सुनें",
    "body": "शीर्षकों पर भाग बनाएँ।",
    "example": "आखिरी वाक्य कटे तो उसे अगले भाग की शुरुआत में रखें।",
-   "partner": "/text-to-audiobook"
+   "partner": "/text-to-audiobook",
+   "topic": "दस्तावेज़ सुनना",
+   "tip": "अगर कोई अनुच्छेद छूट जाए तो उस हिस्से को सादे टेक्स्ट के रूप में पेस्ट करें। क्रम पहले से गड़बड़ हो तो एक बार में एक कॉलम सुनें।"
   },
   "/blog/reading-speed-calculator": {
    "title": "सुनने का समय",
    "body": "शब्द गिनकर प्रति मिनट की गति से भाग दें।",
    "example": "900 शब्द ÷ 150 यानी 6 मिनट। विराम का समय जोड़ें।",
-   "partner": "/text-to-audiobook"
+   "partner": "/text-to-audiobook",
+   "topic": "स्क्रिप्ट और रिकॉर्डिंग",
+   "tip": "समय ज़्यादा लगे तो दोहराई गई एक बात हटाएँ। दृश्य बदलने पर जो विराम है उसे बनाए रखें और फिर समय नापें।"
   },
   "/blog/text-to-speech-pronunciation": {
    "title": "उच्चारण सुधारें",
    "body": "सिर्फ़ सुनने वाली प्रति में वर्तनी बदलें।",
    "example": "USB को एक शब्द पढ़े तो यू एस बी लिखें।",
-   "partner": "/voices"
+   "partner": "/voices",
+   "topic": "उच्चारण और भाषा",
+   "tip": "एक शब्द गलत सुनाई दे तो उसे आसपास के शब्दों के साथ चलाएँ। पूरा वाक्य अटपटा लगे तो वर्तनी बदलने से पहले आवाज़ की भाषा देखें।"
   },
   "/blog/numbers-dates-and-currency": {
    "title": "तारीख़ और राशि",
    "body": "मुद्रा और महीने का नाम पूरा लिखें।",
    "example": "3/4 और $5 को 3 अप्रैल और पाँच अमेरिकी डॉलर तभी लिखें जब यही अर्थ हो।",
-   "partner": "/free-text-to-speech"
+   "partner": "/free-text-to-speech",
+   "topic": "सुनने के लिए संपादन",
+   "tip": "बदला हुआ अंश बिना देखे सुनें और अपने शब्दों में दोहराएँ। कोई शर्त या इकाई छूट गई हो तो मूल पाठ से एक बार में एक वाक्य वापस जोड़ें।"
   },
   "/blog/bilingual-text-to-speech": {
    "title": "दो भाषाओं का वाचन",
    "body": "भाषा बदलते ही नया अंश शुरू करें।",
    "example": "हिंदी वाक्य के बाद अंग्रेज़ी पंक्ति के लिए आवाज़ बदलें।",
-   "partner": "/languages"
+   "partner": "/languages",
+   "topic": "उच्चारण और भाषा",
+   "tip": "एक शब्द गलत सुनाई दे तो उसे आसपास के शब्दों के साथ चलाएँ। पूरा वाक्य अटपटा लगे तो वर्तनी बदलने से पहले आवाज़ की भाषा देखें।"
   },
   "/blog/spanish-accents-for-listening": {
    "title": "स्पेनिश लहजे",
    "body": "वाक्य और गति समान रखें।",
    "example": "Gracias को स्पेन और मेक्सिको की आवाज़ों में सुनें।",
-   "partner": "/language/spanish"
+   "partner": "/language/spanish",
+   "topic": "उच्चारण और भाषा",
+   "tip": "एक शब्द गलत सुनाई दे तो उसे आसपास के शब्दों के साथ चलाएँ। पूरा वाक्य अटपटा लगे तो वर्तनी बदलने से पहले आवाज़ की भाषा देखें।"
   },
   "/blog/english-listening-shadowing": {
    "title": "अंग्रेज़ी साथ बोलें",
    "body": "आवाज़ से आधा पल पीछे बोलें।",
    "example": "See you soon से शुरू करें। लय टूटे तो गति घटाएँ।",
-   "partner": "/language/english"
+   "partner": "/language/english",
+   "topic": "दोहराकर सीखना",
+   "tip": "जवाब से पहले ऑडियो रोकें और मुख्य बात बोलें। याद न आए तो रफ़्तार बदलने से पहले छोटे हिस्सों में सुनें।"
   },
   "/blog/listen-and-read-with-dyslexia": {
    "title": "सुनते हुए पढ़ें",
    "body": "एक बार में एक पंक्ति देखें।",
    "example": "जगह भूलें तो बाकी पंक्तियाँ ढककर छोटा हिस्सा दोहराएँ।",
-   "partner": "/read-webpages-aloud"
+   "partner": "/read-webpages-aloud",
+   "topic": "दोहराकर सीखना",
+   "tip": "जवाब से पहले ऑडियो रोकें और मुख्य बात बोलें। याद न आए तो रफ़्तार बदलने से पहले छोटे हिस्सों में सुनें।"
   },
   "/blog/proofread-by-listening": {
    "title": "सुनकर प्रूफ़ पढ़ें",
    "body": "पहले स्क्रीन देखे बिना सुनें।",
    "example": "दो बार आया शब्द चिह्नित करें और मूल प्रति में जाँचें।",
-   "partner": "/word-reader-aloud"
+   "partner": "/word-reader-aloud",
+   "topic": "सुनने के लिए संपादन",
+   "tip": "बदला हुआ अंश बिना देखे सुनें और अपने शब्दों में दोहराएँ। कोई शर्त या इकाई छूट गई हो तो मूल पाठ से एक बार में एक वाक्य वापस जोड़ें।"
   },
   "/blog/read-research-papers-aloud": {
    "title": "शोधपत्र सुनें",
    "body": "सार और निष्कर्ष अलग सुनें।",
    "example": "संदर्भ बीच में आएँ तो प्रति से हटाएँ। आँकड़े मूल तालिका में जाँचें।",
-   "partner": "/pdf-reader-aloud"
+   "partner": "/pdf-reader-aloud",
+   "topic": "दस्तावेज़ सुनना",
+   "tip": "अगर कोई अनुच्छेद छूट जाए तो उस हिस्से को सादे टेक्स्ट के रूप में पेस्ट करें। क्रम पहले से गड़बड़ हो तो एक बार में एक कॉलम सुनें।"
   },
   "/blog/listen-to-powerpoint-notes": {
    "title": "PowerPoint के नोट्स",
    "body": "स्लाइड का शीर्षक और वक्ता के नोट्स साथ रखें।",
    "example": "पेज बदलने की जगह विराम दें। स्क्रीन का पूरा पाठ फिर न पढ़ें।",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "दस्तावेज़ सुनना",
+   "tip": "अगर कोई अनुच्छेद छूट जाए तो उस हिस्से को सादे टेक्स्ट के रूप में पेस्ट करें। क्रम पहले से गड़बड़ हो तो एक बार में एक कॉलम सुनें।"
   },
   "/blog/listen-to-google-docs": {
    "title": "Google Docs सुनें",
    "body": "सिर्फ़ मुख्य टेक्स्ट चुनकर प्लेयर में डालें।",
    "example": "टिप्पणियाँ भी सुनाई दें तो सादा टेक्स्ट चिपकाएँ।",
-   "partner": "/word-reader-aloud"
+   "partner": "/word-reader-aloud",
+   "topic": "दस्तावेज़ सुनना",
+   "tip": "अगर कोई अनुच्छेद छूट जाए तो उस हिस्से को सादे टेक्स्ट के रूप में पेस्ट करें। क्रम पहले से गड़बड़ हो तो एक बार में एक कॉलम सुनें।"
   },
   "/blog/epub-vs-pdf-for-listening": {
    "title": "EPUB या PDF",
    "body": "लगातार गद्य के लिए EPUB आज़माएँ।",
    "example": "PDF में पन्ने स्थिर हैं। दोनों में दो कॉलम का क्रम जाँचें।",
-   "partner": "/epub-reader-aloud"
+   "partner": "/epub-reader-aloud",
+   "topic": "दस्तावेज़ सुनना",
+   "tip": "अगर कोई अनुच्छेद छूट जाए तो उस हिस्से को सादे टेक्स्ट के रूप में पेस्ट करें। क्रम पहले से गड़बड़ हो तो एक बार में एक कॉलम सुनें।"
   },
   "/blog/find-public-domain-ebooks": {
    "title": "सार्वजनिक डोमेन की किताबें",
    "body": "स्रोत पर संस्करण और अधिकार की सूचना पढ़ें।",
    "example": "मूल और नए अनुवाद की स्थिति अलग-अलग जाँचें।",
-   "partner": "/epub-reader-aloud"
+   "partner": "/epub-reader-aloud",
+   "topic": "इस्तेमाल की शर्तें",
+   "tip": "डाउनलोड की अनुमति होने से दोबारा बाँटने की अनुमति तय नहीं होती। प्रकाशन से पहले सामग्री और आवाज़ दोनों की शर्तें पढ़ें।"
   },
   "/blog/audiobook-chapter-order": {
    "title": "अध्यायों का क्रम",
    "body": "फ़ाइल के नाम में बराबर अंक रखें।",
    "example": "1, 10, 2 से बचने के लिए 01, 02, 10 लिखें।",
-   "partner": "/text-to-audiobook"
+   "partner": "/text-to-audiobook",
+   "topic": "दस्तावेज़ सुनना",
+   "tip": "अगर कोई अनुच्छेद छूट जाए तो उस हिस्से को सादे टेक्स्ट के रूप में पेस्ट करें। क्रम पहले से गड़बड़ हो तो एक बार में एक कॉलम सुनें।"
   },
   "/blog/mp3-file-size-calculator": {
    "title": "MP3 का आकार",
    "body": "सेकंड और kbps का गुणनफल 8000 से भाग दें।",
    "example": "600 सेकंड × 128 kbps लगभग 9.6 MB है। बदलती बिटरेट में आकार अलग होगा।",
-   "partner": "/text-to-mp3"
+   "partner": "/text-to-mp3",
+   "topic": "ऑडियो सहेजना और चलाना",
+   "tip": "जिस डिवाइस पर सुनना है उस पर छोटी फ़ाइल पूरी चलाएँ। न खुले तो सिर्फ़ नाम का आखिरी हिस्सा न बदलें। सही फ़ॉर्मैट में दोबारा सेव करें।"
   },
   "/blog/mp3-vs-wav-for-voiceovers": {
    "title": "MP3 या WAV",
    "body": "साझा करने के लिए MP3 और संपादन के लिए मूल PCM WAV रखें।",
    "example": "MP3 को WAV बनाने से खोई गुणवत्ता नहीं लौटती।",
-   "partner": "/text-to-mp3"
+   "partner": "/text-to-mp3",
+   "topic": "ऑडियो सहेजना और चलाना",
+   "tip": "जिस डिवाइस पर सुनना है उस पर छोटी फ़ाइल पूरी चलाएँ। न खुले तो सिर्फ़ नाम का आखिरी हिस्सा न बदलें। सही फ़ॉर्मैट में दोबारा सेव करें।"
   },
   "/blog/add-narration-to-capcut": {
    "title": "CapCut में आवाज़ जोड़ें",
    "body": "ऑडियो आयात करके पहली तस्वीर से मिलाएँ।",
    "example": "अंत पीछे रह जाए तो विराम काटें और आखिरी दृश्य फिर सुनें।",
-   "partner": "/youtube-voice-over"
+   "partner": "/youtube-voice-over",
+   "topic": "ऑडियो सहेजना और चलाना",
+   "tip": "जिस डिवाइस पर सुनना है उस पर छोटी फ़ाइल पूरी चलाएँ। न खुले तो सिर्फ़ नाम का आखिरी हिस्सा न बदलें। सही फ़ॉर्मैट में दोबारा सेव करें।"
   },
   "/blog/add-voiceover-to-canva": {
    "title": "Canva में वाचन",
    "body": "हर पेज के लिए अलग क्लिप रखें।",
    "example": "आखिरी शब्द कटे तो पेज की अवधि बढ़ाएँ।",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "ऑडियो सहेजना और चलाना",
+   "tip": "जिस डिवाइस पर सुनना है उस पर छोटी फ़ाइल पूरी चलाएँ। न खुले तो सिर्फ़ नाम का आखिरी हिस्सा न बदलें। सही फ़ॉर्मैट में दोबारा सेव करें।"
   },
   "/blog/voiceover-script-length": {
    "title": "स्क्रिप्ट की लंबाई",
    "body": "नमूना बोलकर समय मापें।",
    "example": "30 सेकंड में 60 शब्द आएँ तो एक मिनट में 120 से कम रखें ताकि विराम मिले।",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "स्क्रिप्ट और रिकॉर्डिंग",
+   "tip": "समय ज़्यादा लगे तो दोहराई गई एक बात हटाएँ। दृश्य बदलने पर जो विराम है उसे बनाए रखें और फिर समय नापें।"
   },
   "/blog/make-an-elearning-voiceover": {
    "title": "ऑनलाइन पाठ की आवाज़",
    "body": "हर निर्देश को अलग रिकॉर्ड करें।",
    "example": "अगला कदम बताने से पहले बटन दबाने का समय दें।",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "स्क्रिप्ट और रिकॉर्डिंग",
+   "tip": "समय ज़्यादा लगे तो दोहराई गई एक बात हटाएँ। दृश्य बदलने पर जो विराम है उसे बनाए रखें और फिर समय नापें।"
   },
   "/blog/podcast-intro-script": {
    "title": "पॉडकास्ट की शुरुआत",
    "body": "पहले श्रोता का सवाल बोलें, फिर शो का नाम।",
    "example": "पहले दस सेकंड सुनें। विषय साफ़ न हो तो परिचय घटाएँ।",
-   "partner": "/voices/announcer"
+   "partner": "/voices/announcer",
+   "topic": "स्क्रिप्ट और रिकॉर्डिंग",
+   "tip": "समय ज़्यादा लगे तो दोहराई गई एक बात हटाएँ। दृश्य बदलने पर जो विराम है उसे बनाए रखें और फिर समय नापें।"
   },
   "/blog/two-voice-language-lessons": {
    "title": "दो आवाज़ों का पाठ",
    "body": "सवाल और जवाब के लिए अलग आवाज़ें रखें।",
    "example": "जवाब से पहले दो सेकंड छोड़कर ख़ुद बोलें।",
-   "partner": "/voice-dialogue"
+   "partner": "/voice-dialogue",
+   "topic": "उच्चारण और भाषा",
+   "tip": "एक शब्द गलत सुनाई दे तो उसे आसपास के शब्दों के साथ चलाएँ। पूरा वाक्य अटपटा लगे तो वर्तनी बदलने से पहले आवाज़ की भाषा देखें।"
   },
   "/blog/full-cast-audiobook-planning": {
    "title": "कई पात्रों की ऑडियोबुक",
    "body": "हर पात्र की आवाज़ और गति लिखें।",
    "example": "दो पात्र एक जैसे लगें तो पहले उनका छोटा संवाद बदलकर सुनें।",
-   "partner": "/voice-dialogue"
+   "partner": "/voice-dialogue",
+   "topic": "स्क्रिप्ट और रिकॉर्डिंग",
+   "tip": "समय ज़्यादा लगे तो दोहराई गई एक बात हटाएँ। दृश्य बदलने पर जो विराम है उसे बनाए रखें और फिर समय नापें।"
   },
   "/blog/business-phone-menu-scripts": {
    "title": "फ़ोन मेन्यू",
    "body": "पहले काम बताएँ, फिर अंक।",
    "example": "“बिल के लिए एक दबाएँ” फ़ोन पर सुनें। विकल्पों के बीच रुकें।",
-   "partner": "/voicemail-greeting-generator"
+   "partner": "/voicemail-greeting-generator",
+   "topic": "स्क्रिप्ट और रिकॉर्डिंग",
+   "tip": "समय ज़्यादा लगे तो दोहराई गई एक बात हटाएँ। दृश्य बदलने पर जो विराम है उसे बनाए रखें और फिर समय नापें।"
   },
   "/blog/voiceover-usage-rights": {
    "title": "आवाज़ के उपयोग की अनुमति",
    "body": "स्क्रिप्ट और आवाज़ दोनों की शर्तें पढ़ें।",
    "example": "विज्ञापन के लिए व्यावसायिक अनुमति अलग जाँचें। डाउनलोड मिलना प्रमाण नहीं है।",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "इस्तेमाल की शर्तें",
+   "tip": "डाउनलोड की अनुमति होने से दोबारा बाँटने की अनुमति तय नहीं होती। प्रकाशन से पहले सामग्री और आवाज़ दोनों की शर्तें पढ़ें।"
   },
   "/blog/compare-ai-voices-fairly": {
    "title": "आवाज़ों का निष्पक्ष मुकाबला",
    "body": "वही टेक्स्ट, गति और वॉल्यूम रखें।",
    "example": "नाम छिपाकर पहले अंक और विराम की स्पष्टता आँकें।",
-   "partner": "/compare-voices"
+   "partner": "/compare-voices",
+   "topic": "रीडर की तुलना",
+   "tip": "तेज़ आवाज़ ज़्यादा साफ़ लग सकती है। दोनों का वॉल्यूम बराबर रखें। एक ही वाक्य सुनें और बीच में रोककर वहीं से दोबारा चलाएँ।"
   },
   "/blog/natural-vs-expressive-voices": {
    "title": "सहज या भावपूर्ण आवाज़",
    "body": "निर्देश और संवाद अलग सुनें।",
    "example": "सवाल में भाव अच्छा हो सकता है लेकिन पते में स्पष्टता चुनें।",
-   "partner": "/voices"
+   "partner": "/voices",
+   "topic": "रीडर की तुलना",
+   "tip": "तेज़ आवाज़ ज़्यादा साफ़ लग सकती है। दोनों का वॉल्यूम बराबर रखें। एक ही वाक्य सुनें और बीच में रोककर वहीं से दोबारा चलाएँ।"
   },
   "/blog/choose-a-voice-for-bedtime-stories": {
    "title": "सोने से पहले कहानी",
    "body": "धीमी स्थिर आवाज़ चुनें।",
    "example": "फुसफुसाहट और विस्मय वाला अंश कम वॉल्यूम पर सुनें। अचानक तेज़ हो तो बदलें।",
-   "partner": "/voices/calm"
+   "partner": "/voices/calm",
+   "topic": "रीडर की तुलना",
+   "tip": "तेज़ आवाज़ ज़्यादा साफ़ लग सकती है। दोनों का वॉल्यूम बराबर रखें। एक ही वाक्य सुनें और बीच में रोककर वहीं से दोबारा चलाएँ।"
   },
   "/blog/screen-reader-vs-text-to-speech": {
    "title": "स्क्रीन रीडर या वाचन",
    "body": "बटन और शीर्षक खोजने के लिए स्क्रीन रीडर इस्तेमाल करें।",
    "example": "लेख सुनना अलग काम है। केवल वाचन से फ़ॉर्म चलाने की उम्मीद न रखें।",
-   "partner": "/read-webpages-aloud"
+   "partner": "/read-webpages-aloud",
+   "topic": "रीडर की तुलना",
+   "tip": "तेज़ आवाज़ ज़्यादा साफ़ लग सकती है। दोनों का वॉल्यूम बराबर रखें। एक ही वाक्य सुनें और बीच में रोककर वहीं से दोबारा चलाएँ।"
   },
   "/blog/text-to-speech-without-an-account": {
    "title": "बिना खाते के सुनें",
    "body": "पहले डिवाइस की आवाज़ से एक वाक्य सुनें।",
    "example": "एक्सटेंशन किसी सेवा का लॉगिन माँगे तो वेब प्लेयर आज़माएँ।",
-   "partner": "/install"
+   "partner": "/install",
+   "topic": "इस्तेमाल की शर्तें",
+   "tip": "डाउनलोड की अनुमति होने से दोबारा बाँटने की अनुमति तय नहीं होती। प्रकाशन से पहले सामग्री और आवाज़ दोनों की शर्तें पढ़ें।"
   },
   "/blog/free-tts-download-limits": {
    "title": "मुफ़्त डाउनलोड की सीमा",
    "body": "अक्षर, समय और दैनिक सीमा अलग जाँचें।",
    "example": "पहले एक अनुच्छेद बनाएँ। कोटा पूरा हो तो रीसेट की प्रतीक्षा करें।",
-   "partner": "/text-to-mp3"
+   "partner": "/text-to-mp3",
+   "topic": "इस्तेमाल की शर्तें",
+   "tip": "डाउनलोड की अनुमति होने से दोबारा बाँटने की अनुमति तय नहीं होती। प्रकाशन से पहले सामग्री और आवाज़ दोनों की शर्तें पढ़ें।"
   },
   "/voices/american": {
    "title": "अमेरिकी अंग्रेज़ी",
@@ -886,253 +970,337 @@
    "title": "文字を音声にする",
    "body": "日付は月名を使い、箇条書きの各項目を句点で区切ります。",
    "example": "4/5が意図と違う読みなら、4月5日のように書きます。",
-   "partner": "/blog"
+   "partner": "/blog",
+   "topic": "読み上げの比較",
+   "tip": "音量が違うと大きい方が明瞭に聞こえます。音量をそろえ、同じ一文で再生の開始と途中からの再開を試します。"
   },
   "/blog/how-to-read-pdf-aloud": {
    "title": "PDFを聴く",
    "body": "一行選択できるか試します。画像だけのページはOCRで文字にします。",
    "example": "二段組みが混ざる場合は一段ずつコピーします。",
-   "partner": "/blog"
+   "partner": "/blog",
+   "topic": "文書を聴く",
+   "tip": "段落が飛ぶ場合は、該当部分をプレーンテキストに貼り付けます。その時点で順序が違えば、段ごとに分けてから読ませます。"
   },
   "/blog/text-to-speech-for-students": {
    "title": "勉強に音声を使う",
    "body": "ノートを一節聴いたら、見ずに要約します。",
    "example": "要点を二つ言えなければ、その部分だけゆっくり聴き直します。",
-   "partner": "/blog"
+   "partner": "/blog",
+   "topic": "復習",
+   "tip": "答えを聞く前に一時停止して要点を言います。思い出せなければ、速度を変える前に区切りを短くします。"
   },
   "/blog/text-to-speech-on-iphone": {
    "title": "iPhoneで聴く",
    "body": "アクセシビリティで選択項目の読み上げを有効にします。",
    "example": "Safariで一文を選択します。MP3が必要ならウェブプレーヤーに貼り付けます。",
-   "partner": "/free-text-to-speech"
+   "partner": "/free-text-to-speech",
+   "topic": "端末とブラウザー",
+   "tip": "声が一覧に出なければ、端末の設定でその声を試します。端末で聴ける場合は、作業を保存してページを開き直します。"
   },
   "/blog/text-to-speech-on-android": {
    "title": "Androidで聴く",
    "body": "端末の読み上げ設定で言語と声を選びます。",
    "example": "声がなければ言語データを追加します。オフライン用にはMP3を保存します。",
-   "partner": "/text-to-mp3"
+   "partner": "/text-to-mp3",
+   "topic": "端末とブラウザー",
+   "tip": "声が一覧に出なければ、端末の設定でその声を試します。端末で聴ける場合は、作業を保存してページを開き直します。"
   },
   "/blog/read-aloud-on-mac": {
    "title": "Macの読み上げ",
    "body": "アクセシビリティで選択項目を読み上げるキーを確認します。",
    "example": "段落を選択してキーを押します。反応がなければ別のアプリで試します。",
-   "partner": "/read-webpages-aloud"
+   "partner": "/read-webpages-aloud",
+   "topic": "端末とブラウザー",
+   "tip": "声が一覧に出なければ、端末の設定でその声を試します。端末で聴ける場合は、作業を保存してページを開き直します。"
   },
   "/blog/edge-read-aloud-vs-extensions": {
    "title": "Edge標準機能と拡張機能",
    "body": "聴くだけならまずEdgeの音声読み上げを使います。",
    "example": "同じPDFを両方で試し、保存が必要なら書き出しの有無も確認します。",
-   "partner": "/pdf-reader-aloud"
+   "partner": "/pdf-reader-aloud",
+   "topic": "読み上げの比較",
+   "tip": "音量が違うと大きい方が明瞭に聞こえます。音量をそろえ、同じ一文で再生の開始と途中からの再開を試します。"
   },
   "/blog/chrome-vs-firefox-for-reading": {
    "title": "ChromeとFirefoxの選び方",
    "body": "普段のブラウザのストアで対応状況を調べます。",
    "example": "両方で同じ記事を一時停止し、同じ位置から再開できるか比べます。",
-   "partner": "/text-to-speech-chrome-extensions"
+   "partner": "/text-to-speech-chrome-extensions",
+   "topic": "読み上げの比較",
+   "tip": "音量が違うと大きい方が明瞭に聞こえます。音量をそろえ、同じ一文で再生の開始と途中からの再開を試します。"
   },
   "/blog/local-vs-cloud-voices": {
    "title": "端末音声とクラウド音声",
    "body": "端末の声でも通信が必要な場合があります。機密情報を入れる前に処理先を確認します。",
    "example": "無害な一文をオフラインで試します。",
-   "partner": "/free-text-to-speech"
+   "partner": "/free-text-to-speech",
+   "topic": "読み上げの比較",
+   "tip": "音量が違うと大きい方が明瞭に聞こえます。音量をそろえ、同じ一文で再生の開始と途中からの再開を試します。"
   },
   "/blog/install-system-voices": {
    "title": "音声を追加する",
    "body": "OSの読み上げ設定から音声データを取得します。",
    "example": "ブラウザを再起動します。キーボードの追加だけでは声は増えません。",
-   "partner": "/help/text-to-speech-not-working"
+   "partner": "/help/text-to-speech-not-working",
+   "topic": "端末とブラウザー",
+   "tip": "声が一覧に出なければ、端末の設定でその声を試します。端末で聴ける場合は、作業を保存してページを開き直します。"
   },
   "/blog/listen-to-long-text": {
    "title": "長文を聴く",
    "body": "見出しごとに分けます。",
    "example": "末尾が切れたら最後の一文を次の節の冒頭に移します。",
-   "partner": "/text-to-audiobook"
+   "partner": "/text-to-audiobook",
+   "topic": "文書を聴く",
+   "tip": "段落が飛ぶ場合は、該当部分をプレーンテキストに貼り付けます。その時点で順序が違えば、段ごとに分けてから読ませます。"
   },
   "/blog/reading-speed-calculator": {
    "title": "再生時間の目安",
    "body": "語数を毎分の語数で割ります。",
    "example": "900語を毎分150語で読むと6分。無音の時間は別に足します。",
-   "partner": "/text-to-audiobook"
+   "partner": "/text-to-audiobook",
+   "topic": "台本と収録",
+   "tip": "尺を超えたら、まず重複する説明を一つ削ります。場面が変わる所の間は残して、もう一度計ります。"
   },
   "/blog/text-to-speech-pronunciation": {
    "title": "発音の修正",
    "body": "読み上げ用のコピーだけを書き換えます。",
    "example": "USBを一語で読むなら「ユーエスビー」と書きます。",
-   "partner": "/voices"
+   "partner": "/voices",
+   "topic": "発音と言語",
+   "tip": "一語だけ不自然なら前後の語を含めて再生します。全文が不自然なら、表記を変える前に音声の言語を確認します。"
   },
   "/blog/numbers-dates-and-currency": {
    "title": "日付と金額",
    "body": "月と通貨名を明記します。",
    "example": "3/4と$5は意味を確認してから「3月4日、5米ドル」と書きます。",
-   "partner": "/free-text-to-speech"
+   "partner": "/free-text-to-speech",
+   "topic": "読み上げ用の編集",
+   "tip": "編集後の音声だけを聴いて意味を言い直してみます。条件や単位が抜けたら、原文からその部分を一文ずつ戻します。"
   },
   "/blog/bilingual-text-to-speech": {
    "title": "二言語の読み上げ",
    "body": "言語の切れ目で分割します。",
    "example": "日本語の次に英語の一文が来たら英語の声に変えます。",
-   "partner": "/languages"
+   "partner": "/languages",
+   "topic": "発音と言語",
+   "tip": "一語だけ不自然なら前後の語を含めて再生します。全文が不自然なら、表記を変える前に音声の言語を確認します。"
   },
   "/blog/spanish-accents-for-listening": {
    "title": "スペイン語の地域差",
    "body": "文と速度を固定します。",
    "example": "Graciasをスペインとメキシコの声で聴き比べます。",
-   "partner": "/language/spanish"
+   "partner": "/language/spanish",
+   "topic": "発音と言語",
+   "tip": "一語だけ不自然なら前後の語を含めて再生します。全文が不自然なら、表記を変える前に音声の言語を確認します。"
   },
   "/blog/english-listening-shadowing": {
    "title": "英語のシャドーイング",
    "body": "音声の少し後から発音します。",
    "example": "See you soonで試し、追いつけなければ速度を下げます。",
-   "partner": "/language/english"
+   "partner": "/language/english",
+   "topic": "復習",
+   "tip": "答えを聞く前に一時停止して要点を言います。思い出せなければ、速度を変える前に区切りを短くします。"
   },
   "/blog/listen-and-read-with-dyslexia": {
    "title": "文字を追いながら聴く",
    "body": "一行ずつ目で追います。",
    "example": "位置を見失ったら他の行を隠し、短い区間を繰り返します。",
-   "partner": "/read-webpages-aloud"
+   "partner": "/read-webpages-aloud",
+   "topic": "復習",
+   "tip": "答えを聞く前に一時停止して要点を言います。思い出せなければ、速度を変える前に区切りを短くします。"
   },
   "/blog/proofread-by-listening": {
    "title": "耳で校正する",
    "body": "画面を見ずに一度聴きます。",
    "example": "単語の重複に印を付け、原稿で確認します。",
-   "partner": "/word-reader-aloud"
+   "partner": "/word-reader-aloud",
+   "topic": "読み上げ用の編集",
+   "tip": "編集後の音声だけを聴いて意味を言い直してみます。条件や単位が抜けたら、原文からその部分を一文ずつ戻します。"
   },
   "/blog/read-research-papers-aloud": {
    "title": "論文を聴く",
    "body": "要旨と結論を別々に再生します。",
    "example": "引用番号はコピーからだけ除き、数値は元の表で確認します。",
-   "partner": "/pdf-reader-aloud"
+   "partner": "/pdf-reader-aloud",
+   "topic": "文書を聴く",
+   "tip": "段落が飛ぶ場合は、該当部分をプレーンテキストに貼り付けます。その時点で順序が違えば、段ごとに分けてから読ませます。"
   },
   "/blog/listen-to-powerpoint-notes": {
    "title": "PowerPointのノート",
    "body": "スライド名と発表者ノートを組にします。",
    "example": "切り替え位置に間を取り、画面の全文は繰り返しません。",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "文書を聴く",
+   "tip": "段落が飛ぶ場合は、該当部分をプレーンテキストに貼り付けます。その時点で順序が違えば、段ごとに分けてから読ませます。"
   },
   "/blog/listen-to-google-docs": {
    "title": "Googleドキュメントを聴く",
    "body": "本文だけ選んでプレーヤーに貼ります。",
    "example": "コメントが混じったら書式なしで貼り直します。",
-   "partner": "/word-reader-aloud"
+   "partner": "/word-reader-aloud",
+   "topic": "文書を聴く",
+   "tip": "段落が飛ぶ場合は、該当部分をプレーンテキストに貼り付けます。その時点で順序が違えば、段ごとに分けてから読ませます。"
   },
   "/blog/epub-vs-pdf-for-listening": {
    "title": "EPUBとPDF",
    "body": "続き物の文章はEPUBで試します。",
    "example": "PDFは配置が固定されるため、段組みの順序を比べます。",
-   "partner": "/epub-reader-aloud"
+   "partner": "/epub-reader-aloud",
+   "topic": "文書を聴く",
+   "tip": "段落が飛ぶ場合は、該当部分をプレーンテキストに貼り付けます。その時点で順序が違えば、段ごとに分けてから読ませます。"
   },
   "/blog/find-public-domain-ebooks": {
    "title": "保護期間が満了した電子書籍",
    "body": "配布元で版と権利表示を読みます。",
    "example": "原著と新しい翻訳は別々に確認します。",
-   "partner": "/epub-reader-aloud"
+   "partner": "/epub-reader-aloud",
+   "topic": "利用条件",
+   "tip": "保存できても再配布できるとは限りません。素材と音声の両方について、予定する使い方が許可されているか確認します。"
   },
   "/blog/audiobook-chapter-order": {
    "title": "章を順番に並べる",
    "body": "ファイル番号の桁を揃えます。",
    "example": "1、10、2と並ぶ場合は01、02、10にします。",
-   "partner": "/text-to-audiobook"
+   "partner": "/text-to-audiobook",
+   "topic": "文書を聴く",
+   "tip": "段落が飛ぶ場合は、該当部分をプレーンテキストに貼り付けます。その時点で順序が違えば、段ごとに分けてから読ませます。"
   },
   "/blog/mp3-file-size-calculator": {
    "title": "MP3の容量",
    "body": "秒数とkbpsを掛けて8000で割ります。",
    "example": "600秒を128kbpsにすると約9.6MB。可変なら前後します。",
-   "partner": "/text-to-mp3"
+   "partner": "/text-to-mp3",
+   "topic": "保存と再生",
+   "tip": "短い音声を利用先の端末で開き、最後まで聴きます。再生できないときは拡張子だけを変えず、対応形式で書き出し直します。"
   },
   "/blog/mp3-vs-wav-for-voiceovers": {
    "title": "MP3とWAV",
    "body": "共有はMP3、編集には元のPCM WAVを残します。",
    "example": "MP3をWAVに戻しても失われた音は復元されません。",
-   "partner": "/text-to-mp3"
+   "partner": "/text-to-mp3",
+   "topic": "保存と再生",
+   "tip": "短い音声を利用先の端末で開き、最後まで聴きます。再生できないときは拡張子だけを変えず、対応形式で書き出し直します。"
   },
   "/blog/add-narration-to-capcut": {
    "title": "CapCutのナレーション",
    "body": "音声を取り込み最初のカットに合わせます。",
    "example": "最後がずれたら無音を詰めて終盤を確認します。",
-   "partner": "/youtube-voice-over"
+   "partner": "/youtube-voice-over",
+   "topic": "保存と再生",
+   "tip": "短い音声を利用先の端末で開き、最後まで聴きます。再生できないときは拡張子だけを変えず、対応形式で書き出し直します。"
   },
   "/blog/add-voiceover-to-canva": {
    "title": "Canvaに音声を入れる",
    "body": "ページごとに音声を分けます。",
    "example": "語尾が切れたらページの表示時間を延ばします。",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "保存と再生",
+   "tip": "短い音声を利用先の端末で開き、最後まで聴きます。再生できないときは拡張子だけを変えず、対応形式で書き出し直します。"
   },
   "/blog/voiceover-script-length": {
    "title": "原稿の長さ",
    "body": "試し読みを計ります。",
    "example": "30秒で60語なら、間を取るため1分の原稿は120語未満にします。",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "台本と収録",
+   "tip": "尺を超えたら、まず重複する説明を一つ削ります。場面が変わる所の間は残して、もう一度計ります。"
   },
   "/blog/make-an-elearning-voiceover": {
    "title": "教材の音声",
    "body": "操作ごとに音声を分けます。",
    "example": "次の指示の前にボタンを押す時間を残します。",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "台本と収録",
+   "tip": "尺を超えたら、まず重複する説明を一つ削ります。場面が変わる所の間は残して、もう一度計ります。"
   },
   "/blog/podcast-intro-script": {
    "title": "ポッドキャストの冒頭",
    "body": "疑問を先に、番組名を後にします。",
    "example": "10秒聴いてテーマが分からなければ挨拶を短くします。",
-   "partner": "/voices/announcer"
+   "partner": "/voices/announcer",
+   "topic": "台本と収録",
+   "tip": "尺を超えたら、まず重複する説明を一つ削ります。場面が変わる所の間は残して、もう一度計ります。"
   },
   "/blog/two-voice-language-lessons": {
    "title": "二人の声で語学練習",
    "body": "質問と答えに別の声を割り当てます。",
    "example": "答えの前に2秒空けて自分で発音します。",
-   "partner": "/voice-dialogue"
+   "partner": "/voice-dialogue",
+   "topic": "発音と言語",
+   "tip": "一語だけ不自然なら前後の語を含めて再生します。全文が不自然なら、表記を変える前に音声の言語を確認します。"
   },
   "/blog/full-cast-audiobook-planning": {
    "title": "複数人の朗読劇",
    "body": "役ごとの声と速度を記録します。",
    "example": "聞き分けづらい二役だけ短い会話で声を変えて試します。",
-   "partner": "/voice-dialogue"
+   "partner": "/voice-dialogue",
+   "topic": "台本と収録",
+   "tip": "尺を超えたら、まず重複する説明を一つ削ります。場面が変わる所の間は残して、もう一度計ります。"
   },
   "/blog/business-phone-menu-scripts": {
    "title": "電話の音声案内",
    "body": "用件の後に番号を伝えます。",
    "example": "「料金は1番」を電話で聴き、選択肢の間を空けます。",
-   "partner": "/voicemail-greeting-generator"
+   "partner": "/voicemail-greeting-generator",
+   "topic": "台本と収録",
+   "tip": "尺を超えたら、まず重複する説明を一つ削ります。場面が変わる所の間は残して、もう一度計ります。"
   },
   "/blog/voiceover-usage-rights": {
    "title": "音声の利用条件",
    "body": "原稿と音声の条件を別々に読みます。",
    "example": "広告なら商用利用の範囲も確認します。保存できても許可とは限りません。",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "利用条件",
+   "tip": "保存できても再配布できるとは限りません。素材と音声の両方について、予定する使い方が許可されているか確認します。"
   },
   "/blog/compare-ai-voices-fairly": {
    "title": "公平な聴き比べ",
    "body": "文、速度、音量を揃えます。",
    "example": "声の名前を伏せ、数字の明瞭さと間を採点します。",
-   "partner": "/compare-voices"
+   "partner": "/compare-voices",
+   "topic": "読み上げの比較",
+   "tip": "音量が違うと大きい方が明瞭に聞こえます。音量をそろえ、同じ一文で再生の開始と途中からの再開を試します。"
   },
   "/blog/natural-vs-expressive-voices": {
    "title": "自然さと表現力",
    "body": "説明と会話を別々に試します。",
    "example": "疑問文では抑揚を、住所では明瞭さを優先します。",
-   "partner": "/voices"
+   "partner": "/voices",
+   "topic": "読み上げの比較",
+   "tip": "音量が違うと大きい方が明瞭に聞こえます。音量をそろえ、同じ一文で再生の開始と途中からの再開を試します。"
   },
   "/blog/choose-a-voice-for-bedtime-stories": {
    "title": "寝る前の物語",
    "body": "落ち着いた声を選びます。",
    "example": "小音量でささやきと感嘆文を試し、急に大きくなる声は避けます。",
-   "partner": "/voices/calm"
+   "partner": "/voices/calm",
+   "topic": "読み上げの比較",
+   "tip": "音量が違うと大きい方が明瞭に聞こえます。音量をそろえ、同じ一文で再生の開始と途中からの再開を試します。"
   },
   "/blog/screen-reader-vs-text-to-speech": {
    "title": "スクリーンリーダーとの違い",
    "body": "見出しやボタンの移動にはスクリーンリーダーを使います。",
    "example": "本文の読み上げだけではフォーム操作を代替できません。",
-   "partner": "/read-webpages-aloud"
+   "partner": "/read-webpages-aloud",
+   "topic": "読み上げの比較",
+   "tip": "音量が違うと大きい方が明瞭に聞こえます。音量をそろえ、同じ一文で再生の開始と途中からの再開を試します。"
   },
   "/blog/text-to-speech-without-an-account": {
    "title": "登録せずに聴く",
    "body": "まず端末音声で一文を試します。",
    "example": "拡張機能でログインが必要ならウェブプレーヤーを試します。",
-   "partner": "/install"
+   "partner": "/install",
+   "topic": "利用条件",
+   "tip": "保存できても再配布できるとは限りません。素材と音声の両方について、予定する使い方が許可されているか確認します。"
   },
   "/blog/free-tts-download-limits": {
    "title": "無料ダウンロードの上限",
    "body": "文字数、時間、日次枠を区別します。",
    "example": "一段落で試し、日次枠を使い切ったら更新を待ちます。",
-   "partner": "/text-to-mp3"
+   "partner": "/text-to-mp3",
+   "topic": "利用条件",
+   "tip": "保存できても再配布できるとは限りません。素材と音声の両方について、予定する使い方が許可されているか確認します。"
   },
   "/voices/american": {
    "title": "アメリカ英語",
@@ -1768,253 +1936,337 @@
    "title": "글을 음성으로 바꾸기",
    "body": "날짜의 월과 일을 풀어 쓰고 목록 항목마다 마침표를 찍으세요.",
    "example": "4/5가 분수로 들린다면 4월 5일로 바꿔 보세요.",
-   "partner": "/blog"
+   "partner": "/blog",
+   "topic": "낭독 방식 비교",
+   "tip": "소리가 크면 더 또렷하게 느껴질 수 있습니다. 음량을 맞춘 뒤 같은 문장으로 재생과 중간부터 이어 듣기를 비교하세요."
   },
   "/blog/how-to-read-pdf-aloud": {
    "title": "PDF 듣기",
    "body": "한 줄을 선택해 보세요. 스캔 이미지라면 먼저 OCR로 글자를 추출하세요.",
    "example": "두 단이 섞이면 한 단씩 복사하세요.",
-   "partner": "/blog"
+   "partner": "/blog",
+   "topic": "문서 듣기",
+   "tip": "문단을 건너뛰면 해당 부분을 일반 텍스트로 붙여 넣으세요. 이미 순서가 뒤섞였다면 단별로 나누어 읽으세요."
   },
   "/blog/text-to-speech-for-students": {
    "title": "공부할 때 듣기",
    "body": "필기 한 단락을 듣고 보지 않고 요약하세요.",
    "example": "핵심을 두 가지 말하기 어렵다면 그 부분만 천천히 다시 들으세요.",
-   "partner": "/blog"
+   "partner": "/blog",
+   "topic": "복습",
+   "tip": "답이 나오기 전에 멈추고 핵심을 말해 보세요. 기억이 나지 않으면 속도를 바꾸기 전에 듣는 구간을 줄여 보세요."
   },
   "/blog/text-to-speech-on-iphone": {
    "title": "iPhone에서 듣기",
    "body": "손쉬운 사용 설정에서 선택 항목 말하기를 켜세요.",
    "example": "Safari에서 한 문장을 선택하세요. MP3가 필요하면 웹 플레이어에 붙여 넣으세요.",
-   "partner": "/free-text-to-speech"
+   "partner": "/free-text-to-speech",
+   "topic": "기기와 브라우저",
+   "tip": "목록에 음성이 없으면 기기 설정에서 먼저 재생해 보세요. 거기서 들리면 작업을 저장하고 페이지를 다시 여세요."
   },
   "/blog/text-to-speech-on-android": {
    "title": "Android에서 듣기",
    "body": "시스템의 음성 출력 설정에서 언어와 목소리를 고르세요.",
    "example": "목소리가 없으면 언어 데이터를 추가하세요. 오프라인용으로는 MP3를 저장하세요.",
-   "partner": "/text-to-mp3"
+   "partner": "/text-to-mp3",
+   "topic": "기기와 브라우저",
+   "tip": "목록에 음성이 없으면 기기 설정에서 먼저 재생해 보세요. 거기서 들리면 작업을 저장하고 페이지를 다시 여세요."
   },
   "/blog/read-aloud-on-mac": {
    "title": "Mac에서 읽기",
    "body": "손쉬운 사용에서 선택 항목 말하기 단축키를 확인하세요.",
    "example": "문단을 선택해 눌러 보고 반응이 없으면 다른 앱에서 시도하세요.",
-   "partner": "/read-webpages-aloud"
+   "partner": "/read-webpages-aloud",
+   "topic": "기기와 브라우저",
+   "tip": "목록에 음성이 없으면 기기 설정에서 먼저 재생해 보세요. 거기서 들리면 작업을 저장하고 페이지를 다시 여세요."
   },
   "/blog/edge-read-aloud-vs-extensions": {
    "title": "Edge 기본 기능과 확장 프로그램",
    "body": "듣기만 한다면 Edge의 소리 내어 읽기부터 써 보세요.",
    "example": "같은 PDF로 비교하고 파일이 필요하면 저장 기능도 확인하세요.",
-   "partner": "/pdf-reader-aloud"
+   "partner": "/pdf-reader-aloud",
+   "topic": "낭독 방식 비교",
+   "tip": "소리가 크면 더 또렷하게 느껴질 수 있습니다. 음량을 맞춘 뒤 같은 문장으로 재생과 중간부터 이어 듣기를 비교하세요."
   },
   "/blog/chrome-vs-firefox-for-reading": {
    "title": "Chrome과 Firefox 비교",
    "body": "평소 쓰는 브라우저의 스토어에서 지원 여부를 확인하세요.",
    "example": "같은 글을 멈춘 뒤 같은 위치에서 이어지는지 비교하세요.",
-   "partner": "/text-to-speech-chrome-extensions"
+   "partner": "/text-to-speech-chrome-extensions",
+   "topic": "낭독 방식 비교",
+   "tip": "소리가 크면 더 또렷하게 느껴질 수 있습니다. 음량을 맞춘 뒤 같은 문장으로 재생과 중간부터 이어 듣기를 비교하세요."
   },
   "/blog/local-vs-cloud-voices": {
    "title": "기기 음성과 클라우드 음성",
    "body": "기기 음성도 인터넷이 필요할 수 있습니다. 민감한 글을 넣기 전에 처리 위치를 확인하세요.",
    "example": "평범한 문장으로 오프라인 재생을 시험하세요.",
-   "partner": "/free-text-to-speech"
+   "partner": "/free-text-to-speech",
+   "topic": "낭독 방식 비교",
+   "tip": "소리가 크면 더 또렷하게 느껴질 수 있습니다. 음량을 맞춘 뒤 같은 문장으로 재생과 중간부터 이어 듣기를 비교하세요."
   },
   "/blog/install-system-voices": {
    "title": "시스템 음성 설치",
    "body": "운영체제의 읽기 설정에서 해당 언어의 음성을 받으세요.",
    "example": "브라우저를 다시 여세요. 키보드 언어만 추가하면 음성은 생기지 않습니다.",
-   "partner": "/help/text-to-speech-not-working"
+   "partner": "/help/text-to-speech-not-working",
+   "topic": "기기와 브라우저",
+   "tip": "목록에 음성이 없으면 기기 설정에서 먼저 재생해 보세요. 거기서 들리면 작업을 저장하고 페이지를 다시 여세요."
   },
   "/blog/listen-to-long-text": {
    "title": "긴 글 듣기",
    "body": "소제목별로 나누세요.",
    "example": "끝이 잘리면 마지막 문장을 다음 부분 앞으로 옮기세요.",
-   "partner": "/text-to-audiobook"
+   "partner": "/text-to-audiobook",
+   "topic": "문서 듣기",
+   "tip": "문단을 건너뛰면 해당 부분을 일반 텍스트로 붙여 넣으세요. 이미 순서가 뒤섞였다면 단별로 나누어 읽으세요."
   },
   "/blog/reading-speed-calculator": {
    "title": "듣는 시간 계산",
    "body": "단어 수를 분당 단어 수로 나누세요.",
    "example": "900단어를 분당 150단어로 읽으면 6분입니다. 쉬는 시간도 더하세요.",
-   "partner": "/text-to-audiobook"
+   "partner": "/text-to-audiobook",
+   "topic": "대본과 녹음",
+   "tip": "시간이 초과되면 반복되는 설명을 하나 빼세요. 장면 사이의 쉼은 그대로 두고 다시 재 보세요."
   },
   "/blog/text-to-speech-pronunciation": {
    "title": "발음 수정",
    "body": "낭독용 사본만 바꾸세요.",
    "example": "USB가 한 단어처럼 들리면 유에스비로 적으세요.",
-   "partner": "/voices"
+   "partner": "/voices",
+   "topic": "발음과 언어",
+   "tip": "한 단어만 어색하면 앞뒤 단어와 함께 들어 보세요. 문장 전체가 어색하면 표기를 바꾸기 전에 음성 언어부터 확인하세요."
   },
   "/blog/numbers-dates-and-currency": {
    "title": "날짜와 금액",
    "body": "월과 통화 이름을 명시하세요.",
    "example": "3/4와 $5의 뜻을 확인한 뒤 3월 4일, 미화 5달러로 풀어 쓰세요.",
-   "partner": "/free-text-to-speech"
+   "partner": "/free-text-to-speech",
+   "topic": "낭독용 글 다듬기",
+   "tip": "수정한 음성만 듣고 뜻을 다시 말해 보세요. 조건이나 단위가 빠졌다면 원문에서 해당 부분을 한 문장씩 복원하세요."
   },
   "/blog/bilingual-text-to-speech": {
    "title": "두 언어 읽기",
    "body": "언어가 달라질 때마다 나누세요.",
    "example": "한국어 문장 다음의 영어 줄은 영어 음성으로 바꾸세요.",
-   "partner": "/languages"
+   "partner": "/languages",
+   "topic": "발음과 언어",
+   "tip": "한 단어만 어색하면 앞뒤 단어와 함께 들어 보세요. 문장 전체가 어색하면 표기를 바꾸기 전에 음성 언어부터 확인하세요."
   },
   "/blog/spanish-accents-for-listening": {
    "title": "스페인어 지역 발음",
    "body": "문장과 속도를 고정하세요.",
    "example": "Gracias를 스페인과 멕시코 음성으로 비교하세요.",
-   "partner": "/language/spanish"
+   "partner": "/language/spanish",
+   "topic": "발음과 언어",
+   "tip": "한 단어만 어색하면 앞뒤 단어와 함께 들어 보세요. 문장 전체가 어색하면 표기를 바꾸기 전에 음성 언어부터 확인하세요."
   },
   "/blog/english-listening-shadowing": {
    "title": "영어 따라 말하기",
    "body": "반 박자 뒤에 따라 하세요.",
    "example": "See you soon으로 시작해 놓치면 속도를 낮추세요.",
-   "partner": "/language/english"
+   "partner": "/language/english",
+   "topic": "복습",
+   "tip": "답이 나오기 전에 멈추고 핵심을 말해 보세요. 기억이 나지 않으면 속도를 바꾸기 전에 듣는 구간을 줄여 보세요."
   },
   "/blog/listen-and-read-with-dyslexia": {
    "title": "들으며 글자 따라가기",
    "body": "한 줄씩 따라 읽으세요.",
    "example": "위치를 놓치면 다른 줄을 가리고 짧게 반복하세요.",
-   "partner": "/read-webpages-aloud"
+   "partner": "/read-webpages-aloud",
+   "topic": "복습",
+   "tip": "답이 나오기 전에 멈추고 핵심을 말해 보세요. 기억이 나지 않으면 속도를 바꾸기 전에 듣는 구간을 줄여 보세요."
   },
   "/blog/proofread-by-listening": {
    "title": "귀로 교정하기",
    "body": "화면을 보지 않고 들으세요.",
    "example": "반복되는 단어를 표시한 뒤 원문과 대조하세요.",
-   "partner": "/word-reader-aloud"
+   "partner": "/word-reader-aloud",
+   "topic": "낭독용 글 다듬기",
+   "tip": "수정한 음성만 듣고 뜻을 다시 말해 보세요. 조건이나 단위가 빠졌다면 원문에서 해당 부분을 한 문장씩 복원하세요."
   },
   "/blog/read-research-papers-aloud": {
    "title": "논문 듣기",
    "body": "초록과 결론을 따로 들으세요.",
    "example": "인용 번호는 사본에서만 빼고 수치는 원래 표에서 확인하세요.",
-   "partner": "/pdf-reader-aloud"
+   "partner": "/pdf-reader-aloud",
+   "topic": "문서 듣기",
+   "tip": "문단을 건너뛰면 해당 부분을 일반 텍스트로 붙여 넣으세요. 이미 순서가 뒤섞였다면 단별로 나누어 읽으세요."
   },
   "/blog/listen-to-powerpoint-notes": {
    "title": "PowerPoint 노트",
    "body": "슬라이드 제목과 발표자 노트를 묶으세요.",
    "example": "화면 전환 때 쉬고 본문을 그대로 반복하지 마세요.",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "문서 듣기",
+   "tip": "문단을 건너뛰면 해당 부분을 일반 텍스트로 붙여 넣으세요. 이미 순서가 뒤섞였다면 단별로 나누어 읽으세요."
   },
   "/blog/listen-to-google-docs": {
    "title": "Google 문서 듣기",
    "body": "본문만 선택해 플레이어에 넣으세요.",
    "example": "댓글이 섞이면 일반 텍스트로 붙여 넣으세요.",
-   "partner": "/word-reader-aloud"
+   "partner": "/word-reader-aloud",
+   "topic": "문서 듣기",
+   "tip": "문단을 건너뛰면 해당 부분을 일반 텍스트로 붙여 넣으세요. 이미 순서가 뒤섞였다면 단별로 나누어 읽으세요."
   },
   "/blog/epub-vs-pdf-for-listening": {
    "title": "EPUB과 PDF",
    "body": "이어지는 본문은 EPUB으로 시도하세요.",
    "example": "PDF는 배치가 고정되므로 두 단의 순서를 비교하세요.",
-   "partner": "/epub-reader-aloud"
+   "partner": "/epub-reader-aloud",
+   "topic": "문서 듣기",
+   "tip": "문단을 건너뛰면 해당 부분을 일반 텍스트로 붙여 넣으세요. 이미 순서가 뒤섞였다면 단별로 나누어 읽으세요."
   },
   "/blog/find-public-domain-ebooks": {
    "title": "공유 저작물 찾기",
    "body": "배포처에서 판본과 권리 표시를 읽으세요.",
    "example": "원작과 새 번역의 조건을 따로 확인하세요.",
-   "partner": "/epub-reader-aloud"
+   "partner": "/epub-reader-aloud",
+   "topic": "이용 조건",
+   "tip": "저장이 가능해도 재배포까지 허용되는 것은 아닙니다. 원본 자료와 음성 모두 원하는 용도로 쓸 수 있는지 확인하세요."
   },
   "/blog/audiobook-chapter-order": {
    "title": "챕터 순서",
    "body": "파일 번호 자릿수를 맞추세요.",
    "example": "1, 10, 2로 정렬되면 01, 02, 10으로 바꾸세요.",
-   "partner": "/text-to-audiobook"
+   "partner": "/text-to-audiobook",
+   "topic": "문서 듣기",
+   "tip": "문단을 건너뛰면 해당 부분을 일반 텍스트로 붙여 넣으세요. 이미 순서가 뒤섞였다면 단별로 나누어 읽으세요."
   },
   "/blog/mp3-file-size-calculator": {
    "title": "MP3 크기",
    "body": "초와 kbps를 곱해 8000으로 나누세요.",
    "example": "600초에 128kbps면 약 9.6MB입니다. 가변 전송률은 달라집니다.",
-   "partner": "/text-to-mp3"
+   "partner": "/text-to-mp3",
+   "topic": "저장과 재생",
+   "tip": "사용할 기기에서 짧은 파일을 끝까지 들어 보세요. 열리지 않으면 확장자만 바꾸지 말고 지원하는 형식으로 다시 내보내세요."
   },
   "/blog/mp3-vs-wav-for-voiceovers": {
    "title": "MP3와 WAV",
    "body": "공유는 MP3로 하고 편집용 원본 PCM WAV는 보관하세요.",
    "example": "MP3를 WAV로 바꿔도 손실된 음질은 돌아오지 않습니다.",
-   "partner": "/text-to-mp3"
+   "partner": "/text-to-mp3",
+   "topic": "저장과 재생",
+   "tip": "사용할 기기에서 짧은 파일을 끝까지 들어 보세요. 열리지 않으면 확장자만 바꾸지 말고 지원하는 형식으로 다시 내보내세요."
   },
   "/blog/add-narration-to-capcut": {
    "title": "CapCut 내레이션",
    "body": "오디오를 가져와 첫 장면에 맞추세요.",
    "example": "끝이 밀리면 무음을 줄이고 마지막 장면을 확인하세요.",
-   "partner": "/youtube-voice-over"
+   "partner": "/youtube-voice-over",
+   "topic": "저장과 재생",
+   "tip": "사용할 기기에서 짧은 파일을 끝까지 들어 보세요. 열리지 않으면 확장자만 바꾸지 말고 지원하는 형식으로 다시 내보내세요."
   },
   "/blog/add-voiceover-to-canva": {
    "title": "Canva 음성 넣기",
    "body": "페이지별로 음성을 나누세요.",
    "example": "끝말이 잘리면 페이지 시간을 늘리세요.",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "저장과 재생",
+   "tip": "사용할 기기에서 짧은 파일을 끝까지 들어 보세요. 열리지 않으면 확장자만 바꾸지 말고 지원하는 형식으로 다시 내보내세요."
   },
   "/blog/voiceover-script-length": {
    "title": "대본 길이",
    "body": "일부를 읽고 시간을 재세요.",
    "example": "30초에 60단어면 1분 원고는 쉼을 위해 120단어보다 줄이세요.",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "대본과 녹음",
+   "tip": "시간이 초과되면 반복되는 설명을 하나 빼세요. 장면 사이의 쉼은 그대로 두고 다시 재 보세요."
   },
   "/blog/make-an-elearning-voiceover": {
    "title": "온라인 수업 음성",
    "body": "동작마다 음성을 나누세요.",
    "example": "다음 안내 전에 버튼을 누를 시간을 주세요.",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "대본과 녹음",
+   "tip": "시간이 초과되면 반복되는 설명을 하나 빼세요. 장면 사이의 쉼은 그대로 두고 다시 재 보세요."
   },
   "/blog/podcast-intro-script": {
    "title": "팟캐스트 도입부",
    "body": "질문을 먼저 던지고 프로그램 이름을 말하세요.",
    "example": "첫 10초에 주제가 안 드러나면 인사를 줄이세요.",
-   "partner": "/voices/announcer"
+   "partner": "/voices/announcer",
+   "topic": "대본과 녹음",
+   "tip": "시간이 초과되면 반복되는 설명을 하나 빼세요. 장면 사이의 쉼은 그대로 두고 다시 재 보세요."
   },
   "/blog/two-voice-language-lessons": {
    "title": "두 목소리로 회화 연습",
    "body": "질문과 답에 다른 목소리를 쓰세요.",
    "example": "답변 전에 2초를 비워 직접 말하세요.",
-   "partner": "/voice-dialogue"
+   "partner": "/voice-dialogue",
+   "topic": "발음과 언어",
+   "tip": "한 단어만 어색하면 앞뒤 단어와 함께 들어 보세요. 문장 전체가 어색하면 표기를 바꾸기 전에 음성 언어부터 확인하세요."
   },
   "/blog/full-cast-audiobook-planning": {
    "title": "여러 배역의 오디오북",
    "body": "배역별 목소리와 속도를 기록하세요.",
    "example": "둘이 비슷하면 짧은 대화에서 한쪽 목소리를 바꿔 보세요.",
-   "partner": "/voice-dialogue"
+   "partner": "/voice-dialogue",
+   "topic": "대본과 녹음",
+   "tip": "시간이 초과되면 반복되는 설명을 하나 빼세요. 장면 사이의 쉼은 그대로 두고 다시 재 보세요."
   },
   "/blog/business-phone-menu-scripts": {
    "title": "전화 안내 메뉴",
    "body": "용건 뒤에 번호를 말하세요.",
    "example": "“요금 문의는 1번”을 전화로 듣고 항목 사이에 간격을 두세요.",
-   "partner": "/voicemail-greeting-generator"
+   "partner": "/voicemail-greeting-generator",
+   "topic": "대본과 녹음",
+   "tip": "시간이 초과되면 반복되는 설명을 하나 빼세요. 장면 사이의 쉼은 그대로 두고 다시 재 보세요."
   },
   "/blog/voiceover-usage-rights": {
    "title": "음성 사용 조건",
    "body": "대본과 음성의 조건을 따로 읽으세요.",
    "example": "광고라면 상업적 이용 범위도 확인하세요. 다운로드와 허가는 다릅니다.",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "이용 조건",
+   "tip": "저장이 가능해도 재배포까지 허용되는 것은 아닙니다. 원본 자료와 음성 모두 원하는 용도로 쓸 수 있는지 확인하세요."
   },
   "/blog/compare-ai-voices-fairly": {
    "title": "공정한 음성 비교",
    "body": "글과 속도, 음량을 맞추세요.",
    "example": "이름을 가리고 숫자와 쉼이 명확한지 평가하세요.",
-   "partner": "/compare-voices"
+   "partner": "/compare-voices",
+   "topic": "낭독 방식 비교",
+   "tip": "소리가 크면 더 또렷하게 느껴질 수 있습니다. 음량을 맞춘 뒤 같은 문장으로 재생과 중간부터 이어 듣기를 비교하세요."
   },
   "/blog/natural-vs-expressive-voices": {
    "title": "자연스러움과 표현력",
    "body": "안내와 대화를 나눠 들으세요.",
    "example": "질문은 억양을, 주소는 명확성을 우선하세요.",
-   "partner": "/voices"
+   "partner": "/voices",
+   "topic": "낭독 방식 비교",
+   "tip": "소리가 크면 더 또렷하게 느껴질 수 있습니다. 음량을 맞춘 뒤 같은 문장으로 재생과 중간부터 이어 듣기를 비교하세요."
   },
   "/blog/choose-a-voice-for-bedtime-stories": {
    "title": "잠자리 동화",
    "body": "차분한 목소리를 고르세요.",
    "example": "작은 음량에서 속삭임과 감탄문을 비교해 갑자기 커지는 목소리는 피하세요.",
-   "partner": "/voices/calm"
+   "partner": "/voices/calm",
+   "topic": "낭독 방식 비교",
+   "tip": "소리가 크면 더 또렷하게 느껴질 수 있습니다. 음량을 맞춘 뒤 같은 문장으로 재생과 중간부터 이어 듣기를 비교하세요."
   },
   "/blog/screen-reader-vs-text-to-speech": {
    "title": "화면 읽기 프로그램과 낭독",
    "body": "제목과 버튼 탐색에는 화면 읽기 프로그램을 쓰세요.",
    "example": "본문 낭독만으로는 양식 조작을 대신할 수 없습니다.",
-   "partner": "/read-webpages-aloud"
+   "partner": "/read-webpages-aloud",
+   "topic": "낭독 방식 비교",
+   "tip": "소리가 크면 더 또렷하게 느껴질 수 있습니다. 음량을 맞춘 뒤 같은 문장으로 재생과 중간부터 이어 듣기를 비교하세요."
   },
   "/blog/text-to-speech-without-an-account": {
    "title": "계정 없이 듣기",
    "body": "먼저 기기 음성으로 한 문장을 들어 보세요.",
    "example": "확장 프로그램에 로그인이 필요하면 웹 플레이어를 써 보세요.",
-   "partner": "/install"
+   "partner": "/install",
+   "topic": "이용 조건",
+   "tip": "저장이 가능해도 재배포까지 허용되는 것은 아닙니다. 원본 자료와 음성 모두 원하는 용도로 쓸 수 있는지 확인하세요."
   },
   "/blog/free-tts-download-limits": {
    "title": "무료 다운로드 한도",
    "body": "글자 수와 시간, 일일 한도를 구분하세요.",
    "example": "한 문단으로 시험하고 일일 한도를 쓰면 초기화를 기다리세요.",
-   "partner": "/text-to-mp3"
+   "partner": "/text-to-mp3",
+   "topic": "이용 조건",
+   "tip": "저장이 가능해도 재배포까지 허용되는 것은 아닙니다. 원본 자료와 음성 모두 원하는 용도로 쓸 수 있는지 확인하세요."
   },
   "/voices/american": {
    "title": "미국 영어",
@@ -2650,253 +2902,337 @@
    "title": "แปลงข้อความเป็นเสียง",
    "body": "เขียนชื่อเดือนและใส่จุดจบแต่ละข้อในรายการ",
    "example": "ถ้าอ่าน 4/5 เป็นเศษส่วน ให้ลองเขียนว่า 4 พฤษภาคม",
-   "partner": "/blog"
+   "partner": "/blog",
+   "topic": "เปรียบเทียบวิธีอ่าน",
+   "tip": "เสียงที่ดังกว่าอาจฟังดูชัดกว่า ลองปรับความดังให้ใกล้กัน แล้วใช้ประโยคเดียวกันทดสอบทั้งการเริ่มอ่านและการอ่านต่อจากจุดที่หยุด"
   },
   "/blog/how-to-read-pdf-aloud": {
    "title": "ฟัง PDF",
    "body": "ลองเลือกหนึ่งบรรทัด ถ้าเป็นภาพสแกนให้ใช้ OCR แปลงเป็นข้อความก่อน",
    "example": "ถ้าอ่านสลับคอลัมน์ให้คัดลอกทีละคอลัมน์",
-   "partner": "/blog"
+   "partner": "/blog",
+   "topic": "ฟังเอกสาร",
+   "tip": "ถ้าเสียงอ่านข้ามย่อหน้า ลองวางส่วนนั้นเป็นข้อความธรรมดา ถ้าลำดับสลับกันตั้งแต่ตอนวาง ให้แยกอ่านทีละคอลัมน์"
   },
   "/blog/text-to-speech-for-students": {
    "title": "ใช้เสียงช่วยเรียน",
    "body": "ฟังโน้ตหนึ่งย่อหน้าแล้วปิดหน้าจอสรุปด้วยคำของตัวเอง",
    "example": "ถ้าบอกใจความไม่ได้สองข้อ ให้ลดความเร็วแล้วฟังช่วงนั้นซ้ำ",
-   "partner": "/blog"
+   "partner": "/blog",
+   "topic": "ฟังเพื่อทบทวน",
+   "tip": "หยุดก่อนถึงเฉลยแล้วพูดใจความสำคัญ ถ้านึกไม่ออก ลองฟังทีละช่วงสั้นลงก่อนปรับความเร็ว"
   },
   "/blog/text-to-speech-on-iphone": {
    "title": "ฟังบน iPhone",
    "body": "เปิดการอ่านส่วนที่เลือกในการตั้งค่าการช่วยการเข้าถึง",
    "example": "เลือกหนึ่งประโยคใน Safari หากต้องการ MP3 ให้วางในเครื่องเล่นบนเว็บ",
-   "partner": "/free-text-to-speech"
+   "partner": "/free-text-to-speech",
+   "topic": "อุปกรณ์และเบราว์เซอร์",
+   "tip": "ถ้าไม่พบเสียงในรายการ ให้ลองฟังในการตั้งค่าอุปกรณ์ ถ้าฟังได้ ให้บันทึกงานแล้วเปิดหน้าเว็บใหม่"
   },
   "/blog/text-to-speech-on-android": {
    "title": "ฟังบน Android",
    "body": "เลือกภาษาและเสียงในการตั้งค่าเสียงอ่านข้อความของระบบ",
    "example": "ถ้าไม่มีเสียงให้เพิ่มข้อมูลภาษา เก็บ MP3 ไว้ฟังแบบออฟไลน์",
-   "partner": "/text-to-mp3"
+   "partner": "/text-to-mp3",
+   "topic": "อุปกรณ์และเบราว์เซอร์",
+   "tip": "ถ้าไม่พบเสียงในรายการ ให้ลองฟังในการตั้งค่าอุปกรณ์ ถ้าฟังได้ ให้บันทึกงานแล้วเปิดหน้าเว็บใหม่"
   },
   "/blog/read-aloud-on-mac": {
    "title": "ฟังบน Mac",
    "body": "ดูปุ่มลัดอ่านส่วนที่เลือกในเมนูการช่วยการเข้าถึง",
    "example": "เลือกย่อหน้าแล้วกดปุ่มลัด หากเงียบให้ลองในแอปอื่น",
-   "partner": "/read-webpages-aloud"
+   "partner": "/read-webpages-aloud",
+   "topic": "อุปกรณ์และเบราว์เซอร์",
+   "tip": "ถ้าไม่พบเสียงในรายการ ให้ลองฟังในการตั้งค่าอุปกรณ์ ถ้าฟังได้ ให้บันทึกงานแล้วเปิดหน้าเว็บใหม่"
   },
   "/blog/edge-read-aloud-vs-extensions": {
    "title": "Edge หรือส่วนขยาย",
    "body": "ถ้าแค่ต้องการฟัง ให้ลองอ่านออกเสียงใน Edge ก่อน",
    "example": "เทียบหน้า PDF เดียวกันทั้งสองแบบ ตรวจว่าดาวน์โหลดได้ไหมหากต้องเก็บไฟล์",
-   "partner": "/pdf-reader-aloud"
+   "partner": "/pdf-reader-aloud",
+   "topic": "เปรียบเทียบวิธีอ่าน",
+   "tip": "เสียงที่ดังกว่าอาจฟังดูชัดกว่า ลองปรับความดังให้ใกล้กัน แล้วใช้ประโยคเดียวกันทดสอบทั้งการเริ่มอ่านและการอ่านต่อจากจุดที่หยุด"
   },
   "/blog/chrome-vs-firefox-for-reading": {
    "title": "Chrome หรือ Firefox",
    "body": "ดูว่าร้านส่วนขยายของเบราว์เซอร์ที่ใช้มีตัวอ่านนี้ไหม",
    "example": "พักบทความเดียวกันในทั้งสองตัว แล้วเทียบว่าเล่นต่อจากจุดเดิมได้ไหม",
-   "partner": "/text-to-speech-chrome-extensions"
+   "partner": "/text-to-speech-chrome-extensions",
+   "topic": "เปรียบเทียบวิธีอ่าน",
+   "tip": "เสียงที่ดังกว่าอาจฟังดูชัดกว่า ลองปรับความดังให้ใกล้กัน แล้วใช้ประโยคเดียวกันทดสอบทั้งการเริ่มอ่านและการอ่านต่อจากจุดที่หยุด"
   },
   "/blog/local-vs-cloud-voices": {
    "title": "เสียงในเครื่องกับคลาวด์",
    "body": "เสียงในเครื่องบางเสียงก็ใช้อินเทอร์เน็ต ตรวจที่ประมวลผลก่อนป้อนข้อมูลส่วนตัว",
    "example": "ลองประโยคทั่วไปขณะออฟไลน์",
-   "partner": "/free-text-to-speech"
+   "partner": "/free-text-to-speech",
+   "topic": "เปรียบเทียบวิธีอ่าน",
+   "tip": "เสียงที่ดังกว่าอาจฟังดูชัดกว่า ลองปรับความดังให้ใกล้กัน แล้วใช้ประโยคเดียวกันทดสอบทั้งการเริ่มอ่านและการอ่านต่อจากจุดที่หยุด"
   },
   "/blog/install-system-voices": {
    "title": "ติดตั้งเสียงระบบ",
    "body": "ดาวน์โหลดเสียงในเมนูอ่านออกเสียงของระบบ",
    "example": "เปิดเบราว์เซอร์ใหม่ การเพิ่มแป้นพิมพ์อย่างเดียวไม่ได้เพิ่มเสียง",
-   "partner": "/help/text-to-speech-not-working"
+   "partner": "/help/text-to-speech-not-working",
+   "topic": "อุปกรณ์และเบราว์เซอร์",
+   "tip": "ถ้าไม่พบเสียงในรายการ ให้ลองฟังในการตั้งค่าอุปกรณ์ ถ้าฟังได้ ให้บันทึกงานแล้วเปิดหน้าเว็บใหม่"
   },
   "/blog/listen-to-long-text": {
    "title": "ฟังบทความยาว",
    "body": "แบ่งตามหัวข้อ",
    "example": "หากเสียงท้ายขาด ให้ย้ายประโยคสุดท้ายไปต้นตอนถัดไป",
-   "partner": "/text-to-audiobook"
+   "partner": "/text-to-audiobook",
+   "topic": "ฟังเอกสาร",
+   "tip": "ถ้าเสียงอ่านข้ามย่อหน้า ลองวางส่วนนั้นเป็นข้อความธรรมดา ถ้าลำดับสลับกันตั้งแต่ตอนวาง ให้แยกอ่านทีละคอลัมน์"
   },
   "/blog/reading-speed-calculator": {
    "title": "คำนวณเวลาฟัง",
    "body": "หารจำนวนคำด้วยจำนวนคำต่อนาที",
    "example": "900 คำที่ 150 คำต่อนาทีใช้ 6 นาที บวกช่วงพักเพิ่มด้วย",
-   "partner": "/text-to-audiobook"
+   "partner": "/text-to-audiobook",
+   "topic": "บทและการบันทึกเสียง",
+   "tip": "ถ้าเกินเวลา ลองตัดคำอธิบายที่ซ้ำออกหนึ่งจุด เก็บช่วงพักตอนเปลี่ยนฉากไว้แล้วจับเวลาใหม่"
   },
   "/blog/text-to-speech-pronunciation": {
    "title": "แก้คำอ่าน",
    "body": "แก้เฉพาะสำเนาสำหรับอ่าน",
    "example": "ถ้าอ่าน USB เป็นคำเดียวให้เขียน ยู เอส บี",
-   "partner": "/voices"
+   "partner": "/voices",
+   "topic": "ภาษาและการออกเสียง",
+   "tip": "ถ้าผิดแค่คำเดียว ลองฟังพร้อมคำข้างเคียง ถ้าฟังแปลกทั้งประโยค ให้ตรวจภาษาของเสียงที่เลือกก่อนเปลี่ยนตัวสะกด"
   },
   "/blog/numbers-dates-and-currency": {
    "title": "วันที่และเงิน",
    "body": "เขียนชื่อเดือนกับสกุลเงินให้ชัด",
    "example": "ตรวจความหมายของ 3/4 และ $5 ก่อนเขียนว่า 3 เมษายน และ 5 ดอลลาร์สหรัฐ",
-   "partner": "/free-text-to-speech"
+   "partner": "/free-text-to-speech",
+   "topic": "ปรับข้อความให้น่าฟัง",
+   "tip": "ฟังฉบับแก้โดยไม่ดูข้อความแล้วเล่าความหมายอีกครั้ง ถ้าเงื่อนไขหรือหน่วยวัดหาย ให้เทียบต้นฉบับแล้วเติมกลับทีละประโยค"
   },
   "/blog/bilingual-text-to-speech": {
    "title": "อ่านสองภาษา",
    "body": "แบ่งตอนเมื่อเปลี่ยนภาษา",
    "example": "หลังประโยคไทยให้เปลี่ยนเป็นเสียงอังกฤษสำหรับบรรทัดภาษาอังกฤษ",
-   "partner": "/languages"
+   "partner": "/languages",
+   "topic": "ภาษาและการออกเสียง",
+   "tip": "ถ้าผิดแค่คำเดียว ลองฟังพร้อมคำข้างเคียง ถ้าฟังแปลกทั้งประโยค ให้ตรวจภาษาของเสียงที่เลือกก่อนเปลี่ยนตัวสะกด"
   },
   "/blog/spanish-accents-for-listening": {
    "title": "สำเนียงสเปน",
    "body": "ใช้ประโยคและความเร็วเดียวกัน",
    "example": "ฟัง Gracias ด้วยเสียงสเปนและเม็กซิโก",
-   "partner": "/language/spanish"
+   "partner": "/language/spanish",
+   "topic": "ภาษาและการออกเสียง",
+   "tip": "ถ้าผิดแค่คำเดียว ลองฟังพร้อมคำข้างเคียง ถ้าฟังแปลกทั้งประโยค ให้ตรวจภาษาของเสียงที่เลือกก่อนเปลี่ยนตัวสะกด"
   },
   "/blog/english-listening-shadowing": {
    "title": "ฝึกพูดตามอังกฤษ",
    "body": "พูดตามช้ากว่าเสียงครึ่งจังหวะ",
    "example": "เริ่มจาก See you soon ถ้าตามไม่ทันให้ลดความเร็ว",
-   "partner": "/language/english"
+   "partner": "/language/english",
+   "topic": "ฟังเพื่อทบทวน",
+   "tip": "หยุดก่อนถึงเฉลยแล้วพูดใจความสำคัญ ถ้านึกไม่ออก ลองฟังทีละช่วงสั้นลงก่อนปรับความเร็ว"
   },
   "/blog/listen-and-read-with-dyslexia": {
    "title": "อ่านตามเสียง",
    "body": "ไล่อ่านทีละบรรทัด",
    "example": "ถ้าหลงบรรทัด ให้ปิดส่วนอื่นแล้วฟังช่วงสั้นซ้ำ",
-   "partner": "/read-webpages-aloud"
+   "partner": "/read-webpages-aloud",
+   "topic": "ฟังเพื่อทบทวน",
+   "tip": "หยุดก่อนถึงเฉลยแล้วพูดใจความสำคัญ ถ้านึกไม่ออก ลองฟังทีละช่วงสั้นลงก่อนปรับความเร็ว"
   },
   "/blog/proofread-by-listening": {
    "title": "ฟังเพื่อตรวจคำผิด",
    "body": "ฟังรอบแรกโดยไม่มองจอ",
    "example": "จดคำที่ซ้ำแล้วกลับไปตรวจต้นฉบับ",
-   "partner": "/word-reader-aloud"
+   "partner": "/word-reader-aloud",
+   "topic": "ปรับข้อความให้น่าฟัง",
+   "tip": "ฟังฉบับแก้โดยไม่ดูข้อความแล้วเล่าความหมายอีกครั้ง ถ้าเงื่อนไขหรือหน่วยวัดหาย ให้เทียบต้นฉบับแล้วเติมกลับทีละประโยค"
   },
   "/blog/read-research-papers-aloud": {
    "title": "ฟังงานวิจัย",
    "body": "แยกฟังบทคัดย่อกับข้อสรุป",
    "example": "ตัดเลขอ้างอิงออกจากสำเนาเท่านั้น ตรวจตัวเลขกับตารางเดิม",
-   "partner": "/pdf-reader-aloud"
+   "partner": "/pdf-reader-aloud",
+   "topic": "ฟังเอกสาร",
+   "tip": "ถ้าเสียงอ่านข้ามย่อหน้า ลองวางส่วนนั้นเป็นข้อความธรรมดา ถ้าลำดับสลับกันตั้งแต่ตอนวาง ให้แยกอ่านทีละคอลัมน์"
   },
   "/blog/listen-to-powerpoint-notes": {
    "title": "ฟังโน้ต PowerPoint",
    "body": "จับคู่ชื่อสไลด์กับบันทึกผู้บรรยาย",
    "example": "เว้นจังหวะตอนเปลี่ยนหน้า ไม่ต้องอ่านทุกคำบนจอซ้ำ",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "ฟังเอกสาร",
+   "tip": "ถ้าเสียงอ่านข้ามย่อหน้า ลองวางส่วนนั้นเป็นข้อความธรรมดา ถ้าลำดับสลับกันตั้งแต่ตอนวาง ให้แยกอ่านทีละคอลัมน์"
   },
   "/blog/listen-to-google-docs": {
    "title": "ฟัง Google เอกสาร",
    "body": "เลือกเฉพาะเนื้อหาไปวางในเครื่องเล่น",
    "example": "ถ้ามีความคิดเห็นปนให้วางเป็นข้อความธรรมดา",
-   "partner": "/word-reader-aloud"
+   "partner": "/word-reader-aloud",
+   "topic": "ฟังเอกสาร",
+   "tip": "ถ้าเสียงอ่านข้ามย่อหน้า ลองวางส่วนนั้นเป็นข้อความธรรมดา ถ้าลำดับสลับกันตั้งแต่ตอนวาง ให้แยกอ่านทีละคอลัมน์"
   },
   "/blog/epub-vs-pdf-for-listening": {
    "title": "EPUB หรือ PDF",
    "body": "ลอง EPUB สำหรับเนื้อหาต่อเนื่อง",
    "example": "PDF วางหน้าคงที่ ให้เทียบลำดับการอ่านสองคอลัมน์",
-   "partner": "/epub-reader-aloud"
+   "partner": "/epub-reader-aloud",
+   "topic": "ฟังเอกสาร",
+   "tip": "ถ้าเสียงอ่านข้ามย่อหน้า ลองวางส่วนนั้นเป็นข้อความธรรมดา ถ้าลำดับสลับกันตั้งแต่ตอนวาง ให้แยกอ่านทีละคอลัมน์"
   },
   "/blog/find-public-domain-ebooks": {
    "title": "หาหนังสือสาธารณสมบัติ",
    "body": "อ่านข้อมูลฉบับและสิทธิ์ที่แหล่งดาวน์โหลด",
    "example": "ตรวจต้นฉบับกับคำแปลใหม่แยกกัน",
-   "partner": "/epub-reader-aloud"
+   "partner": "/epub-reader-aloud",
+   "topic": "เงื่อนไขการใช้",
+   "tip": "การดาวน์โหลดได้ไม่ได้แปลว่าแจกจ่ายต่อได้ ก่อนเผยแพร่ให้ตรวจสิทธิ์ของทั้งเนื้อหาและเสียงว่าสอดคล้องกับงานที่จะทำ"
   },
   "/blog/audiobook-chapter-order": {
    "title": "เรียงบท",
    "body": "ใช้เลขนำหน้าชื่อไฟล์จำนวนหลักเท่ากัน",
    "example": "ถ้าเรียงเป็น 1, 10, 2 ให้เปลี่ยนเป็น 01, 02, 10",
-   "partner": "/text-to-audiobook"
+   "partner": "/text-to-audiobook",
+   "topic": "ฟังเอกสาร",
+   "tip": "ถ้าเสียงอ่านข้ามย่อหน้า ลองวางส่วนนั้นเป็นข้อความธรรมดา ถ้าลำดับสลับกันตั้งแต่ตอนวาง ให้แยกอ่านทีละคอลัมน์"
   },
   "/blog/mp3-file-size-calculator": {
    "title": "ขนาด MP3",
    "body": "คูณวินาทีกับ kbps แล้วหาร 8000",
    "example": "600 วินาทีที่ 128 kbps ประมาณ 9.6 MB บิตเรตแปรผันอาจได้ขนาดต่างกัน",
-   "partner": "/text-to-mp3"
+   "partner": "/text-to-mp3",
+   "topic": "บันทึกและเล่นเสียง",
+   "tip": "เปิดไฟล์สั้น ๆ ให้จบบนอุปกรณ์ที่จะใช้จริง ถ้าเปิดไม่ได้ ให้ส่งออกใหม่ในรูปแบบที่รองรับ การเปลี่ยนนามสกุลไฟล์อย่างเดียวไม่ช่วย"
   },
   "/blog/mp3-vs-wav-for-voiceovers": {
    "title": "MP3 หรือ WAV",
    "body": "แชร์ MP3 และเก็บต้นฉบับ PCM WAV ไว้ตัดต่อ",
    "example": "แปลง MP3 เป็น WAV ไม่ได้คืนรายละเอียดที่หายไป",
-   "partner": "/text-to-mp3"
+   "partner": "/text-to-mp3",
+   "topic": "บันทึกและเล่นเสียง",
+   "tip": "เปิดไฟล์สั้น ๆ ให้จบบนอุปกรณ์ที่จะใช้จริง ถ้าเปิดไม่ได้ ให้ส่งออกใหม่ในรูปแบบที่รองรับ การเปลี่ยนนามสกุลไฟล์อย่างเดียวไม่ช่วย"
   },
   "/blog/add-narration-to-capcut": {
    "title": "ใส่เสียงใน CapCut",
    "body": "นำเข้าเสียงแล้วจัดให้ตรงฉากแรก",
    "example": "ถ้าท้ายคลิปช้าให้ตัดช่วงเงียบแล้วดูฉากสุดท้ายซ้ำ",
-   "partner": "/youtube-voice-over"
+   "partner": "/youtube-voice-over",
+   "topic": "บันทึกและเล่นเสียง",
+   "tip": "เปิดไฟล์สั้น ๆ ให้จบบนอุปกรณ์ที่จะใช้จริง ถ้าเปิดไม่ได้ ให้ส่งออกใหม่ในรูปแบบที่รองรับ การเปลี่ยนนามสกุลไฟล์อย่างเดียวไม่ช่วย"
   },
   "/blog/add-voiceover-to-canva": {
    "title": "ใส่เสียงใน Canva",
    "body": "แยกเสียงทีละหน้า",
    "example": "ถ้าคำสุดท้ายขาดให้เพิ่มเวลาแสดงหน้านั้น",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "บันทึกและเล่นเสียง",
+   "tip": "เปิดไฟล์สั้น ๆ ให้จบบนอุปกรณ์ที่จะใช้จริง ถ้าเปิดไม่ได้ ให้ส่งออกใหม่ในรูปแบบที่รองรับ การเปลี่ยนนามสกุลไฟล์อย่างเดียวไม่ช่วย"
   },
   "/blog/voiceover-script-length": {
    "title": "ความยาวบท",
    "body": "จับเวลาอ่านตัวอย่าง",
    "example": "ถ้าได้ 60 คำใน 30 วินาที บทหนึ่งนาทีควรน้อยกว่า 120 คำเพื่อเผื่อพัก",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "บทและการบันทึกเสียง",
+   "tip": "ถ้าเกินเวลา ลองตัดคำอธิบายที่ซ้ำออกหนึ่งจุด เก็บช่วงพักตอนเปลี่ยนฉากไว้แล้วจับเวลาใหม่"
   },
   "/blog/make-an-elearning-voiceover": {
    "title": "เสียงบทเรียนออนไลน์",
    "body": "แยกเสียงทีละคำสั่ง",
    "example": "เว้นเวลาให้กดปุ่มก่อนบอกขั้นต่อไป",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "บทและการบันทึกเสียง",
+   "tip": "ถ้าเกินเวลา ลองตัดคำอธิบายที่ซ้ำออกหนึ่งจุด เก็บช่วงพักตอนเปลี่ยนฉากไว้แล้วจับเวลาใหม่"
   },
   "/blog/podcast-intro-script": {
    "title": "เปิดพอดแคสต์",
    "body": "เริ่มด้วยคำถามแล้วบอกชื่อรายการ",
    "example": "ถ้าฟังสิบวินาทีแล้วยังไม่รู้หัวข้อ ให้ย่อคำทักทาย",
-   "partner": "/voices/announcer"
+   "partner": "/voices/announcer",
+   "topic": "บทและการบันทึกเสียง",
+   "tip": "ถ้าเกินเวลา ลองตัดคำอธิบายที่ซ้ำออกหนึ่งจุด เก็บช่วงพักตอนเปลี่ยนฉากไว้แล้วจับเวลาใหม่"
   },
   "/blog/two-voice-language-lessons": {
    "title": "ฝึกภาษาสองเสียง",
    "body": "ใช้คนละเสียงสำหรับคำถามและคำตอบ",
    "example": "เว้นสองวินาทีก่อนเฉลยเพื่อลองตอบเอง",
-   "partner": "/voice-dialogue"
+   "partner": "/voice-dialogue",
+   "topic": "ภาษาและการออกเสียง",
+   "tip": "ถ้าผิดแค่คำเดียว ลองฟังพร้อมคำข้างเคียง ถ้าฟังแปลกทั้งประโยค ให้ตรวจภาษาของเสียงที่เลือกก่อนเปลี่ยนตัวสะกด"
   },
   "/blog/full-cast-audiobook-planning": {
    "title": "หนังสือเสียงหลายตัวละคร",
    "body": "จดเสียงกับความเร็วของแต่ละบท",
    "example": "ถ้าสองคนเสียงคล้ายกันให้ลองเปลี่ยนเสียงในบทสนทนาสั้น ๆ",
-   "partner": "/voice-dialogue"
+   "partner": "/voice-dialogue",
+   "topic": "บทและการบันทึกเสียง",
+   "tip": "ถ้าเกินเวลา ลองตัดคำอธิบายที่ซ้ำออกหนึ่งจุด เก็บช่วงพักตอนเปลี่ยนฉากไว้แล้วจับเวลาใหม่"
   },
   "/blog/business-phone-menu-scripts": {
    "title": "เมนูโทรศัพท์",
    "body": "บอกเรื่องก่อนหมายเลข",
    "example": "ลองฟัง “สอบถามยอดกดหนึ่ง” ทางโทรศัพท์ เว้นช่วงก่อนข้อถัดไป",
-   "partner": "/voicemail-greeting-generator"
+   "partner": "/voicemail-greeting-generator",
+   "topic": "บทและการบันทึกเสียง",
+   "tip": "ถ้าเกินเวลา ลองตัดคำอธิบายที่ซ้ำออกหนึ่งจุด เก็บช่วงพักตอนเปลี่ยนฉากไว้แล้วจับเวลาใหม่"
   },
   "/blog/voiceover-usage-rights": {
    "title": "สิทธิ์ใช้เสียง",
    "body": "อ่านเงื่อนไขบทและเสียงแยกกัน",
    "example": "งานโฆษณาต้องตรวจสิทธิ์เชิงพาณิชย์ด้วย ดาวน์โหลดได้ไม่ได้แปลว่าอนุญาต",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "เงื่อนไขการใช้",
+   "tip": "การดาวน์โหลดได้ไม่ได้แปลว่าแจกจ่ายต่อได้ ก่อนเผยแพร่ให้ตรวจสิทธิ์ของทั้งเนื้อหาและเสียงว่าสอดคล้องกับงานที่จะทำ"
   },
   "/blog/compare-ai-voices-fairly": {
    "title": "เทียบเสียงอย่างเป็นธรรม",
    "body": "ใช้ข้อความ ความเร็ว และความดังเท่ากัน",
    "example": "ปิดชื่อเสียงแล้วให้คะแนนการอ่านตัวเลขและจังหวะ",
-   "partner": "/compare-voices"
+   "partner": "/compare-voices",
+   "topic": "เปรียบเทียบวิธีอ่าน",
+   "tip": "เสียงที่ดังกว่าอาจฟังดูชัดกว่า ลองปรับความดังให้ใกล้กัน แล้วใช้ประโยคเดียวกันทดสอบทั้งการเริ่มอ่านและการอ่านต่อจากจุดที่หยุด"
   },
   "/blog/natural-vs-expressive-voices": {
    "title": "เสียงธรรมชาติกับเสียงมีอารมณ์",
    "body": "ลองคำสั่งกับบทพูดแยกกัน",
    "example": "ฟังน้ำเสียงในคำถามและความชัดในที่อยู่",
-   "partner": "/voices"
+   "partner": "/voices",
+   "topic": "เปรียบเทียบวิธีอ่าน",
+   "tip": "เสียงที่ดังกว่าอาจฟังดูชัดกว่า ลองปรับความดังให้ใกล้กัน แล้วใช้ประโยคเดียวกันทดสอบทั้งการเริ่มอ่านและการอ่านต่อจากจุดที่หยุด"
   },
   "/blog/choose-a-voice-for-bedtime-stories": {
    "title": "เสียงเล่านิทานก่อนนอน",
    "body": "เลือกเสียงสม่ำเสมอ",
    "example": "ลองฟังคำกระซิบกับคำอุทานเบา ๆ เลี่ยงเสียงที่ดังขึ้นกะทันหัน",
-   "partner": "/voices/calm"
+   "partner": "/voices/calm",
+   "topic": "เปรียบเทียบวิธีอ่าน",
+   "tip": "เสียงที่ดังกว่าอาจฟังดูชัดกว่า ลองปรับความดังให้ใกล้กัน แล้วใช้ประโยคเดียวกันทดสอบทั้งการเริ่มอ่านและการอ่านต่อจากจุดที่หยุด"
   },
   "/blog/screen-reader-vs-text-to-speech": {
    "title": "โปรแกรมอ่านหน้าจอกับเสียงอ่าน",
    "body": "ใช้โปรแกรมอ่านหน้าจอเพื่อไปยังหัวข้อและปุ่ม",
    "example": "การอ่านเนื้อหาอย่างเดียวแทนการควบคุมแบบฟอร์มไม่ได้",
-   "partner": "/read-webpages-aloud"
+   "partner": "/read-webpages-aloud",
+   "topic": "เปรียบเทียบวิธีอ่าน",
+   "tip": "เสียงที่ดังกว่าอาจฟังดูชัดกว่า ลองปรับความดังให้ใกล้กัน แล้วใช้ประโยคเดียวกันทดสอบทั้งการเริ่มอ่านและการอ่านต่อจากจุดที่หยุด"
   },
   "/blog/text-to-speech-without-an-account": {
    "title": "ฟังโดยไม่สมัคร",
    "body": "ลองหนึ่งประโยคด้วยเสียงของเครื่อง",
    "example": "ถ้าส่วนขยายขอให้เข้าสู่ระบบ ให้ลองเครื่องเล่นเว็บ",
-   "partner": "/install"
+   "partner": "/install",
+   "topic": "เงื่อนไขการใช้",
+   "tip": "การดาวน์โหลดได้ไม่ได้แปลว่าแจกจ่ายต่อได้ ก่อนเผยแพร่ให้ตรวจสิทธิ์ของทั้งเนื้อหาและเสียงว่าสอดคล้องกับงานที่จะทำ"
   },
   "/blog/free-tts-download-limits": {
    "title": "ขีดจำกัดการดาวน์โหลดฟรี",
    "body": "แยกจำนวนอักษร เวลา และโควตารายวัน",
    "example": "ลองหนึ่งย่อหน้า ถ้าโควตาหมดให้รอรอบใหม่",
-   "partner": "/text-to-mp3"
+   "partner": "/text-to-mp3",
+   "topic": "เงื่อนไขการใช้",
+   "tip": "การดาวน์โหลดได้ไม่ได้แปลว่าแจกจ่ายต่อได้ ก่อนเผยแพร่ให้ตรวจสิทธิ์ของทั้งเนื้อหาและเสียงว่าสอดคล้องกับงานที่จะทำ"
   },
   "/voices/american": {
    "title": "อังกฤษแบบอเมริกัน",
@@ -3532,253 +3868,337 @@
    "title": "Chuyển chữ thành âm thanh",
    "body": "Viết rõ tháng và ngắt từng mục bằng dấu chấm.",
    "example": "Nếu 4/5 bị đọc thành phân số, hãy viết ngày 4 tháng 5.",
-   "partner": "/blog"
+   "partner": "/blog",
+   "topic": "So sánh cách đọc",
+   "tip": "Âm lượng lớn dễ khiến ta tưởng giọng rõ hơn. Chỉnh hai bên to ngang nhau rồi dùng cùng một câu để thử bắt đầu và đọc tiếp sau khi tạm dừng."
   },
   "/blog/how-to-read-pdf-aloud": {
    "title": "Nghe PDF",
    "body": "Thử chọn một dòng. Nếu trang chỉ là ảnh quét, hãy nhận dạng chữ bằng OCR.",
    "example": "Nếu hai cột bị đọc xen nhau, sao chép từng cột.",
-   "partner": "/blog"
+   "partner": "/blog",
+   "topic": "Nghe tài liệu",
+   "tip": "Nếu trình đọc bỏ qua một đoạn, hãy dán phần đó dưới dạng văn bản thuần. Nếu thứ tự đã sai khi dán, hãy tách từng cột để nghe."
   },
   "/blog/text-to-speech-for-students": {
    "title": "Ôn bài bằng âm thanh",
    "body": "Nghe một đoạn ghi chép rồi tự tóm tắt mà không nhìn bài.",
    "example": "Nếu chưa nhớ được hai ý chính, giảm tốc độ và nghe lại đoạn đó.",
-   "partner": "/blog"
+   "partner": "/blog",
+   "topic": "Nghe để ôn bài",
+   "tip": "Dừng trước đáp án và tự nói ý chính. Nếu chưa nhớ ra, thử nghe từng đoạn ngắn hơn trước khi đổi tốc độ."
   },
   "/blog/text-to-speech-on-iphone": {
    "title": "Nghe trên iPhone",
    "body": "Bật tính năng đọc phần được chọn trong Trợ năng.",
    "example": "Chọn một câu trong Safari. Nếu cần MP3, dán câu đó vào trình phát web.",
-   "partner": "/free-text-to-speech"
+   "partner": "/free-text-to-speech",
+   "topic": "Thiết bị và trình duyệt",
+   "tip": "Nếu thiếu giọng trong danh sách, hãy nghe thử trong cài đặt thiết bị. Nếu vẫn nghe được ở đó, lưu công việc rồi mở lại trang."
   },
   "/blog/text-to-speech-on-android": {
    "title": "Nghe trên Android",
    "body": "Chọn ngôn ngữ và giọng trong mục chuyển văn bản thành giọng nói của máy.",
    "example": "Nếu thiếu giọng, cài dữ liệu ngôn ngữ. Lưu MP3 để nghe ngoại tuyến.",
-   "partner": "/text-to-mp3"
+   "partner": "/text-to-mp3",
+   "topic": "Thiết bị và trình duyệt",
+   "tip": "Nếu thiếu giọng trong danh sách, hãy nghe thử trong cài đặt thiết bị. Nếu vẫn nghe được ở đó, lưu công việc rồi mở lại trang."
   },
   "/blog/read-aloud-on-mac": {
    "title": "Đọc trên Mac",
    "body": "Kiểm tra phím tắt đọc phần được chọn trong Trợ năng.",
    "example": "Chọn một đoạn rồi nhấn phím tắt. Nếu không nghe thấy gì, thử trong ứng dụng khác.",
-   "partner": "/read-webpages-aloud"
+   "partner": "/read-webpages-aloud",
+   "topic": "Thiết bị và trình duyệt",
+   "tip": "Nếu thiếu giọng trong danh sách, hãy nghe thử trong cài đặt thiết bị. Nếu vẫn nghe được ở đó, lưu công việc rồi mở lại trang."
   },
   "/blog/edge-read-aloud-vs-extensions": {
    "title": "Edge hay tiện ích",
    "body": "Nếu chỉ nghe, hãy thử Đọc to trong Edge trước.",
    "example": "So sánh cùng một trang PDF. Nếu cần lưu tệp, kiểm tra riêng tùy chọn xuất âm thanh.",
-   "partner": "/pdf-reader-aloud"
+   "partner": "/pdf-reader-aloud",
+   "topic": "So sánh cách đọc",
+   "tip": "Âm lượng lớn dễ khiến ta tưởng giọng rõ hơn. Chỉnh hai bên to ngang nhau rồi dùng cùng một câu để thử bắt đầu và đọc tiếp sau khi tạm dừng."
   },
   "/blog/chrome-vs-firefox-for-reading": {
    "title": "Chrome hay Firefox",
    "body": "Kiểm tra tiện ích trong cửa hàng của trình duyệt bạn hay dùng.",
    "example": "Tạm dừng cùng một bài trên cả hai rồi xem có phát tiếp đúng chỗ không.",
-   "partner": "/text-to-speech-chrome-extensions"
+   "partner": "/text-to-speech-chrome-extensions",
+   "topic": "So sánh cách đọc",
+   "tip": "Âm lượng lớn dễ khiến ta tưởng giọng rõ hơn. Chỉnh hai bên to ngang nhau rồi dùng cùng một câu để thử bắt đầu và đọc tiếp sau khi tạm dừng."
   },
   "/blog/local-vs-cloud-voices": {
    "title": "Giọng thiết bị và đám mây",
    "body": "Một số giọng trên máy vẫn cần mạng. Kiểm tra nơi xử lý trước khi nhập nội dung riêng tư.",
    "example": "Thử một câu thông thường khi ngắt mạng.",
-   "partner": "/free-text-to-speech"
+   "partner": "/free-text-to-speech",
+   "topic": "So sánh cách đọc",
+   "tip": "Âm lượng lớn dễ khiến ta tưởng giọng rõ hơn. Chỉnh hai bên to ngang nhau rồi dùng cùng một câu để thử bắt đầu và đọc tiếp sau khi tạm dừng."
   },
   "/blog/install-system-voices": {
    "title": "Cài giọng hệ thống",
    "body": "Tải giọng ngôn ngữ cần dùng trong cài đặt đọc của hệ điều hành.",
    "example": "Mở lại trình duyệt. Chỉ thêm bàn phím sẽ không thêm giọng.",
-   "partner": "/help/text-to-speech-not-working"
+   "partner": "/help/text-to-speech-not-working",
+   "topic": "Thiết bị và trình duyệt",
+   "tip": "Nếu thiếu giọng trong danh sách, hãy nghe thử trong cài đặt thiết bị. Nếu vẫn nghe được ở đó, lưu công việc rồi mở lại trang."
   },
   "/blog/listen-to-long-text": {
    "title": "Nghe bài dài",
    "body": "Chia theo đề mục.",
    "example": "Nếu mất đoạn cuối, chuyển câu cuối sang đầu phần tiếp theo.",
-   "partner": "/text-to-audiobook"
+   "partner": "/text-to-audiobook",
+   "topic": "Nghe tài liệu",
+   "tip": "Nếu trình đọc bỏ qua một đoạn, hãy dán phần đó dưới dạng văn bản thuần. Nếu thứ tự đã sai khi dán, hãy tách từng cột để nghe."
   },
   "/blog/reading-speed-calculator": {
    "title": "Tính thời lượng",
    "body": "Chia số từ cho số từ mỗi phút.",
    "example": "900 từ với tốc độ 150 từ/phút mất 6 phút. Cộng thêm khoảng nghỉ.",
-   "partner": "/text-to-audiobook"
+   "partner": "/text-to-audiobook",
+   "topic": "Kịch bản và thu âm",
+   "tip": "Nếu quá thời lượng, bỏ một câu giải thích bị lặp. Giữ khoảng nghỉ lúc chuyển cảnh rồi đo lại thời gian."
   },
   "/blog/text-to-speech-pronunciation": {
    "title": "Sửa phát âm",
    "body": "Chỉ sửa bản dùng để đọc.",
    "example": "Nếu USB bị đọc liền, thử viết U S B.",
-   "partner": "/voices"
+   "partner": "/voices",
+   "topic": "Ngôn ngữ và phát âm",
+   "tip": "Nếu chỉ sai một từ, nghe lại cả cụm từ. Nếu cả câu nghe lạ, hãy kiểm tra ngôn ngữ của giọng đọc trước khi sửa cách viết."
   },
   "/blog/numbers-dates-and-currency": {
    "title": "Ngày và tiền tệ",
    "body": "Ghi rõ tháng và đơn vị tiền.",
    "example": "Xác nhận ý nghĩa trước khi đổi 3/4 và $5 thành ngày 3 tháng 4 và 5 đô la Mỹ.",
-   "partner": "/free-text-to-speech"
+   "partner": "/free-text-to-speech",
+   "topic": "Biên tập bản đọc",
+   "tip": "Chỉ nghe bản đã sửa rồi kể lại bằng lời của bạn. Nếu thiếu điều kiện hay đơn vị đo, hãy đối chiếu bản gốc và bổ sung từng câu."
   },
   "/blog/bilingual-text-to-speech": {
    "title": "Đọc hai ngôn ngữ",
    "body": "Chia đoạn khi đổi ngôn ngữ.",
    "example": "Sau câu tiếng Việt, đổi sang giọng tiếng Anh cho dòng tiếng Anh.",
-   "partner": "/languages"
+   "partner": "/languages",
+   "topic": "Ngôn ngữ và phát âm",
+   "tip": "Nếu chỉ sai một từ, nghe lại cả cụm từ. Nếu cả câu nghe lạ, hãy kiểm tra ngôn ngữ của giọng đọc trước khi sửa cách viết."
   },
   "/blog/spanish-accents-for-listening": {
    "title": "Giọng Tây Ban Nha",
    "body": "Giữ nguyên câu và tốc độ.",
    "example": "So sánh Gracias bằng giọng Tây Ban Nha và Mexico.",
-   "partner": "/language/spanish"
+   "partner": "/language/spanish",
+   "topic": "Ngôn ngữ và phát âm",
+   "tip": "Nếu chỉ sai một từ, nghe lại cả cụm từ. Nếu cả câu nghe lạ, hãy kiểm tra ngôn ngữ của giọng đọc trước khi sửa cách viết."
   },
   "/blog/english-listening-shadowing": {
    "title": "Nói đuổi tiếng Anh",
    "body": "Lặp lại chậm hơn giọng đọc nửa nhịp.",
    "example": "Thử See you soon. Nếu hụt hơi, giảm tốc độ.",
-   "partner": "/language/english"
+   "partner": "/language/english",
+   "topic": "Nghe để ôn bài",
+   "tip": "Dừng trước đáp án và tự nói ý chính. Nếu chưa nhớ ra, thử nghe từng đoạn ngắn hơn trước khi đổi tốc độ."
   },
   "/blog/listen-and-read-with-dyslexia": {
    "title": "Vừa nghe vừa đọc",
    "body": "Dõi theo từng dòng.",
    "example": "Nếu mất dấu, che các dòng khác và nghe lại một đoạn ngắn.",
-   "partner": "/read-webpages-aloud"
+   "partner": "/read-webpages-aloud",
+   "topic": "Nghe để ôn bài",
+   "tip": "Dừng trước đáp án và tự nói ý chính. Nếu chưa nhớ ra, thử nghe từng đoạn ngắn hơn trước khi đổi tốc độ."
   },
   "/blog/proofread-by-listening": {
    "title": "Soát lỗi bằng tai",
    "body": "Nghe một lượt mà không nhìn màn hình.",
    "example": "Đánh dấu từ lặp rồi kiểm tra bản gốc.",
-   "partner": "/word-reader-aloud"
+   "partner": "/word-reader-aloud",
+   "topic": "Biên tập bản đọc",
+   "tip": "Chỉ nghe bản đã sửa rồi kể lại bằng lời của bạn. Nếu thiếu điều kiện hay đơn vị đo, hãy đối chiếu bản gốc và bổ sung từng câu."
   },
   "/blog/read-research-papers-aloud": {
    "title": "Nghe bài nghiên cứu",
    "body": "Nghe riêng tóm tắt và kết luận.",
    "example": "Chỉ bỏ số trích dẫn trong bản nghe. Kiểm tra số liệu ở bảng gốc.",
-   "partner": "/pdf-reader-aloud"
+   "partner": "/pdf-reader-aloud",
+   "topic": "Nghe tài liệu",
+   "tip": "Nếu trình đọc bỏ qua một đoạn, hãy dán phần đó dưới dạng văn bản thuần. Nếu thứ tự đã sai khi dán, hãy tách từng cột để nghe."
   },
   "/blog/listen-to-powerpoint-notes": {
    "title": "Nghe ghi chú PowerPoint",
    "body": "Ghép tên trang với ghi chú diễn giả.",
    "example": "Ngắt khi chuyển trang, tránh đọc lại toàn bộ chữ trên màn hình.",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "Nghe tài liệu",
+   "tip": "Nếu trình đọc bỏ qua một đoạn, hãy dán phần đó dưới dạng văn bản thuần. Nếu thứ tự đã sai khi dán, hãy tách từng cột để nghe."
   },
   "/blog/listen-to-google-docs": {
    "title": "Nghe Google Tài liệu",
    "body": "Chỉ dán nội dung chính vào trình phát.",
    "example": "Nếu lẫn nhận xét, thử dán dạng văn bản thuần.",
-   "partner": "/word-reader-aloud"
+   "partner": "/word-reader-aloud",
+   "topic": "Nghe tài liệu",
+   "tip": "Nếu trình đọc bỏ qua một đoạn, hãy dán phần đó dưới dạng văn bản thuần. Nếu thứ tự đã sai khi dán, hãy tách từng cột để nghe."
   },
   "/blog/epub-vs-pdf-for-listening": {
    "title": "EPUB hay PDF",
    "body": "Thử EPUB với văn xuôi liên tục.",
    "example": "PDF có bố cục cố định. So sánh thứ tự đọc các cột.",
-   "partner": "/epub-reader-aloud"
+   "partner": "/epub-reader-aloud",
+   "topic": "Nghe tài liệu",
+   "tip": "Nếu trình đọc bỏ qua một đoạn, hãy dán phần đó dưới dạng văn bản thuần. Nếu thứ tự đã sai khi dán, hãy tách từng cột để nghe."
   },
   "/blog/find-public-domain-ebooks": {
    "title": "Tìm sách thuộc phạm vi công cộng",
    "body": "Đọc thông tin phiên bản và quyền tại nguồn.",
    "example": "Kiểm tra riêng nguyên tác và bản dịch mới.",
-   "partner": "/epub-reader-aloud"
+   "partner": "/epub-reader-aloud",
+   "topic": "Điều kiện sử dụng",
+   "tip": "Tải xuống được chưa chắc đã được phép phân phối lại. Trước khi đăng, hãy kiểm tra quyền sử dụng cả tư liệu gốc lẫn giọng đọc cho mục đích của bạn."
   },
   "/blog/audiobook-chapter-order": {
    "title": "Sắp thứ tự chương",
    "body": "Dùng số thứ tự có cùng độ dài.",
    "example": "Nếu thấy 1, 10, 2, đổi thành 01, 02, 10.",
-   "partner": "/text-to-audiobook"
+   "partner": "/text-to-audiobook",
+   "topic": "Nghe tài liệu",
+   "tip": "Nếu trình đọc bỏ qua một đoạn, hãy dán phần đó dưới dạng văn bản thuần. Nếu thứ tự đã sai khi dán, hãy tách từng cột để nghe."
   },
   "/blog/mp3-file-size-calculator": {
    "title": "Dung lượng MP3",
    "body": "Nhân số giây với kbps rồi chia 8000.",
    "example": "600 giây ở 128 kbps khoảng 9,6 MB. Tốc độ bit biến đổi cho kết quả khác.",
-   "partner": "/text-to-mp3"
+   "partner": "/text-to-mp3",
+   "topic": "Lưu và phát âm thanh",
+   "tip": "Nghe hết một tệp ngắn trên thiết bị sẽ dùng. Nếu không mở được, hãy xuất lại theo định dạng được hỗ trợ. Chỉ đổi đuôi tệp sẽ không chuyển đổi âm thanh."
   },
   "/blog/mp3-vs-wav-for-voiceovers": {
    "title": "MP3 hay WAV",
    "body": "Chia sẻ MP3 và giữ PCM WAV gốc để chỉnh sửa.",
    "example": "Đổi MP3 sang WAV không khôi phục phần âm đã mất.",
-   "partner": "/text-to-mp3"
+   "partner": "/text-to-mp3",
+   "topic": "Lưu và phát âm thanh",
+   "tip": "Nghe hết một tệp ngắn trên thiết bị sẽ dùng. Nếu không mở được, hãy xuất lại theo định dạng được hỗ trợ. Chỉ đổi đuôi tệp sẽ không chuyển đổi âm thanh."
   },
   "/blog/add-narration-to-capcut": {
    "title": "Lồng tiếng CapCut",
    "body": "Nhập âm thanh và căn theo cảnh đầu.",
    "example": "Nếu cuối đoạn bị trễ, cắt khoảng lặng rồi xem lại cảnh cuối.",
-   "partner": "/youtube-voice-over"
+   "partner": "/youtube-voice-over",
+   "topic": "Lưu và phát âm thanh",
+   "tip": "Nghe hết một tệp ngắn trên thiết bị sẽ dùng. Nếu không mở được, hãy xuất lại theo định dạng được hỗ trợ. Chỉ đổi đuôi tệp sẽ không chuyển đổi âm thanh."
   },
   "/blog/add-voiceover-to-canva": {
    "title": "Lồng tiếng Canva",
    "body": "Chia âm thanh theo trang.",
    "example": "Nếu mất từ cuối, kéo dài thời gian hiển thị trang.",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "Lưu và phát âm thanh",
+   "tip": "Nghe hết một tệp ngắn trên thiết bị sẽ dùng. Nếu không mở được, hãy xuất lại theo định dạng được hỗ trợ. Chỉ đổi đuôi tệp sẽ không chuyển đổi âm thanh."
   },
   "/blog/voiceover-script-length": {
    "title": "Độ dài kịch bản",
    "body": "Bấm giờ đọc thử.",
    "example": "Nếu đọc 60 từ trong 30 giây, viết dưới 120 từ mỗi phút để có chỗ nghỉ.",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "Kịch bản và thu âm",
+   "tip": "Nếu quá thời lượng, bỏ một câu giải thích bị lặp. Giữ khoảng nghỉ lúc chuyển cảnh rồi đo lại thời gian."
   },
   "/blog/make-an-elearning-voiceover": {
    "title": "Lời đọc bài học",
    "body": "Tách từng thao tác thành một đoạn.",
    "example": "Chừa thời gian nhấn nút trước khi hướng dẫn bước tiếp theo.",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "Kịch bản và thu âm",
+   "tip": "Nếu quá thời lượng, bỏ một câu giải thích bị lặp. Giữ khoảng nghỉ lúc chuyển cảnh rồi đo lại thời gian."
   },
   "/blog/podcast-intro-script": {
    "title": "Mở đầu podcast",
    "body": "Đặt câu hỏi trước tên chương trình.",
    "example": "Nếu nghe 10 giây vẫn chưa rõ chủ đề, rút ngắn lời chào.",
-   "partner": "/voices/announcer"
+   "partner": "/voices/announcer",
+   "topic": "Kịch bản và thu âm",
+   "tip": "Nếu quá thời lượng, bỏ một câu giải thích bị lặp. Giữ khoảng nghỉ lúc chuyển cảnh rồi đo lại thời gian."
   },
   "/blog/two-voice-language-lessons": {
    "title": "Học với hai giọng",
    "body": "Dùng hai giọng cho câu hỏi và đáp án.",
    "example": "Chừa hai giây trước đáp án để tự trả lời.",
-   "partner": "/voice-dialogue"
+   "partner": "/voice-dialogue",
+   "topic": "Ngôn ngữ và phát âm",
+   "tip": "Nếu chỉ sai một từ, nghe lại cả cụm từ. Nếu cả câu nghe lạ, hãy kiểm tra ngôn ngữ của giọng đọc trước khi sửa cách viết."
   },
   "/blog/full-cast-audiobook-planning": {
    "title": "Sách nói nhiều vai",
    "body": "Ghi giọng và tốc độ từng vai.",
    "example": "Nếu hai vai quá giống, đổi một giọng trong đoạn thoại ngắn trước.",
-   "partner": "/voice-dialogue"
+   "partner": "/voice-dialogue",
+   "topic": "Kịch bản và thu âm",
+   "tip": "Nếu quá thời lượng, bỏ một câu giải thích bị lặp. Giữ khoảng nghỉ lúc chuyển cảnh rồi đo lại thời gian."
   },
   "/blog/business-phone-menu-scripts": {
    "title": "Menu điện thoại",
    "body": "Nêu nhu cầu trước số phím.",
    "example": "Nghe thử “Hỏi cước, nhấn một” qua điện thoại. Ngắt giữa các mục.",
-   "partner": "/voicemail-greeting-generator"
+   "partner": "/voicemail-greeting-generator",
+   "topic": "Kịch bản và thu âm",
+   "tip": "Nếu quá thời lượng, bỏ một câu giải thích bị lặp. Giữ khoảng nghỉ lúc chuyển cảnh rồi đo lại thời gian."
   },
   "/blog/voiceover-usage-rights": {
    "title": "Quyền dùng giọng",
    "body": "Đọc riêng điều khoản về kịch bản và giọng.",
    "example": "Với quảng cáo, kiểm tra quyền thương mại. Tải được chưa có nghĩa là được phép dùng.",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "Điều kiện sử dụng",
+   "tip": "Tải xuống được chưa chắc đã được phép phân phối lại. Trước khi đăng, hãy kiểm tra quyền sử dụng cả tư liệu gốc lẫn giọng đọc cho mục đích của bạn."
   },
   "/blog/compare-ai-voices-fairly": {
    "title": "So sánh giọng công bằng",
    "body": "Giữ nguyên văn bản, tốc độ và âm lượng.",
    "example": "Ẩn tên giọng rồi chấm độ rõ của con số và khoảng nghỉ.",
-   "partner": "/compare-voices"
+   "partner": "/compare-voices",
+   "topic": "So sánh cách đọc",
+   "tip": "Âm lượng lớn dễ khiến ta tưởng giọng rõ hơn. Chỉnh hai bên to ngang nhau rồi dùng cùng một câu để thử bắt đầu và đọc tiếp sau khi tạm dừng."
   },
   "/blog/natural-vs-expressive-voices": {
    "title": "Giọng tự nhiên và biểu cảm",
    "body": "Thử riêng lời chỉ dẫn và hội thoại.",
    "example": "Ưu tiên ngữ điệu khi hỏi và độ rõ khi đọc địa chỉ.",
-   "partner": "/voices"
+   "partner": "/voices",
+   "topic": "So sánh cách đọc",
+   "tip": "Âm lượng lớn dễ khiến ta tưởng giọng rõ hơn. Chỉnh hai bên to ngang nhau rồi dùng cùng một câu để thử bắt đầu và đọc tiếp sau khi tạm dừng."
   },
   "/blog/choose-a-voice-for-bedtime-stories": {
    "title": "Giọng kể trước khi ngủ",
    "body": "Chọn giọng đều và dịu.",
    "example": "Thử lời thì thầm và câu cảm thán ở âm lượng nhỏ, tránh tiếng tăng đột ngột.",
-   "partner": "/voices/calm"
+   "partner": "/voices/calm",
+   "topic": "So sánh cách đọc",
+   "tip": "Âm lượng lớn dễ khiến ta tưởng giọng rõ hơn. Chỉnh hai bên to ngang nhau rồi dùng cùng một câu để thử bắt đầu và đọc tiếp sau khi tạm dừng."
   },
   "/blog/screen-reader-vs-text-to-speech": {
    "title": "Trình đọc màn hình và đọc văn bản",
    "body": "Dùng trình đọc màn hình để tìm tiêu đề và nút.",
    "example": "Chỉ đọc bài không thay thế việc điều hướng biểu mẫu.",
-   "partner": "/read-webpages-aloud"
+   "partner": "/read-webpages-aloud",
+   "topic": "So sánh cách đọc",
+   "tip": "Âm lượng lớn dễ khiến ta tưởng giọng rõ hơn. Chỉnh hai bên to ngang nhau rồi dùng cùng một câu để thử bắt đầu và đọc tiếp sau khi tạm dừng."
   },
   "/blog/text-to-speech-without-an-account": {
    "title": "Nghe không cần tài khoản",
    "body": "Thử một câu bằng giọng thiết bị.",
    "example": "Nếu tiện ích yêu cầu đăng nhập, hãy thử trình phát web.",
-   "partner": "/install"
+   "partner": "/install",
+   "topic": "Điều kiện sử dụng",
+   "tip": "Tải xuống được chưa chắc đã được phép phân phối lại. Trước khi đăng, hãy kiểm tra quyền sử dụng cả tư liệu gốc lẫn giọng đọc cho mục đích của bạn."
   },
   "/blog/free-tts-download-limits": {
    "title": "Giới hạn tải miễn phí",
    "body": "Phân biệt giới hạn ký tự, thời lượng và hạn mức ngày.",
    "example": "Thử một đoạn. Nếu hết hạn mức ngày, đợi đặt lại.",
-   "partner": "/text-to-mp3"
+   "partner": "/text-to-mp3",
+   "topic": "Điều kiện sử dụng",
+   "tip": "Tải xuống được chưa chắc đã được phép phân phối lại. Trước khi đăng, hãy kiểm tra quyền sử dụng cả tư liệu gốc lẫn giọng đọc cho mục đích của bạn."
   },
   "/voices/american": {
    "title": "Tiếng Anh Mỹ",
@@ -4414,253 +4834,337 @@
    "title": "文字怎么转成音频",
    "body": "写明日期，给列表的每一项加上句号。",
    "example": "如果把 4/5 读成了分数，试试写成四月五日。",
-   "partner": "/blog"
+   "partner": "/blog",
+   "topic": "比较朗读方式",
+   "tip": "音量大容易让人误以为发音更清晰。先调到相近的音量，再用同一句话比较启动和中途续读的效果。"
   },
   "/blog/how-to-read-pdf-aloud": {
    "title": "朗读 PDF",
    "body": "先选中一行。扫描件选不中时，先用 OCR 识别文字。",
    "example": "双栏内容串行时，一次只复制一栏。",
-   "partner": "/blog"
+   "partner": "/blog",
+   "topic": "听文档",
+   "tip": "如果跳段，把出问题的部分粘贴为纯文本。若顺序已经错乱，按栏分开后再朗读。"
   },
   "/blog/text-to-speech-for-students": {
    "title": "用朗读复习",
    "body": "听一段笔记，移开视线，用自己的话概括。",
    "example": "说不出两个要点时，放慢速度，只重听这一段。",
-   "partner": "/blog"
+   "partner": "/blog",
+   "topic": "听力复习",
+   "tip": "答案出现前暂停，自己说出要点。想不起来时，先缩短每次听的片段，再考虑调速。"
   },
   "/blog/text-to-speech-on-iphone": {
    "title": "在 iPhone 上听文章",
    "body": "在辅助功能中开启朗读所选项。",
    "example": "在 Safari 中选一句话试听。要保存 MP3，先粘贴到网页播放器。",
-   "partner": "/free-text-to-speech"
+   "partner": "/free-text-to-speech",
+   "topic": "设备与浏览器",
+   "tip": "找不到某个声音时，先在系统设置里试听。如果能听到，保存手头的内容再重新打开网页。"
   },
   "/blog/text-to-speech-on-android": {
    "title": "在 Android 上听文字",
    "body": "在系统的文字转语音设置中选择语言和声音。",
    "example": "缺少声音时安装语言包。要离线收听，可先保存 MP3。",
-   "partner": "/text-to-mp3"
+   "partner": "/text-to-mp3",
+   "topic": "设备与浏览器",
+   "tip": "找不到某个声音时，先在系统设置里试听。如果能听到，保存手头的内容再重新打开网页。"
   },
   "/blog/read-aloud-on-mac": {
    "title": "Mac 朗读快捷键",
    "body": "在辅助功能里查看朗读所选内容的快捷键。",
    "example": "选中一段按快捷键。没有反应时，在另一个应用里试一次。",
-   "partner": "/read-webpages-aloud"
+   "partner": "/read-webpages-aloud",
+   "topic": "设备与浏览器",
+   "tip": "找不到某个声音时，先在系统设置里试听。如果能听到，保存手头的内容再重新打开网页。"
   },
   "/blog/edge-read-aloud-vs-extensions": {
    "title": "Edge 朗读还是扩展程序",
    "body": "只想收听时，先试 Edge 的大声朗读。",
    "example": "用同一页 PDF 对比两者。需要文件时还要确认是否支持导出。",
-   "partner": "/pdf-reader-aloud"
+   "partner": "/pdf-reader-aloud",
+   "topic": "比较朗读方式",
+   "tip": "音量大容易让人误以为发音更清晰。先调到相近的音量，再用同一句话比较启动和中途续读的效果。"
   },
   "/blog/chrome-vs-firefox-for-reading": {
    "title": "Chrome 和 Firefox 怎么选",
    "body": "在常用浏览器的扩展商店确认能否安装。",
    "example": "打开同一篇文章，分别暂停，比较能否从原处继续。",
-   "partner": "/text-to-speech-chrome-extensions"
+   "partner": "/text-to-speech-chrome-extensions",
+   "topic": "比较朗读方式",
+   "tip": "音量大容易让人误以为发音更清晰。先调到相近的音量，再用同一句话比较启动和中途续读的效果。"
   },
   "/blog/local-vs-cloud-voices": {
    "title": "设备语音和云端语音",
    "body": "设备列出的声音也可能需要联网。输入敏感内容前先了解处理方式。",
    "example": "断网后用一句普通的话试播。",
-   "partner": "/free-text-to-speech"
+   "partner": "/free-text-to-speech",
+   "topic": "比较朗读方式",
+   "tip": "音量大容易让人误以为发音更清晰。先调到相近的音量，再用同一句话比较启动和中途续读的效果。"
   },
   "/blog/install-system-voices": {
    "title": "安装系统语音",
    "body": "在系统朗读设置中下载目标语言的声音。",
    "example": "重启浏览器。只添加输入法不会增加声音。",
-   "partner": "/help/text-to-speech-not-working"
+   "partner": "/help/text-to-speech-not-working",
+   "topic": "设备与浏览器",
+   "tip": "找不到某个声音时，先在系统设置里试听。如果能听到，保存手头的内容再重新打开网页。"
   },
   "/blog/listen-to-long-text": {
    "title": "听长文章",
    "body": "按小标题分段。",
    "example": "结尾被截断时，把最后一句移到下一段开头。",
-   "partner": "/text-to-audiobook"
+   "partner": "/text-to-audiobook",
+   "topic": "听文档",
+   "tip": "如果跳段，把出问题的部分粘贴为纯文本。若顺序已经错乱，按栏分开后再朗读。"
   },
   "/blog/reading-speed-calculator": {
    "title": "估算播放时长",
    "body": "总词数除以每分钟朗读的词数。",
    "example": "900 词按每分钟 150 词计算是 6 分钟，停顿另计。",
-   "partner": "/text-to-audiobook"
+   "partner": "/text-to-audiobook",
+   "topic": "脚本与录音",
+   "tip": "超时时先删掉一句重复的解释。保留转场的停顿，重新计时。"
   },
   "/blog/text-to-speech-pronunciation": {
    "title": "纠正读音",
    "body": "只修改朗读副本。",
    "example": "USB 连读时试试写成 U S B。",
-   "partner": "/voices"
+   "partner": "/voices",
+   "topic": "发音与语言",
+   "tip": "只有一个词读错时，带上前后几个词重听。整句都不自然时，先检查所选声音的语言，再改写文字。"
   },
   "/blog/numbers-dates-and-currency": {
    "title": "日期和金额",
    "body": "写清月份和币种。",
    "example": "先核实 3/4 和 $5 的含义，再决定能否写成三月四日、五美元。",
-   "partner": "/free-text-to-speech"
+   "partner": "/free-text-to-speech",
+   "topic": "改写朗读稿",
+   "tip": "只听改写后的录音，试着复述原意。要是漏了条件或单位，回到原文，逐句补回来。"
   },
   "/blog/bilingual-text-to-speech": {
    "title": "双语朗读",
    "body": "在语言切换处拆分。",
    "example": "中文后接英文时，单独用英语声音读下一行。",
-   "partner": "/languages"
+   "partner": "/languages",
+   "topic": "发音与语言",
+   "tip": "只有一个词读错时，带上前后几个词重听。整句都不自然时，先检查所选声音的语言，再改写文字。"
   },
   "/blog/spanish-accents-for-listening": {
    "title": "西班牙语口音",
    "body": "保持句子和语速一致。",
    "example": "用西班牙和墨西哥的声音分别听 Gracias。",
-   "partner": "/language/spanish"
+   "partner": "/language/spanish",
+   "topic": "发音与语言",
+   "tip": "只有一个词读错时，带上前后几个词重听。整句都不自然时，先检查所选声音的语言，再改写文字。"
   },
   "/blog/english-listening-shadowing": {
    "title": "英语跟读",
    "body": "比原声慢半拍跟着读。",
    "example": "先练 See you soon，跟不上就调慢。",
-   "partner": "/language/english"
+   "partner": "/language/english",
+   "topic": "听力复习",
+   "tip": "答案出现前暂停，自己说出要点。想不起来时，先缩短每次听的片段，再考虑调速。"
   },
   "/blog/listen-and-read-with-dyslexia": {
    "title": "边听边读",
    "body": "一次只跟读一行。",
    "example": "找不到位置时，遮住其他行，重播一小段。",
-   "partner": "/read-webpages-aloud"
+   "partner": "/read-webpages-aloud",
+   "topic": "听力复习",
+   "tip": "答案出现前暂停，自己说出要点。想不起来时，先缩短每次听的片段，再考虑调速。"
   },
   "/blog/proofread-by-listening": {
    "title": "听读校对",
    "body": "先不看屏幕听一遍。",
    "example": "标出重复的词，回到原稿核对。",
-   "partner": "/word-reader-aloud"
+   "partner": "/word-reader-aloud",
+   "topic": "改写朗读稿",
+   "tip": "只听改写后的录音，试着复述原意。要是漏了条件或单位，回到原文，逐句补回来。"
   },
   "/blog/read-research-papers-aloud": {
    "title": "听论文",
    "body": "分开听摘要和结论。",
    "example": "只在副本中去掉引用编号，数据回原表核对。",
-   "partner": "/pdf-reader-aloud"
+   "partner": "/pdf-reader-aloud",
+   "topic": "听文档",
+   "tip": "如果跳段，把出问题的部分粘贴为纯文本。若顺序已经错乱，按栏分开后再朗读。"
   },
   "/blog/listen-to-powerpoint-notes": {
    "title": "听 PowerPoint 备注",
    "body": "把每页标题与演讲者备注放在一起。",
    "example": "换页处留停顿，不要重复念屏幕全文。",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "听文档",
+   "tip": "如果跳段，把出问题的部分粘贴为纯文本。若顺序已经错乱，按栏分开后再朗读。"
   },
   "/blog/listen-to-google-docs": {
    "title": "听 Google 文档",
    "body": "只选正文粘贴到播放器。",
    "example": "混入批注时，先整理成纯文本。",
-   "partner": "/word-reader-aloud"
+   "partner": "/word-reader-aloud",
+   "topic": "听文档",
+   "tip": "如果跳段，把出问题的部分粘贴为纯文本。若顺序已经错乱，按栏分开后再朗读。"
   },
   "/blog/epub-vs-pdf-for-listening": {
    "title": "EPUB 和 PDF",
    "body": "连续正文可以先试 EPUB。",
    "example": "PDF 版式固定，注意对比双栏的朗读顺序。",
-   "partner": "/epub-reader-aloud"
+   "partner": "/epub-reader-aloud",
+   "topic": "听文档",
+   "tip": "如果跳段，把出问题的部分粘贴为纯文本。若顺序已经错乱，按栏分开后再朗读。"
   },
   "/blog/find-public-domain-ebooks": {
    "title": "寻找公版电子书",
    "body": "在来源网站查看版本和权利说明。",
    "example": "原著和新版译文要分开确认。",
-   "partner": "/epub-reader-aloud"
+   "partner": "/epub-reader-aloud",
+   "topic": "使用条件",
+   "tip": "能下载不代表能转发。发布前，分别确认原始素材和声音的使用许可是否涵盖你的用途。"
   },
   "/blog/audiobook-chapter-order": {
    "title": "章节排序",
    "body": "文件名前的编号位数要一致。",
    "example": "出现 1、10、2 时改用 01、02、10。",
-   "partner": "/text-to-audiobook"
+   "partner": "/text-to-audiobook",
+   "topic": "听文档",
+   "tip": "如果跳段，把出问题的部分粘贴为纯文本。若顺序已经错乱，按栏分开后再朗读。"
   },
   "/blog/mp3-file-size-calculator": {
    "title": "估算 MP3 大小",
    "body": "秒数乘以码率（kbps）再除以 8000。",
    "example": "600 秒、128 kbps 约为 9.6 MB。可变码率会有偏差。",
-   "partner": "/text-to-mp3"
+   "partner": "/text-to-mp3",
+   "topic": "保存与播放",
+   "tip": "在最终使用的设备上把一小段音频听完。如果打不开，请重新导出为支持的格式，光改扩展名没用。"
   },
   "/blog/mp3-vs-wav-for-voiceovers": {
    "title": "MP3 和 WAV",
    "body": "分享用 MP3，剪辑保留 PCM WAV 原件。",
    "example": "把 MP3 转回 WAV 无法恢复丢失的细节。",
-   "partner": "/text-to-mp3"
+   "partner": "/text-to-mp3",
+   "topic": "保存与播放",
+   "tip": "在最终使用的设备上把一小段音频听完。如果打不开，请重新导出为支持的格式，光改扩展名没用。"
   },
   "/blog/add-narration-to-capcut": {
    "title": "CapCut 配音",
    "body": "导入音频，对齐第一个镜头。",
    "example": "结尾落后时，剪短空白，再看最后一幕。",
-   "partner": "/youtube-voice-over"
+   "partner": "/youtube-voice-over",
+   "topic": "保存与播放",
+   "tip": "在最终使用的设备上把一小段音频听完。如果打不开，请重新导出为支持的格式，光改扩展名没用。"
   },
   "/blog/add-voiceover-to-canva": {
    "title": "Canva 旁白",
    "body": "每页使用一段录音。",
    "example": "最后一个字被截掉时，延长页面显示时间。",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "保存与播放",
+   "tip": "在最终使用的设备上把一小段音频听完。如果打不开，请重新导出为支持的格式，光改扩展名没用。"
   },
   "/blog/voiceover-script-length": {
    "title": "旁白稿长度",
    "body": "读一小段并计时。",
    "example": "30 秒读 60 词，一分钟就写少于 120 词，给停顿留时间。",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "脚本与录音",
+   "tip": "超时时先删掉一句重复的解释。保留转场的停顿，重新计时。"
   },
   "/blog/make-an-elearning-voiceover": {
    "title": "网课配音",
    "body": "每个操作单独录一段。",
    "example": "下一步指令前，留出点击按钮的时间。",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "脚本与录音",
+   "tip": "超时时先删掉一句重复的解释。保留转场的停顿，重新计时。"
   },
   "/blog/podcast-intro-script": {
    "title": "播客开场",
    "body": "先问听众关心的问题，再说节目名。",
    "example": "听前十秒还不知道主题，就缩短寒暄。",
-   "partner": "/voices/announcer"
+   "partner": "/voices/announcer",
+   "topic": "脚本与录音",
+   "tip": "超时时先删掉一句重复的解释。保留转场的停顿，重新计时。"
   },
   "/blog/two-voice-language-lessons": {
    "title": "双声语言练习",
    "body": "提问和回答用不同的声音。",
    "example": "回答前空两秒，自己先说一遍。",
-   "partner": "/voice-dialogue"
+   "partner": "/voice-dialogue",
+   "topic": "发音与语言",
+   "tip": "只有一个词读错时，带上前后几个词重听。整句都不自然时，先检查所选声音的语言，再改写文字。"
   },
   "/blog/full-cast-audiobook-planning": {
    "title": "多人有声书",
    "body": "记录每个角色的声音和语速。",
    "example": "两个角色难分辨时，先拿短对话换一个声音试听。",
-   "partner": "/voice-dialogue"
+   "partner": "/voice-dialogue",
+   "topic": "脚本与录音",
+   "tip": "超时时先删掉一句重复的解释。保留转场的停顿，重新计时。"
   },
   "/blog/business-phone-menu-scripts": {
    "title": "电话语音菜单",
    "body": "先说业务，再报按键。",
    "example": "用电话听“查询账单请按一”，选项之间留停顿。",
-   "partner": "/voicemail-greeting-generator"
+   "partner": "/voicemail-greeting-generator",
+   "topic": "脚本与录音",
+   "tip": "超时时先删掉一句重复的解释。保留转场的停顿，重新计时。"
   },
   "/blog/voiceover-usage-rights": {
    "title": "配音使用范围",
    "body": "分别查看文稿和语音的使用条款。",
    "example": "投放广告前确认商用范围，能下载不代表有授权。",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "使用条件",
+   "tip": "能下载不代表能转发。发布前，分别确认原始素材和声音的使用许可是否涵盖你的用途。"
   },
   "/blog/compare-ai-voices-fairly": {
    "title": "公平对比声音",
    "body": "固定文稿、语速和音量。",
    "example": "隐藏声音名称，给数字清晰度和停顿打分。",
-   "partner": "/compare-voices"
+   "partner": "/compare-voices",
+   "topic": "比较朗读方式",
+   "tip": "音量大容易让人误以为发音更清晰。先调到相近的音量，再用同一句话比较启动和中途续读的效果。"
   },
   "/blog/natural-vs-expressive-voices": {
    "title": "自然还是生动",
    "body": "指引和对话分开听。",
    "example": "问句看语调，地址优先选吐字清晰的声音。",
-   "partner": "/voices"
+   "partner": "/voices",
+   "topic": "比较朗读方式",
+   "tip": "音量大容易让人误以为发音更清晰。先调到相近的音量，再用同一句话比较启动和中途续读的效果。"
   },
   "/blog/choose-a-voice-for-bedtime-stories": {
    "title": "睡前故事声音",
    "body": "选择平稳柔和的声音。",
    "example": "调低音量听耳语和感叹句，避开突然变响的声音。",
-   "partner": "/voices/calm"
+   "partner": "/voices/calm",
+   "topic": "比较朗读方式",
+   "tip": "音量大容易让人误以为发音更清晰。先调到相近的音量，再用同一句话比较启动和中途续读的效果。"
   },
   "/blog/screen-reader-vs-text-to-speech": {
    "title": "屏幕阅读器和朗读",
    "body": "浏览标题和按钮用屏幕阅读器。",
    "example": "只朗读正文无法替代操作表单所需的导航。",
-   "partner": "/read-webpages-aloud"
+   "partner": "/read-webpages-aloud",
+   "topic": "比较朗读方式",
+   "tip": "音量大容易让人误以为发音更清晰。先调到相近的音量，再用同一句话比较启动和中途续读的效果。"
   },
   "/blog/text-to-speech-without-an-account": {
    "title": "免注册收听",
    "body": "先用设备语音试一句。",
    "example": "扩展要求登录时，试试网页播放器。",
-   "partner": "/install"
+   "partner": "/install",
+   "topic": "使用条件",
+   "tip": "能下载不代表能转发。发布前，分别确认原始素材和声音的使用许可是否涵盖你的用途。"
   },
   "/blog/free-tts-download-limits": {
    "title": "免费下载限制",
    "body": "分别查看字数、时长和每日额度。",
    "example": "先试一段，当日额度用完就等待重置。",
-   "partner": "/text-to-mp3"
+   "partner": "/text-to-mp3",
+   "topic": "使用条件",
+   "tip": "能下载不代表能转发。发布前，分别确认原始素材和声音的使用许可是否涵盖你的用途。"
   },
   "/voices/american": {
    "title": "美式英语",
@@ -5296,253 +5800,337 @@
    "title": "把文字轉成語音",
    "body": "寫清楚日期，每個清單項目結尾都加上句號。",
    "example": "若 4/5 聽起來像分數，可改寫成四月五日。",
-   "partner": "/blog"
+   "partner": "/blog",
+   "topic": "比較朗讀方式",
+   "tip": "音量較大時，咬字聽起來可能比較清楚。先把音量調得差不多，再用同一句話比較開始朗讀和從中途接著聽的效果。"
   },
   "/blog/how-to-read-pdf-aloud": {
    "title": "朗讀 PDF",
    "body": "先選一行文字。若是掃描影像，先用 OCR 辨識文字。",
    "example": "兩欄交錯時，請一次複製一欄。",
-   "partner": "/blog"
+   "partner": "/blog",
+   "topic": "聆聽文件",
+   "tip": "若朗讀時跳過段落，試著將那一段貼成純文字。順序若已經亂了，請分欄複製，依序播放。"
   },
   "/blog/text-to-speech-for-students": {
    "title": "用朗讀複習",
    "body": "聽一段筆記，蓋住文字後試著口述摘要。",
    "example": "若說不出兩個重點，就放慢速度重聽這一段。",
-   "partner": "/blog"
+   "partner": "/blog",
+   "topic": "聆聽與複習",
+   "tip": "聽到答案前先暫停，試著說出重點。想不起來時，先縮短每次聆聽的段落，再考慮調整語速。"
   },
   "/blog/text-to-speech-on-iphone": {
    "title": "在 iPhone 上聽文章",
    "body": "在輔助使用中開啟朗讀所選範圍。",
    "example": "到 Safari 選一句話試聽。若要儲存 MP3，請貼到網頁播放器。",
-   "partner": "/free-text-to-speech"
+   "partner": "/free-text-to-speech",
+   "topic": "裝置與瀏覽器",
+   "tip": "清單中找不到想用的聲音時，請先到系統設定試聽。若能正常播放，請儲存進度後重新開啟網頁。"
   },
   "/blog/text-to-speech-on-android": {
    "title": "在 Android 上聽文字",
    "body": "在系統的文字轉語音設定選擇語言及語音。",
    "example": "缺少語音時請安裝語言套件。可先儲存 MP3 供離線聆聽。",
-   "partner": "/text-to-mp3"
+   "partner": "/text-to-mp3",
+   "topic": "裝置與瀏覽器",
+   "tip": "清單中找不到想用的聲音時，請先到系統設定試聽。若能正常播放，請儲存進度後重新開啟網頁。"
   },
   "/blog/read-aloud-on-mac": {
    "title": "Mac 朗讀快速鍵",
    "body": "在輔助使用中查看朗讀所選範圍的快速鍵。",
    "example": "選一段按快速鍵。若沒反應，請換個 App 試試。",
-   "partner": "/read-webpages-aloud"
+   "partner": "/read-webpages-aloud",
+   "topic": "裝置與瀏覽器",
+   "tip": "清單中找不到想用的聲音時，請先到系統設定試聽。若能正常播放，請儲存進度後重新開啟網頁。"
   },
   "/blog/edge-read-aloud-vs-extensions": {
    "title": "Edge 朗讀或擴充功能",
    "body": "只需聆聽可先試 Edge 的大聲朗讀。",
    "example": "用同一頁 PDF 比較兩者。需要檔案時另請確認能否匯出。",
-   "partner": "/pdf-reader-aloud"
+   "partner": "/pdf-reader-aloud",
+   "topic": "比較朗讀方式",
+   "tip": "音量較大時，咬字聽起來可能比較清楚。先把音量調得差不多，再用同一句話比較開始朗讀和從中途接著聽的效果。"
   },
   "/blog/chrome-vs-firefox-for-reading": {
    "title": "Chrome 和 Firefox 怎麼選",
    "body": "先到常用瀏覽器的擴充功能商店確認支援情形。",
    "example": "用同一篇文章測試暫停後能否從原處繼續。",
-   "partner": "/text-to-speech-chrome-extensions"
+   "partner": "/text-to-speech-chrome-extensions",
+   "topic": "比較朗讀方式",
+   "tip": "音量較大時，咬字聽起來可能比較清楚。先把音量調得差不多，再用同一句話比較開始朗讀和從中途接著聽的效果。"
   },
   "/blog/local-vs-cloud-voices": {
    "title": "裝置與雲端語音",
    "body": "裝置列出的語音也可能需要連網。輸入私人資料前先確認處理方式。",
    "example": "離線後試播一句普通的話。",
-   "partner": "/free-text-to-speech"
+   "partner": "/free-text-to-speech",
+   "topic": "比較朗讀方式",
+   "tip": "音量較大時，咬字聽起來可能比較清楚。先把音量調得差不多，再用同一句話比較開始朗讀和從中途接著聽的效果。"
   },
   "/blog/install-system-voices": {
    "title": "安裝系統語音",
    "body": "到系統朗讀設定下載需要的語音。",
    "example": "重新開啟瀏覽器。只新增鍵盤不會增加語音。",
-   "partner": "/help/text-to-speech-not-working"
+   "partner": "/help/text-to-speech-not-working",
+   "topic": "裝置與瀏覽器",
+   "tip": "清單中找不到想用的聲音時，請先到系統設定試聽。若能正常播放，請儲存進度後重新開啟網頁。"
   },
   "/blog/listen-to-long-text": {
    "title": "聽長文",
    "body": "依小標題分段。",
    "example": "結尾被截斷時，把最後一句移到下一段開頭。",
-   "partner": "/text-to-audiobook"
+   "partner": "/text-to-audiobook",
+   "topic": "聆聽文件",
+   "tip": "若朗讀時跳過段落，試著將那一段貼成純文字。順序若已經亂了，請分欄複製，依序播放。"
   },
   "/blog/reading-speed-calculator": {
    "title": "估算播放時間",
    "body": "總詞數除以每分鐘朗讀的詞數。",
    "example": "900 詞以每分鐘 150 詞朗讀需 6 分鐘，停頓另計。",
-   "partner": "/text-to-audiobook"
+   "partner": "/text-to-audiobook",
+   "topic": "腳本與錄音",
+   "tip": "超過預定時間時，先刪掉一句重複的說明。保留換場時的停頓，再計時一次。"
   },
   "/blog/text-to-speech-pronunciation": {
    "title": "修正發音",
    "body": "只改朗讀用的副本。",
    "example": "若 USB 被連著念，可改寫成 U S B。",
-   "partner": "/voices"
+   "partner": "/voices",
+   "topic": "發音與語言",
+   "tip": "只有一個詞念錯時，連同前後幾個字一起播放。若整句都不自然，請先確認語音的語言設定，再調整寫法。"
   },
   "/blog/numbers-dates-and-currency": {
    "title": "日期和金額",
    "body": "寫明月份與幣別。",
    "example": "先確認 3/4 和 $5 的意思，再決定是否改寫成三月四日、五美元。",
-   "partner": "/free-text-to-speech"
+   "partner": "/free-text-to-speech",
+   "topic": "整理朗讀稿",
+   "tip": "只聽修改後的版本，試著用自己的話復述。若漏了條件或單位，請對照原文逐句補上。"
   },
   "/blog/bilingual-text-to-speech": {
    "title": "雙語朗讀",
    "body": "依語言分段。",
    "example": "中文後面接英文時，換成英語語音單獨播放下一行。",
-   "partner": "/languages"
+   "partner": "/languages",
+   "topic": "發音與語言",
+   "tip": "只有一個詞念錯時，連同前後幾個字一起播放。若整句都不自然，請先確認語音的語言設定，再調整寫法。"
   },
   "/blog/spanish-accents-for-listening": {
    "title": "西班牙語口音",
    "body": "固定句子與語速。",
    "example": "用西班牙和墨西哥的語音分別聽 Gracias。",
-   "partner": "/language/spanish"
+   "partner": "/language/spanish",
+   "topic": "發音與語言",
+   "tip": "只有一個詞念錯時，連同前後幾個字一起播放。若整句都不自然，請先確認語音的語言設定，再調整寫法。"
   },
   "/blog/english-listening-shadowing": {
    "title": "英語跟讀",
    "body": "慢半拍跟著念。",
    "example": "從 See you soon 開始，跟不上就放慢。",
-   "partner": "/language/english"
+   "partner": "/language/english",
+   "topic": "聆聽與複習",
+   "tip": "聽到答案前先暫停，試著說出重點。想不起來時，先縮短每次聆聽的段落，再考慮調整語速。"
   },
   "/blog/listen-and-read-with-dyslexia": {
    "title": "邊聽邊讀",
    "body": "一次跟讀一行。",
    "example": "若常跳行，可遮住其他行，重聽一小段。",
-   "partner": "/read-webpages-aloud"
+   "partner": "/read-webpages-aloud",
+   "topic": "聆聽與複習",
+   "tip": "聽到答案前先暫停，試著說出重點。想不起來時，先縮短每次聆聽的段落，再考慮調整語速。"
   },
   "/blog/proofread-by-listening": {
    "title": "聽讀校稿",
    "body": "先不看螢幕聽一次。",
    "example": "記下重複的詞，回原稿核對。",
-   "partner": "/word-reader-aloud"
+   "partner": "/word-reader-aloud",
+   "topic": "整理朗讀稿",
+   "tip": "只聽修改後的版本，試著用自己的話復述。若漏了條件或單位，請對照原文逐句補上。"
   },
   "/blog/read-research-papers-aloud": {
    "title": "聽論文",
    "body": "分開聽摘要和結論。",
    "example": "只從副本移除引文編號，數字要對照原表。",
-   "partner": "/pdf-reader-aloud"
+   "partner": "/pdf-reader-aloud",
+   "topic": "聆聽文件",
+   "tip": "若朗讀時跳過段落，試著將那一段貼成純文字。順序若已經亂了，請分欄複製，依序播放。"
   },
   "/blog/listen-to-powerpoint-notes": {
    "title": "聽 PowerPoint 備忘稿",
    "body": "將每頁標題與講者備忘稿配對。",
    "example": "換頁時稍停，避免重複念整頁文字。",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "聆聽文件",
+   "tip": "若朗讀時跳過段落，試著將那一段貼成純文字。順序若已經亂了，請分欄複製，依序播放。"
   },
   "/blog/listen-to-google-docs": {
    "title": "聽 Google 文件",
    "body": "只選取本文貼到播放器。",
    "example": "若混入註解，先整理成純文字。",
-   "partner": "/word-reader-aloud"
+   "partner": "/word-reader-aloud",
+   "topic": "聆聽文件",
+   "tip": "若朗讀時跳過段落，試著將那一段貼成純文字。順序若已經亂了，請分欄複製，依序播放。"
   },
   "/blog/epub-vs-pdf-for-listening": {
    "title": "EPUB 與 PDF",
    "body": "連續的文章可先試 EPUB。",
    "example": "PDF 版面固定，要留意雙欄的朗讀順序。",
-   "partner": "/epub-reader-aloud"
+   "partner": "/epub-reader-aloud",
+   "topic": "聆聽文件",
+   "tip": "若朗讀時跳過段落，試著將那一段貼成純文字。順序若已經亂了，請分欄複製，依序播放。"
   },
   "/blog/find-public-domain-ebooks": {
    "title": "尋找公版電子書",
    "body": "在來源網站閱讀版本及權利說明。",
    "example": "原著和新譯本須分開確認。",
-   "partner": "/epub-reader-aloud"
+   "partner": "/epub-reader-aloud",
+   "topic": "使用條件",
+   "tip": "可以下載不表示可以轉傳。公開前，請分別確認素材和語音的授權範圍是否涵蓋預定用途。"
   },
   "/blog/audiobook-chapter-order": {
    "title": "章節排序",
    "body": "檔名前的編號要同樣長。",
    "example": "若排成 1、10、2，改用 01、02、10。",
-   "partner": "/text-to-audiobook"
+   "partner": "/text-to-audiobook",
+   "topic": "聆聽文件",
+   "tip": "若朗讀時跳過段落，試著將那一段貼成純文字。順序若已經亂了，請分欄複製，依序播放。"
   },
   "/blog/mp3-file-size-calculator": {
    "title": "估算 MP3 大小",
    "body": "秒數乘位元率（kbps）再除以 8000。",
    "example": "600 秒、128 kbps 約為 9.6 MB。可變位元率會有差異。",
-   "partner": "/text-to-mp3"
+   "partner": "/text-to-mp3",
+   "topic": "儲存與播放",
+   "tip": "在實際要用的裝置上聽完一小段音檔。若無法開啟，請重新匯出成支援的格式，單改副檔名沒有用。"
   },
   "/blog/mp3-vs-wav-for-voiceovers": {
    "title": "MP3 與 WAV",
    "body": "分享用 MP3，剪輯保留 PCM WAV 原檔。",
    "example": "將 MP3 轉回 WAV 無法補回失去的細節。",
-   "partner": "/text-to-mp3"
+   "partner": "/text-to-mp3",
+   "topic": "儲存與播放",
+   "tip": "在實際要用的裝置上聽完一小段音檔。若無法開啟，請重新匯出成支援的格式，單改副檔名沒有用。"
   },
   "/blog/add-narration-to-capcut": {
    "title": "CapCut 配音",
    "body": "匯入音訊，對齊第一個鏡頭。",
    "example": "若結尾落後，剪短靜音再看最後一幕。",
-   "partner": "/youtube-voice-over"
+   "partner": "/youtube-voice-over",
+   "topic": "儲存與播放",
+   "tip": "在實際要用的裝置上聽完一小段音檔。若無法開啟，請重新匯出成支援的格式，單改副檔名沒有用。"
   },
   "/blog/add-voiceover-to-canva": {
    "title": "Canva 旁白",
    "body": "每頁使用一段錄音。",
    "example": "若尾音被切掉，延長頁面顯示時間。",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "儲存與播放",
+   "tip": "在實際要用的裝置上聽完一小段音檔。若無法開啟，請重新匯出成支援的格式，單改副檔名沒有用。"
   },
   "/blog/voiceover-script-length": {
    "title": "旁白稿長度",
    "body": "試讀一段並計時。",
    "example": "30 秒讀 60 詞，一分鐘就寫少於 120 詞，預留停頓。",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "腳本與錄音",
+   "tip": "超過預定時間時，先刪掉一句重複的說明。保留換場時的停頓，再計時一次。"
   },
   "/blog/make-an-elearning-voiceover": {
    "title": "線上課程配音",
    "body": "每個操作單獨錄一段。",
    "example": "下一步指示前，留時間讓學員按下按鈕。",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "腳本與錄音",
+   "tip": "超過預定時間時，先刪掉一句重複的說明。保留換場時的停頓，再計時一次。"
   },
   "/blog/podcast-intro-script": {
    "title": "Podcast 開場",
    "body": "先提問，再說節目名稱。",
    "example": "聽完前十秒還不清楚主題，就縮短問候語。",
-   "partner": "/voices/announcer"
+   "partner": "/voices/announcer",
+   "topic": "腳本與錄音",
+   "tip": "超過預定時間時，先刪掉一句重複的說明。保留換場時的停頓，再計時一次。"
   },
   "/blog/two-voice-language-lessons": {
    "title": "雙語音會話練習",
    "body": "提問和回答用不同語音。",
    "example": "回答前留兩秒，自己先試著回答。",
-   "partner": "/voice-dialogue"
+   "partner": "/voice-dialogue",
+   "topic": "發音與語言",
+   "tip": "只有一個詞念錯時，連同前後幾個字一起播放。若整句都不自然，請先確認語音的語言設定，再調整寫法。"
   },
   "/blog/full-cast-audiobook-planning": {
    "title": "多角色有聲書",
    "body": "記錄各角色的語音和語速。",
    "example": "兩人難以分辨時，先用短對話換一個語音試聽。",
-   "partner": "/voice-dialogue"
+   "partner": "/voice-dialogue",
+   "topic": "腳本與錄音",
+   "tip": "超過預定時間時，先刪掉一句重複的說明。保留換場時的停頓，再計時一次。"
   },
   "/blog/business-phone-menu-scripts": {
    "title": "電話語音選單",
    "body": "先說服務，再報按鍵。",
    "example": "用電話試聽「查詢帳單請按一」，選項之間稍停。",
-   "partner": "/voicemail-greeting-generator"
+   "partner": "/voicemail-greeting-generator",
+   "topic": "腳本與錄音",
+   "tip": "超過預定時間時，先刪掉一句重複的說明。保留換場時的停頓，再計時一次。"
   },
   "/blog/voiceover-usage-rights": {
    "title": "配音使用範圍",
    "body": "分別查閱稿件和語音的使用條款。",
    "example": "刊登廣告前確認商用範圍，能下載不等於已獲授權。",
-   "partner": "/voice-over-generator"
+   "partner": "/voice-over-generator",
+   "topic": "使用條件",
+   "tip": "可以下載不表示可以轉傳。公開前，請分別確認素材和語音的授權範圍是否涵蓋預定用途。"
   },
   "/blog/compare-ai-voices-fairly": {
    "title": "公平比較語音",
    "body": "固定稿件、語速和音量。",
    "example": "隱藏語音名稱，為數字清晰度和停頓評分。",
-   "partner": "/compare-voices"
+   "partner": "/compare-voices",
+   "topic": "比較朗讀方式",
+   "tip": "音量較大時，咬字聽起來可能比較清楚。先把音量調得差不多，再用同一句話比較開始朗讀和從中途接著聽的效果。"
   },
   "/blog/natural-vs-expressive-voices": {
    "title": "自然或生動",
    "body": "指示和對話分開聽。",
    "example": "問句比較語調，地址則重視咬字清楚。",
-   "partner": "/voices"
+   "partner": "/voices",
+   "topic": "比較朗讀方式",
+   "tip": "音量較大時，咬字聽起來可能比較清楚。先把音量調得差不多，再用同一句話比較開始朗讀和從中途接著聽的效果。"
   },
   "/blog/choose-a-voice-for-bedtime-stories": {
    "title": "睡前故事語音",
    "body": "選擇平穩柔和的聲音。",
    "example": "用低音量聽耳語和驚嘆句，避開突然變大的聲音。",
-   "partner": "/voices/calm"
+   "partner": "/voices/calm",
+   "topic": "比較朗讀方式",
+   "tip": "音量較大時，咬字聽起來可能比較清楚。先把音量調得差不多，再用同一句話比較開始朗讀和從中途接著聽的效果。"
   },
   "/blog/screen-reader-vs-text-to-speech": {
    "title": "螢幕報讀與朗讀",
    "body": "瀏覽標題與按鈕請用螢幕報讀軟體。",
    "example": "只朗讀本文無法取代操作表單所需的導覽。",
-   "partner": "/read-webpages-aloud"
+   "partner": "/read-webpages-aloud",
+   "topic": "比較朗讀方式",
+   "tip": "音量較大時，咬字聽起來可能比較清楚。先把音量調得差不多，再用同一句話比較開始朗讀和從中途接著聽的效果。"
   },
   "/blog/text-to-speech-without-an-account": {
    "title": "免註冊聆聽",
    "body": "先用裝置語音試一句。",
    "example": "擴充功能要求登入時，可試網頁播放器。",
-   "partner": "/install"
+   "partner": "/install",
+   "topic": "使用條件",
+   "tip": "可以下載不表示可以轉傳。公開前，請分別確認素材和語音的授權範圍是否涵蓋預定用途。"
   },
   "/blog/free-tts-download-limits": {
    "title": "免費下載限制",
    "body": "分別查看字數、長度與每日額度。",
    "example": "先試一段，當日額度用完就等待重設。",
-   "partner": "/text-to-mp3"
+   "partner": "/text-to-mp3",
+   "topic": "使用條件",
+   "tip": "可以下載不表示可以轉傳。公開前，請分別確認素材和語音的授權範圍是否涵蓋預定用途。"
   },
   "/voices/american": {
    "title": "美式英語",

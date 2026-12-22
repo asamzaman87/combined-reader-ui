@@ -17,7 +17,7 @@ const hub=gpt?"/chatgpt-read-aloud-languages":"/languages";
 const prefix=gpt?"/chatgpt-read-aloud/":"/language/";
 type Edition=keyof typeof labels;
 const defaults:Record<Edition,string>={hi:"hindi",ja:"japanese",ko:"korean",th:"thai",vi:"vietnamese","zh-cn":"chinese","zh-tw":"chinese"};
-type Guide={clips?:string[];provider?:string;style?:string;title:string;body:string;example?:string;partner?:string;kind?:string};
+type Guide={clips?:string[];provider?:string;style?:string;title:string;body:string;example?:string;topic?:string;tip?:string;partner?:string;kind?:string};
 function info(locale:Edition,path:string){
   const t=labels[locale];
   const tag=LOCALE_TAGS[locale];
@@ -58,7 +58,9 @@ export default function EditionPage({locale,path}:{locale:Edition;path:string}){
      languageName={name(speech.slug)} filename={speech.slug+"-preview"} textLabel={t.text} labels={t}/></section>;
   const blog=Object.entries(guides).filter(([p])=>p.startsWith("/blog/"));
   const index=blog.findIndex(([p])=>p===path);
-  const related=index>=0?[blog[(index+1)%blog.length],blog[(index+blog.length-1)%blog.length]]:[];
+  const peers=blog.filter(([,g])=>g.topic===guide?.topic);
+  const pos=peers.findIndex(([p])=>p===path);
+  const related=index>=0?[...peers.slice(pos+1),...peers.slice(0,pos)].slice(0,2):[];
   const install=<section><h2>{t.choose}</h2>{stores.filter(store=>!guide?.provider||("slug" in store&&store.slug===guide.provider)).map(store=><div key={store.name}><strong>{store.name}</strong><div className="actions">
     {(["chrome","firefox","edge"] as const).map(browser=>store[browser]?<a key={browser} href={store[browser]}>{browser[0].toUpperCase()+browser.slice(1)}</a>:null)}
   </div></div>)}</section>;
@@ -79,7 +81,7 @@ export default function EditionPage({locale,path}:{locale:Edition;path:string}){
       {path==="/install"&&install}
       {path==="/help"&&<><p>{t.unavailable}</p><p>{t.stale}</p>{preview}</>}
       {path===hub&&<Index label={t.search} lang={tag} items={items}/>}
-      {path==="/blog"&&<Index label={t.search} lang={tag} items={blog.map(([p,g])=>({title:g.title,url:url(p)}))}/>}
+      {path==="/blog"&&<Index label={t.search} lang={tag} items={blog.map(([p,g])=>({title:g.title,url:url(p),topic:g.topic}))}/>}
       {language&&<>
         <h2>{t.example}</h2>{language.samples.map((sample,i)=><p key={i} className="sample" {...speechProps}>{sample.text}</p>)}
         {preview}
@@ -98,7 +100,7 @@ export default function EditionPage({locale,path}:{locale:Edition;path:string}){
           return <div key={file}><p>{label}</p><audio controls preload="none" src={file} aria-label={label}/></div>;
         })}</div></section>:null}
         {guide.provider&&install}
-        {guide.example&&<section className="panel"><h2>{t.tryIt}</h2><p>{guide.example}</p></section>}
+        {guide.example&&<section className="panel"><h2>{t.tryIt}</h2><p>{guide.example}</p>{guide.tip&&<p>{guide.tip}</p>}</section>}
         {workbench?<Workshop t={t} voices={voices} lang={tag} path={path} initialText={sample}/>:((guide.kind==="voice"||index>=0&&!exercise)&&preview)}
         {!workbench&&(exercise||index>=0)&&<section className="panel"><h2>{t.workshop}</h2><label>{t.draft}<textarea rows={5} maxLength={5000} dir="auto" /></label></section>}
         {guide.partner&&<div className="actions"><a href={url(guide.partner)}>{guides[guide.partner]?.title||info(locale,guide.partner).title}</a></div>}
