@@ -1,3 +1,5 @@
+import EditionPage, {editionMeta} from "@/components/intl/edition-page";
+import {hasEdition,isEdition} from "@/lib/i18n/coverage";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import LandingPageLayout from "@/app/(landing-page)/layout";
@@ -51,7 +53,7 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
   if (!isLocale(params.locale) || !resolvePage(path) || isExcludedPath(path)) return {};
   const locale = params.locale;
   const legal = LEGAL_PATHS.includes(path);
-  if (!prepare(locale)) return { robots: { index: false, follow: false } };
+  if (!hasEdition(locale,path)||!prepare(locale)) return { robots: { index: false, follow: false } };
   const resolved = resolvePage(path)!;
   const source = await sourceMetadata(path, resolved.params, searchParams);
   prepare(locale);
@@ -69,8 +71,9 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
     };
   }
 
-  const title = translateText(titleSource);
-  const description = translateText(descriptionSource);
+  const edition = isEdition(locale)?editionMeta(locale,path):null;
+  const title = edition?.title || translateText(titleSource);
+  const description = edition?.description || translateText(descriptionSource);
   const images = source.openGraph?.images || ["/images/ai-readers-logo.png"];
   return {
     title,
@@ -83,7 +86,7 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
       description,
       url: localized,
       locale: OG_LOCALES[locale],
-      alternateLocale: ["en_US", ...availableLocales().filter((item) => item !== locale).map((item) => OG_LOCALES[item as keyof typeof OG_LOCALES])],
+      alternateLocale: ["en_US", ...availableLocales().filter((item) => item !== locale && hasEdition(item,path)).map((item) => OG_LOCALES[item as keyof typeof OG_LOCALES])],
       images,
     },
     twitter: {
@@ -101,11 +104,12 @@ export default async function LocalizedPage({ params, searchParams }: Props) {
   if (!isLocale(params.locale) || isExcludedPath(path)) notFound();
   const resolved = resolvePage(path);
   if (!resolved) notFound();
-  if (!prepare(params.locale)) notFound();
+  if (!hasEdition(params.locale,path)||!prepare(params.locale)) notFound();
   const locale = params.locale;
   const dictionary = dictionaryForPage(locale, path);
   if (!dictionary) notFound();
 
+  if(isEdition(locale)) return <><LocalePayload locale={locale} dictionary={dictionary}/><EditionPage locale={locale} path={path}/></>;
   if (LEGAL_PATHS.includes(path)) {
     const source = await sourceMetadata(path, resolved.params, searchParams);
     const title = typeof source.title === "string" ? source.title : path === "/privacy-policy" ? "Privacy Policy" : "Terms of Use";

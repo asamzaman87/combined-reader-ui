@@ -1,0 +1,37 @@
+.reader-local {--accent:#135cab;--line:#d7e3ee;--panel:#f2f7fc;--ink:#162d44; color:var(--ink);background:white;line-height:1.72;overflow-wrap:anywhere;font-size:1.04rem;font-family:system-ui,sans-serif;min-height:90vh;padding:0 clamp(1rem,4vw,3rem) 3rem}
+.reader-local a{color:var(--accent);text-underline-offset:.22em}
+.reader-local :where(nav,footer,.actions){display:flex;align-items:center;flex-wrap:wrap;gap:.65rem 1.3rem}
+.reader-local nav{max-width:70rem;margin:auto;padding:1rem 0;border-bottom:1px solid var(--line)}
+.reader-local nav a:first-child{font-weight:750;color:var(--ink);text-decoration:none;margin-inline-end:auto}
+.reader-local main,.reader-local footer{max-width:53rem;margin:auto}
+.reader-local h1{font-size:clamp(1.8rem,4vw,3.1rem);line-height:1.3;letter-spacing:-.02em;text-wrap:balance;margin:1.7rem 0 .9rem}
+.reader-local h2{font-size:clamp(1.24rem,3vw,1.6rem);line-height:1.4;margin:2rem 0 .7rem}
+.reader-local .intro{font-size:1.14rem;max-width:66ch}
+.reader-local .panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:clamp(.85rem,3vw,1.6rem);margin:1.3rem 0}
+.reader-local .panel h2:first-child{margin-top:0}
+.reader-local .sample{white-space:pre-line;font-size:1.13rem;border-inline-start:3px solid var(--accent);padding-inline-start:1rem}
+.reader-local .actions a,.reader-local button:not(.MuiButtonBase-root){display:inline-block;font:inherit;font-weight:600;color:white;background:var(--accent);border-radius:10px;padding:.6rem 1rem;cursor:pointer;text-decoration:none;border:none;max-width:100%}
+.reader-local .actions{margin:1.25rem 0}
+.reader-local .directory{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:10px;list-style:none;padding:0}
+.reader-local .directory li a{display:block;padding:.75rem;border:1px solid var(--line);border-radius:9px;height:100%}
+.reader-local input[type=search]{padding:.62rem;border-radius:8px;border:1px solid #8093a6;font:inherit;max-width:100%}
+.reader-local footer{border-top:1px solid var(--line);font-size:.9rem;margin-top:2.4rem;padding-top:1rem}
+.reader-local :focus-visible{outline:3px solid #ad6500;outline-offset:4px}
+.reader-local summary{cursor:pointer;font-weight:600}
+.reader-local .MuiButton-root{white-space:normal;text-transform:none;min-height:44px}
+.reader-local .MuiFormControl-root{max-width:100%;min-width:0}
+.reader-local .MuiSelect-select{white-space:normal}
+.reader-local details{margin:1rem 0}
+.reader-local .samples{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem}
+.reader-local .samples audio{width:100%;display:block}
+.reader-local label>textarea{display:block;width:100%;box-sizing:border-box;margin-top:.8rem;padding:1rem;border:1px solid #8598ac;border-radius:.7rem;font:inherit;resize:vertical}
+.reader-local *{box-sizing:border-box}
+.reader-local .MuiInputLabel-root{max-width:calc(100% - 1.6rem)}
+.reader-local input[type=file]{display:block;margin:.5rem 0 1rem;max-width:100%}
+.reader-local input[type=number],.reader-local select{font:inherit;max-width:8rem;padding:.25rem .5rem}
+.reader-local .printCopy{display:none}
+.reader-local button:disabled{opacity:.55;cursor:auto}
+@media print{
+ body:has(.printCopy) :is(.reader-language-switcher,nav,footer,main>*,article>*,.panel>*){display:none!important}
+ body:has(.printCopy) :is(article,.panel,.printCopy){display:block!important;background:white!important;color:black!important;border:0;padding:0;white-space:pre-wrap}
+}

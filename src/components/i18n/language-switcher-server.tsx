@@ -1,3 +1,4 @@
+import { hasEdition } from "@/lib/i18n/coverage";
 import { headers } from "next/headers";
 import LanguageSwitcher from "./language-switcher";
 import { localeFromPath, stripLocale } from "@/lib/i18n/locales";
@@ -15,5 +16,5 @@ export default function LanguageSwitcherServer() {
   }
   const base = stripLocale(pathname).replace(/\/$/, "") || "/";
   const locale = localeHeader && localeHeader !== "en" ? localeHeader : localeFromPath(pathname);
-  return <LanguageSwitcher currentPath={base} currentLocale={locale} available={availableLocales()} />;
+  return <LanguageSwitcher currentPath={base} currentLocale={locale} available={availableLocales().filter(l=>hasEdition(l,base))} />;
 }

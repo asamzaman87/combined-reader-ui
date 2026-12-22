@@ -1,3 +1,4 @@
+import { hasEdition } from "@/lib/i18n/coverage";
 import type { MetadataRoute } from "next";
 import { availableLocales } from "./translate-server";
 import { LOCALES, LOCALE_TAGS, LEGAL_PATHS, isExcludedPath, localizedPath, isLocale } from "./locales";
@@ -5,7 +6,7 @@ import { LOCALES, LOCALE_TAGS, LEGAL_PATHS, isExcludedPath, localizedPath, isLoc
 const SITE = "https://www.ai-readers.com";
 
 export function localizedSitemap(entries: MetadataRoute.Sitemap): MetadataRoute.Sitemap {
-  const locales = availableLocales().filter(isLocale);
+  const supported = availableLocales().filter(isLocale);
   const seen = new Set<string>();
   const english = entries.filter((entry) => {
     if (seen.has(entry.url)) return false;
@@ -16,6 +17,7 @@ export function localizedSitemap(entries: MetadataRoute.Sitemap): MetadataRoute.
   for (const entry of english) {
     const path = entry.url.startsWith(SITE) ? entry.url.slice(SITE.length) || "/" : "";
     const clean = path.replace(/\/$/, "") || "/";
+    const locales = supported.filter(l=>hasEdition(l,clean));
     const translatable = path.startsWith("/") && !LEGAL_PATHS.includes(clean) && !isExcludedPath(clean);
     if (!translatable || !locales.length) {
       output.push(entry);

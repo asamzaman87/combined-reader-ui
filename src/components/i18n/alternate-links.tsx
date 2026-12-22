@@ -1,3 +1,4 @@
+import { hasEdition } from "@/lib/i18n/coverage";
 import { headers } from "next/headers";
 import { availableLocales } from "@/lib/i18n/translate-server";
 import { languageAlternates } from "@/lib/i18n/translate-core";
@@ -16,7 +17,7 @@ export default function AlternateLinks() {
   }
   const clean = stripLocale(path).replace(/\/$/, "") || "/";
   if (!known.has(clean) || isExcludedPath(clean) || LEGAL_PATHS.includes(clean)) return null;
-  const languages = languageAlternates(clean, SITE, availableLocales());
+  const languages = languageAlternates(clean, SITE, availableLocales().filter(l=>hasEdition(l,clean)));
   return (
     <>
       {Object.entries(languages).map(([language, href]) => (

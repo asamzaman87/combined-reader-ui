@@ -18,6 +18,8 @@ const ERRORS: Record<string, string> = {
 };
 
 export default function LanguageSpeechPreview({
+  initialVoice, onVoice,
+  labels,
   initialText,
   voices,
   direction,
@@ -27,6 +29,9 @@ export default function LanguageSpeechPreview({
   sourceLabel = "Microsoft neural voice",
   textLabel = "Text to read (editable)",
 }: {
+  initialVoice?: string;
+  onVoice?: (voice:string)=>void;
+  labels?: Record<string,string>;
   initialText: string;
   voices: PreviewVoice[];
   direction: "ltr" | "rtl";
@@ -37,7 +42,8 @@ export default function LanguageSpeechPreview({
   textLabel?: string;
 }) {
   const [text, setText] = useState(initialText);
-  const [voice, setVoice] = useState(voices[0]?.id || "");
+  useEffect(()=>{ setText(initialText); },[initialText]);
+  const [voice, setVoice] = useState(initialVoice || voices[0]?.id || "");
   const [rate, setRate] = useState("1");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
@@ -52,7 +58,7 @@ export default function LanguageSpeechPreview({
 
   useEffect(() => {
     const synth = window.speechSynthesis;
-    if (!synth) return;
+    if (!synth) return () => { if (urlRef.current) URL.revokeObjectURL(urlRef.current); };
     const load = () => setDeviceVoices(synth.getVoices());
     load();
     synth.addEventListener("voiceschanged", load);
@@ -67,11 +73,11 @@ export default function LanguageSpeechPreview({
     const value = text.trim();
     setError("");
     if (!value) {
-      setError(ERRORS.empty_text);
+      setError(labels?.empty || ERRORS.empty_text);
       return;
     }
     if (!selected) {
-      setError("No Microsoft voice is listed for this language.");
+      setError(labels?.error || "No Microsoft voice is listed for this language.");
       return;
     }
     setLoading(true);
@@ -84,12 +90,12 @@ export default function LanguageSpeechPreview({
       });
       if (!response.ok) {
         const data = (await response.json().catch(() => ({}))) as { error?: string };
-        setError(ERRORS[data.error || ""] || "Audio could not be generated. Try again, or use the device voice preview.");
+        setError(ERRORS[data.error || ""] || labels?.error || "Audio could not be generated. Try again, or use the device voice preview.");
         return;
       }
       const blob = await response.blob();
       if (!(response.headers.get("content-type") || "").includes("audio/mpeg") || blob.size < 100) {
-        setError("The generated file could not be played.");
+        setError(labels?.error || "The generated file could not be played.");
         return;
       }
       if (urlRef.current) URL.revokeObjectURL(urlRef.current);
@@ -98,7 +104,7 @@ export default function LanguageSpeechPreview({
       setClip({ url, blob, text: value, voice: selected.id, rate });
       window.setTimeout(() => void audio.current?.play().catch(() => undefined), 50);
     } catch {
-      setError("Audio could not be generated. Check your connection and try again, or use the device voice preview.");
+      setError(labels?.error || "Audio could not be generated. Check your connection and try again, or use the device voice preview.");
     } finally {
       setLoading(false);
     }
@@ -122,16 +128,16 @@ export default function LanguageSpeechPreview({
   function playDevice() {
     const synth = window.speechSynthesis;
     if (!synth || !window.SpeechSynthesisUtterance) {
-      setDeviceStatus("This browser does not provide device speech playback.");
+      setDeviceStatus(labels?.unavailable || "This browser does not provide device speech playback.");
       return;
     }
     const value = text.trim();
     if (!value) {
-      setDeviceStatus(ERRORS.empty_text);
+      setDeviceStatus(labels?.empty || ERRORS.empty_text);
       return;
     }
     if (!matchingDevice.length) {
-      setDeviceStatus(`No ${languageName} device voice is available in this browser. Install a ${languageName} voice in your operating system, or use online generation with a Microsoft voice.`);
+      setDeviceStatus(labels?.unavailable || `No ${languageName} device voice is available in this browser. Install a ${languageName} voice in your operating system, or use online generation with a Microsoft voice.`);
       return;
     }
     synth.cancel();
@@ -141,9 +147,9 @@ export default function LanguageSpeechPreview({
     utterance.voice = chosen;
     utterance.lang = chosen.lang;
     utterance.rate = Number(rate) || 1;
-    utterance.onend = () => setDeviceStatus(`Finished the device voice preview with ${chosen.name}.`);
-    utterance.onerror = () => setDeviceStatus("The device voice could not play this passage.");
-    setDeviceStatus(`Playing the device voice preview with ${chosen.name} (${chosen.lang}). This is a device voice, not Microsoft speech and not a ChatGPT recording.`);
+    utterance.onend = () => setDeviceStatus(labels ? "" : `Finished the device voice preview with ${chosen.name}.`);
+    utterance.onerror = () => setDeviceStatus(labels?.unavailable || "The device voice could not play this passage.");
+    setDeviceStatus(labels ? labels.device+" · "+chosen.name : `Playing the device voice preview with ${chosen.name} (${chosen.lang}). This is a device voice, not Microsoft speech and not a ChatGPT recording.`);
     synth.speak(utterance);
   }
 
@@ -158,12 +164,12 @@ export default function LanguageSpeechPreview({
         value={text}
         onChange={(event) => setText(event.target.value)}
         inputProps={{ dir: direction, lang, maxLength: 5000, style: { textAlign: direction === "rtl" ? "right" : "left" } }}
-        helperText={`${text.length.toLocaleString()} / 5,000 characters.`}
+        helperText={labels ? text.length+" / 5,000" : `${text.length.toLocaleString()} / 5,000 characters.`}
       />
       <Stack direction={{ xs: "column", sm: "row" }} spacing={2}>
         <FormControl size="small" sx={{ minWidth: 240 }}>
           <InputLabel id={voiceId}>Voice</InputLabel>
-          <Select labelId={voiceId} label="Voice" value={voice} onChange={(event) => setVoice(String(event.target.value))}>
+          <Select labelId={voiceId} label="Voice" value={voice} onChange={(event) => {setVoice(String(event.target.value));onVoice?.(String(event.target.value));}}>
             {voices.map((item) => (
               <MenuItem key={item.id} value={item.id}>{item.label}</MenuItem>
             ))}
@@ -180,7 +186,7 @@ export default function LanguageSpeechPreview({
         </FormControl>
       </Stack>
       <Typography variant="body2" color="text.secondary">
-        Online generation uses {sourceLabel} and starts only when you select Generate and play. The text in the editor is sent to Microsoft’s speech service for that request. Generated audio can be downloaded as an MP3.
+        {labels?labels.consent:<>Online generation uses {sourceLabel} and starts only when you select Generate and play. The text in the editor is sent to Microsoft’s speech service for that request. Generated audio can be downloaded as an MP3.</>}
       </Typography>
       <Stack direction="row" spacing={1} flexWrap="wrap" useFlexGap>
         <Button variant="contained" onClick={() => void generate()} disabled={loading || !text.trim()}>
@@ -192,17 +198,17 @@ export default function LanguageSpeechPreview({
       </Stack>
       {clip && (
         <Box>
-          <audio ref={audio} controls preload="none" src={clip.url} aria-label={`${sourceLabel} audio for ${languageName}`} style={{ width: "100%" }} />
+          <audio ref={audio} controls preload="none" src={clip.url} aria-label={labels?labels.audio+" · "+languageName:`${sourceLabel} audio for ${languageName}`} style={{ width: "100%" }} />
           <Typography variant="caption" component="p" color="text.secondary">
-            Generated with {voices.find((item) => item.id === clip.voice)?.label || clip.voice} at {clip.rate}× · {sourceLabel} · MP3
-            {stale ? " · The text, voice or speed changed. Generate again to update this audio." : ""}
+            {labels?<>Microsoft · {clip.rate}× · MP3</>:<>Generated with {voices.find((item) => item.id === clip.voice)?.label || clip.voice} at {clip.rate}× · {sourceLabel} · MP3</>}
+            {stale ? labels?.stale || " · The text, voice or speed changed. Generate again to update this audio." : ""}
           </Typography>
         </Box>
       )}
       {error && <Alert severity="warning">{error}</Alert>}
       {deviceStatus && <Typography role="status" variant="body2">{deviceStatus}</Typography>}
       <Typography variant="caption" color="text.secondary">
-        {matchingDevice.length
+        {labels ? matchingDevice.map(v=>v.name).join(", ") : matchingDevice.length
           ? `Device voices available for ${languageName}: ${matchingDevice.map((item) => item.name).join(", ")}.`
           : `Device voices are listed here after the browser reports them. If no ${languageName} device voice is installed, the device preview reports that limitation.`}
       </Typography>
