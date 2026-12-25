@@ -5,7 +5,7 @@ import UninstallForm from "./uninstall-form";
 export const metadata: Metadata = {
   ...pageMetadata("/uninstall",
     "Uninstall feedback — AI Readers",
-    "Tell us why you uninstalled an AI Readers extension, then try our other free AI text-to-speech extensions.",
+    "Tell us why you uninstalled an AI Readers extension, reinstall it if that was accidental, or try Clipchamp Reader and Google Reader.",
   ),
   robots: {
     index: false,

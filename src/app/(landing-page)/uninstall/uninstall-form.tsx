@@ -31,6 +31,16 @@ const EXTENSION_FEEDBACK_LABEL: Record<string, string> = {
   "clipchamp-reader": "Clipchamp-Reader",
 };
 
+/** These two can be used without creating or signing in to an account. */
+const NO_ACCOUNT_SLUGS = ["clipchamp-reader", "google-reader"] as const;
+
+const NO_ACCOUNT_NOTE: Record<(typeof NO_ACCOUNT_SLUGS)[number], string> = {
+  "clipchamp-reader":
+    "No account sign-up or sign-in. Open app.clipchamp.com and start reading.",
+  "google-reader":
+    "No account sign-up or sign-in. Read pages, PDFs, and documents right away.",
+};
+
 function detectBrowserLabel(): string {
   if (typeof navigator === "undefined") return "unknown";
   const ua = navigator.userAgent;
@@ -54,8 +64,21 @@ function UninstallFormInner() {
     currentExtension?.name ||
     "";
 
+  const noAccountExtensions = useMemo(
+    () =>
+      NO_ACCOUNT_SLUGS.map((slug) =>
+        EXTENSIONS.find((ext) => ext.slug === slug)
+      ).filter((ext): ext is ReaderExtension => Boolean(ext && ext.slug !== extSlug)),
+    [extSlug]
+  );
+
   const otherExtensions = useMemo(
-    () => EXTENSIONS.filter((ext) => ext.slug !== extSlug),
+    () =>
+      EXTENSIONS.filter(
+        (ext) =>
+          ext.slug !== extSlug &&
+          !NO_ACCOUNT_SLUGS.includes(ext.slug as (typeof NO_ACCOUNT_SLUGS)[number])
+      ),
     [extSlug]
   );
 
@@ -135,6 +158,55 @@ function UninstallFormInner() {
           )}
         </Stack>
 
+        {currentExtension && (
+          <Card
+            variant="outlined"
+            sx={{
+              mb: 4,
+              borderColor: "primary.main",
+              bgcolor: "action.hover",
+            }}
+          >
+            <CardContent>
+              <Stack
+                direction={{ xs: "column", sm: "row" }}
+                spacing={2}
+                alignItems={{ xs: "stretch", sm: "center" }}
+              >
+                <Stack
+                  direction="row"
+                  spacing={1.5}
+                  alignItems="center"
+                  sx={{ flex: 1 }}
+                >
+                  <Image
+                    src={currentExtension.icon}
+                    alt=""
+                    width={48}
+                    height={48}
+                    style={{ borderRadius: 12 }}
+                  />
+                  <Box>
+                    <Typography variant="h6" fontWeight={800}>
+                      Uninstalled by accident?
+                    </Typography>
+                    <Typography color="text.secondary" sx={{ lineHeight: 1.6 }}>
+                      Reinstall {currentExtension.name} from the same store you
+                      used before. Your browser will add it back.
+                    </Typography>
+                  </Box>
+                </Stack>
+                <Box sx={{ minWidth: { sm: 220 } }}>
+                  <StoreInstallButtons
+                    extension={currentExtension}
+                    size="comfortable"
+                  />
+                </Box>
+              </Stack>
+            </CardContent>
+          </Card>
+        )}
+
         <Card variant="outlined" sx={{ mb: 4 }}>
           <CardContent>
             {submitted ? (
@@ -186,6 +258,39 @@ function UninstallFormInner() {
           </CardContent>
         </Card>
 
+        {noAccountExtensions.length > 0 && (
+          <Box sx={{ mb: 4 }}>
+            <Stack spacing={1.5} sx={{ mb: 2.5 }}>
+              <Typography variant="h5" component="h2" fontWeight={800}>
+                Try a reader that does not need an account
+              </Typography>
+              <Typography color="text.secondary" sx={{ maxWidth: 720, lineHeight: 1.7 }}>
+                {noAccountExtensions.length === 2
+                  ? "Clipchamp Reader and Google Reader do not require an account sign-up or sign-in. Install one and start listening."
+                  : `${noAccountExtensions[0].name} does not require an account sign-up or sign-in. Install it and start listening.`}
+              </Typography>
+            </Stack>
+            <Box
+              sx={{
+                display: "grid",
+                gap: 2,
+                gridTemplateColumns: {
+                  xs: "1fr",
+                  sm: "1fr 1fr",
+                },
+              }}
+            >
+              {noAccountExtensions.map((extension) => (
+                <OtherExtensionCard
+                  key={extension.slug}
+                  extension={extension}
+                  highlight
+                />
+              ))}
+            </Box>
+          </Box>
+        )}
+
         <Stack spacing={1.5} sx={{ mb: 2.5 }}>
           <Typography variant="h5" component="h2" fontWeight={800}>
             We&apos;re sorry to see you go
@@ -215,9 +320,27 @@ function UninstallFormInner() {
   );
 }
 
-function OtherExtensionCard({ extension }: { extension: ReaderExtension }) {
+function OtherExtensionCard({
+  extension,
+  highlight = false,
+}: {
+  extension: ReaderExtension;
+  highlight?: boolean;
+}) {
+  const noAccountNote =
+    extension.slug === "clipchamp-reader" || extension.slug === "google-reader"
+      ? NO_ACCOUNT_NOTE[extension.slug]
+      : "";
+
   return (
-    <Card variant="outlined" sx={{ height: "100%" }}>
+    <Card
+      variant="outlined"
+      sx={{
+        height: "100%",
+        borderColor: highlight ? "primary.main" : undefined,
+        borderWidth: highlight ? 2 : 1,
+      }}
+    >
       <CardContent
         sx={{
           display: "flex",
@@ -238,22 +361,40 @@ function OtherExtensionCard({ extension }: { extension: ReaderExtension }) {
         <Typography variant="h6" fontWeight={800}>
           {extension.name}
         </Typography>
-        <Typography
-          variant="caption"
-          sx={{
-            px: 1,
-            py: 0.35,
-            borderRadius: 999,
-            bgcolor: "success.main",
-            color: "success.contrastText",
-            fontWeight: 800,
-            letterSpacing: 0.4,
-          }}
-        >
-          Free
-        </Typography>
+        <Stack direction="row" spacing={0.75} justifyContent="center" flexWrap="wrap">
+          <Typography
+            variant="caption"
+            sx={{
+              px: 1,
+              py: 0.35,
+              borderRadius: 999,
+              bgcolor: "success.main",
+              color: "success.contrastText",
+              fontWeight: 800,
+              letterSpacing: 0.4,
+            }}
+          >
+            Free
+          </Typography>
+          {highlight && (
+            <Typography
+              variant="caption"
+              sx={{
+                px: 1,
+                py: 0.35,
+                borderRadius: 999,
+                bgcolor: "primary.main",
+                color: "primary.contrastText",
+                fontWeight: 800,
+                letterSpacing: 0.4,
+              }}
+            >
+              No account required
+            </Typography>
+          )}
+        </Stack>
         <Typography variant="body2" color="text.secondary" sx={{ flexGrow: 1 }}>
-          {extension.shortBlurb}
+          {highlight && noAccountNote ? noAccountNote : extension.shortBlurb}
         </Typography>
         <StoreInstallButtons extension={extension} size="comfortable" />
       </CardContent>
