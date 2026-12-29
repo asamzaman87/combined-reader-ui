@@ -439,7 +439,7 @@ const tools: Record<string, ReviewSection[]> = {
             ["Format", "MP3, audio/mpeg"],
             ["Example file", "The sentence “The last ferry leaves the harbour at six forty, and the lights along the pier come on one by one.” generated with Ava is 37,728 bytes, mono, 24 kHz, 48 kbps and about 6.3 seconds long."],
             ["Maximum text", "5,000 characters and 15,000 bytes per request"],
-            ["Request limit", "Up to 8 requests per minute from one client"],
+            ["Request limit", "Up to 3 requests per minute from one client"],
           ],
         },
         {

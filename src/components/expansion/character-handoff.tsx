@@ -6,6 +6,7 @@ import { Button, FormControl, InputLabel, MenuItem, Select, Stack, Typography } 
 import { trackTool } from "@/app/analytics";
 import { VOICE_CATALOG, voiceLabel, type CatalogVoice } from "@/lib/server-voice/voice-catalog";
 import { useVoiceCatalog } from "@/lib/use-voice-catalog";
+import { localeFromPath, localizedPath } from "@/lib/i18n/locales";
 
 const english = (voice: CatalogVoice) => voice.locale.startsWith("en-");
 const ENGLISH = VOICE_CATALOG.filter(english);
@@ -42,7 +43,9 @@ export default function CharacterHandoff({ script }: { script: string }) {
       // The dialogue tool opens with its default lines if storage is unavailable.
     }
     trackTool({ name: "preset_selected", preset: "character-dialogue-handoff" });
-    router.push("/voice-dialogue");
+    const locale = localeFromPath(window.location.pathname);
+    if (locale === "en") router.push("/voice-dialogue");
+    else window.location.assign(localizedPath(locale, "/voice-dialogue"));
   }
 
   return (

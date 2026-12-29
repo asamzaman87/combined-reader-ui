@@ -15,5 +15,18 @@ export default function StopAudioOnNavigation() {
     };
   }, [pathname]);
 
+  useEffect(() => {
+    const onPlay = (event: Event) => {
+      const target = event.target;
+      if (!(target instanceof HTMLAudioElement)) return;
+      stopSampleVoice();
+      document.querySelectorAll("audio").forEach((audio) => {
+        if (audio !== target && !audio.paused) audio.pause();
+      });
+    };
+    document.addEventListener("play", onPlay, true);
+    return () => document.removeEventListener("play", onPlay, true);
+  }, []);
+
   return null;
 }

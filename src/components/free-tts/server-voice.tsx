@@ -241,6 +241,10 @@ export function useServerVoice(onBeforePlay?: () => void) {
 
   const attach = useCallback((element: HTMLAudioElement | null) => {
     audioRef.current = element;
+    // Switching speech engines remounts the player, so restore the generated clip.
+    if (element && urlRef.current && element.getAttribute("src") !== urlRef.current) {
+      element.src = urlRef.current;
+    }
   }, []);
 
   return {

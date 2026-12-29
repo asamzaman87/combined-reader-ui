@@ -55,6 +55,7 @@ export default function LanguageSpeechPreview({
   const [deviceVoices, setDeviceVoices] = useState<SpeechSynthesisVoice[]>([]);
   const audio = useRef<HTMLAudioElement | null>(null);
   const urlRef = useRef("");
+  const device = useRef<SpeechSynthesisUtterance | null>(null);
   const voiceId = useId();
   const rateId = useId();
   const selected = voices.find((item) => item.id === voice) || voices[0];
@@ -67,6 +68,7 @@ export default function LanguageSpeechPreview({
     synth.addEventListener("voiceschanged", load);
     return () => {
       synth.removeEventListener("voiceschanged", load);
+      device.current = null;
       synth.cancel();
       if (urlRef.current) URL.revokeObjectURL(urlRef.current);
     };
@@ -123,6 +125,13 @@ export default function LanguageSpeechPreview({
   const localePrefix = (selected?.locale || lang).split("-")[0].toLowerCase();
   const matchingDevice = deviceVoices.filter((item) => item.lang.toLowerCase().replace("_", "-").startsWith(localePrefix));
 
+  function stopDevice() {
+    const active = device.current;
+    device.current = null;
+    window.speechSynthesis?.cancel();
+    if (active) setDeviceStatus("");
+  }
+
   function playDevice() {
     const synth = window.speechSynthesis;
     if (!synth || !window.SpeechSynthesisUtterance) {
@@ -138,15 +147,28 @@ export default function LanguageSpeechPreview({
       setDeviceStatus(labels?.unavailable || `No ${languageName} device voice is available in this browser. Install a ${languageName} voice in your operating system, or use online generation with a Microsoft voice.`);
       return;
     }
-    synth.cancel();
-    audio.current?.pause();
+    stopDevice();
+    document.querySelectorAll("audio").forEach((item) => item.pause());
     const utterance = new SpeechSynthesisUtterance(value);
     const chosen = matchingDevice.find((item) => item.lang.toLowerCase().replace("_", "-") === selected?.locale.toLowerCase()) || matchingDevice[0];
     utterance.voice = chosen;
     utterance.lang = chosen.lang;
     utterance.rate = Number(rate) || 1;
-    utterance.onend = () => setDeviceStatus(labels ? "" : `Finished the device voice preview with ${chosen.name}.`);
-    utterance.onerror = () => setDeviceStatus(labels?.unavailable || "The device voice could not play this passage.");
+    device.current = utterance;
+    utterance.onend = () => {
+      if (device.current !== utterance) return;
+      device.current = null;
+      setDeviceStatus(labels ? "" : `Finished the device voice preview with ${chosen.name}.`);
+    };
+    utterance.onerror = (event) => {
+      if (device.current !== utterance) return;
+      device.current = null;
+      if (event.error === "interrupted" || event.error === "canceled") {
+        setDeviceStatus("");
+        return;
+      }
+      setDeviceStatus(labels?.unavailable || "The device voice could not play this passage.");
+    };
     setDeviceStatus(labels ? labels.device+" · "+chosen.name : `Playing the device voice preview with ${chosen.name} (${chosen.lang}). This is a device voice, not Microsoft speech and not a ChatGPT recording.`);
     synth.speak(utterance);
   }
@@ -192,11 +214,11 @@ export default function LanguageSpeechPreview({
         </Button>
         <Button variant="outlined" onClick={download} disabled={!clip || Boolean(stale)}>Download MP3</Button>
         <Button variant="outlined" onClick={playDevice}>Play device voice preview</Button>
-        <Button variant="text" onClick={() => { window.speechSynthesis?.cancel(); audio.current?.pause(); }}>Stop</Button>
+        <Button variant="text" onClick={() => { stopDevice(); audio.current?.pause(); }}>Stop</Button>
       </Stack>
       {clip && (
         <Box>
-          <audio ref={audio} controls preload="none" src={clip.url} aria-label={labels?labels.audio+" · "+languageName:`${sourceLabel} audio for ${languageName}`} style={{ width: "100%" }} />
+          <audio ref={audio} controls preload="none" src={clip.url} aria-label={labels?labels.audio+" · "+languageName:`${sourceLabel} audio for ${languageName}`} onPlay={() => stopDevice()} style={{ width: "100%" }} />
           <Typography variant="caption" component="p" color="text.secondary">
             {labels?<>Microsoft · {clip.rate}× · MP3</>:<>Generated with {voices.find((item) => item.id === clip.voice)?.label || clip.voice} at {clip.rate}× · {sourceLabel} · MP3</>}
             {stale ? labels?.stale || " · The text, voice or speed changed. Generate again to update this audio." : ""}

@@ -1,4 +1,5 @@
 import Analytics from "./analytics";
+import StopAudioOnNavigation from "./stop-audio-on-navigation";
 import { ThemeContextProvider } from "@/components/context/theme-context";
 import { Inter } from "next/font/google";
 import { headers } from "next/headers";
@@ -32,6 +33,7 @@ export default async function RootLayout({
       <body suppressHydrationWarning className={inter.className}>
         <AppRouterCacheProvider>
           <ThemeContextProvider>
+          <StopAudioOnNavigation />
           <LanguageSwitcher />
           {children}
           </ThemeContextProvider>

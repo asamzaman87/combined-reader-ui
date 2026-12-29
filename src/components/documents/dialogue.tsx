@@ -176,8 +176,8 @@ export default function Dialogue() {
       setCurrent(-1);
       if (audio.current) {
         audio.current.src = objectUrl;
-        audio.current.playbackRate = rate;
         audio.current.load();
+        audio.current.playbackRate = rate;
         await audio.current.play().catch(() => {
           setError("The dialogue audio was generated. Press Play dialogue again to listen.");
         });
@@ -259,9 +259,12 @@ export default function Dialogue() {
 
   function replayGenerated() {
     if (!audio.current || !downloadUrl) return;
+    setError("");
     audio.current.currentTime = 0;
     audio.current.playbackRate = rate;
-    void audio.current.play();
+    void audio.current.play().catch((failure: Error) => {
+      if (failure?.name !== "AbortError") setError("The dialogue audio was generated. Press Play dialogue again to listen.");
+    });
   }
 
   const browserVoiceSelect = (label: string, value: string, change: (value: string) => void) => (
@@ -368,7 +371,7 @@ export default function Dialogue() {
           disabled={generating}
           onClick={() => {
             if (engine === "browser") playBrowser();
-            else if (downloadCurrent && !playing) replayGenerated();
+            else if (downloadCurrent) replayGenerated();
             else void playServer();
           }}
         >
@@ -399,6 +402,7 @@ export default function Dialogue() {
         ref={audio}
         preload="none"
         style={{ display: "none" }}
+        onLoadedMetadata={(event) => { event.currentTarget.playbackRate = rate; }}
         onPlay={() => {
           setPlaying(true);
           trackTool({ name: "tool_play_success", engine: "server" });

@@ -42,6 +42,7 @@ export function toggleSampleVoice(id: string, src: string) {
   }
 
   stopSampleVoice();
+  document.querySelectorAll("audio").forEach((other) => other.pause());
   const next = new Audio(src);
   audio = next;
   activeId = id;

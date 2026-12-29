@@ -120,7 +120,7 @@ async function synthesizeBatch(texts: string[], voice: CatalogVoice, rate: strin
 function digitsToWords(text: string) {
   const names = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"];
   return text.replace(/\d[\d\s().-]{2,}\d/g, (match) =>
-    match.replace(/\d/g, (digit) => names[Number(digit)]).replace(/[().-]/g, " ").replace(/\s+/g, " ").trim(),
+    match.replace(/\d/g, (digit) => ` ${names[Number(digit)]} `).replace(/[().-]/g, " ").replace(/\s+/g, " ").trim(),
   );
 }
 
@@ -201,7 +201,7 @@ export default function TimedVoiceover({
       trackTool({ name: "audio_source", source: "generation" });
     } catch (failure) {
       if ((failure as Error).name !== "AbortError") {
-        setError((failure as Error).message);
+        setError(failure instanceof TypeError ? "Audio could not be generated. Check your connection and try again." : (failure as Error).message);
         trackTool({ name: "tool_error", reason: "provider_failed" });
       }
     } finally {
