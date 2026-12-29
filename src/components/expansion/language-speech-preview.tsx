@@ -2,6 +2,7 @@
 
 import { useEffect, useId, useRef, useState } from "react";
 import { Alert, Box, Button, FormControl, InputLabel, MenuItem, Select, Stack, TextField, Typography } from "@mui/material";
+import { requestSpeech } from "@/lib/speech-client";
 
 export type PreviewVoice = { id: string; label: string; locale: string };
 
@@ -14,6 +15,8 @@ const ERRORS: Record<string, string> = {
   timeout: "The speech service took too long. Try a shorter passage.",
   unsupported_voice: "That voice is not available. Choose another voice.",
   unsupported_rate: "That speed is not available. Choose another speed.",
+  verification_failed: "Please complete the verification check to generate audio.",
+  verification_required: "Please complete the verification check to generate audio.",
   disabled: "Online speech generation is turned off right now. Use the device voice preview if a matching voice is installed.",
 };
 
@@ -82,12 +85,7 @@ export default function LanguageSpeechPreview({
     }
     setLoading(true);
     try {
-      const response = await fetch("/api/speech", {
-        method: "POST",
-        headers: { "content-type": "application/json" },
-        body: JSON.stringify({ text: value, voice: selected.id, locale: selected.locale, rate }),
-        cache: "no-store",
-      });
+      const response = await requestSpeech({ text: value, voice: selected.id, locale: selected.locale, rate });
       if (!response.ok) {
         const data = (await response.json().catch(() => ({}))) as { error?: string };
         setError(ERRORS[data.error || ""] || labels?.error || "Audio could not be generated. Try again, or use the device voice preview.");

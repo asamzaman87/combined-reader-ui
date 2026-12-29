@@ -1,12 +1,14 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { Button, FormControl, InputLabel, MenuItem, Select, Stack, Typography } from "@mui/material";
 import { trackTool } from "@/app/analytics";
-import { VOICE_CATALOG, voiceLabel } from "@/lib/server-voice/voice-catalog";
+import { VOICE_CATALOG, voiceLabel, type CatalogVoice } from "@/lib/server-voice/voice-catalog";
+import { useVoiceCatalog } from "@/lib/use-voice-catalog";
 
-const ENGLISH = VOICE_CATALOG.filter((voice) => voice.locale.startsWith("en-"));
+const english = (voice: CatalogVoice) => voice.locale.startsWith("en-");
+const ENGLISH = VOICE_CATALOG.filter(english);
 
 export function parseScene(script: string) {
   return script
@@ -24,6 +26,13 @@ export default function CharacterHandoff({ script }: { script: string }) {
   const router = useRouter();
   const [voiceA, setVoiceA] = useState("en-US-EmmaMultilingualNeural");
   const [voiceB, setVoiceB] = useState("en-US-AndrewMultilingualNeural");
+  const catalog = useVoiceCatalog();
+  const voices = useMemo(() => catalog === VOICE_CATALOG ? ENGLISH : catalog.filter(english), [catalog]);
+  useEffect(() => {
+    const available = (id: string) => voices.some((voice) => voice.id === id);
+    setVoiceA((current) => available(current) ? current : VOICE_CATALOG[0].id);
+    setVoiceB((current) => available(current) ? current : (voices[1] || voices[0]).id);
+  }, [voices]);
   const lines = parseScene(script);
 
   function send() {
@@ -46,13 +55,13 @@ export default function CharacterHandoff({ script }: { script: string }) {
         <FormControl size="small" fullWidth>
           <InputLabel id="pip-voice">Voice for Pip (Speaker A)</InputLabel>
           <Select labelId="pip-voice" label="Voice for Pip (Speaker A)" value={voiceA} onChange={(event) => setVoiceA(event.target.value)}>
-            {ENGLISH.map((voice) => <MenuItem key={voice.id} value={voice.id}>{voiceLabel(voice)}</MenuItem>)}
+            {voices.map((voice) => <MenuItem key={voice.id} value={voice.id}>{voiceLabel(voice)}</MenuItem>)}
           </Select>
         </FormControl>
         <FormControl size="small" fullWidth>
           <InputLabel id="ondo-voice">Voice for Ondo (Speaker B)</InputLabel>
           <Select labelId="ondo-voice" label="Voice for Ondo (Speaker B)" value={voiceB} onChange={(event) => setVoiceB(event.target.value)}>
-            {ENGLISH.map((voice) => <MenuItem key={voice.id} value={voice.id}>{voiceLabel(voice)}</MenuItem>)}
+            {voices.map((voice) => <MenuItem key={voice.id} value={voice.id}>{voiceLabel(voice)}</MenuItem>)}
           </Select>
         </FormControl>
       </Stack>

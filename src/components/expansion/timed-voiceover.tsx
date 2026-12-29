@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import {
   Alert,
   Box,
@@ -14,7 +14,9 @@ import {
   Typography,
 } from "@mui/material";
 import { trackTool } from "@/app/analytics";
-import { VOICE_CATALOG, voiceLabel } from "@/lib/server-voice/voice-catalog";
+import { VOICE_CATALOG, voiceLabel, type CatalogVoice } from "@/lib/server-voice/voice-catalog";
+import { requestSpeech, requestSpeechBatch } from "@/lib/speech-client";
+import { useVoiceCatalog } from "@/lib/use-voice-catalog";
 
 type Mode = "voiceover" | "voicemail" | "youtube";
 
@@ -36,7 +38,8 @@ const INITIAL_SCENES: Scene[] = [
   { id: 3, name: "Outro", visual: "Ferry leaving the pier, end card", text: "Check the timetable before you travel, and subscribe for the next harbour story.", slot: 5 },
 ];
 
-const ENGLISH_VOICES = VOICE_CATALOG.filter((voice) => voice.locale.startsWith("en-"));
+const english = (voice: CatalogVoice) => voice.locale.startsWith("en-");
+const ENGLISH_VOICES = VOICE_CATALOG.filter(english);
 
 function words(text: string) {
   return text.trim() ? text.trim().split(/\s+/).length : 0;
@@ -66,28 +69,52 @@ function save(blob: Blob, name: string) {
   window.setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
-async function synthesize(text: string, voice: string, rate: string, signal: AbortSignal) {
-  const response = await fetch("/api/speech", {
-    method: "POST",
-    headers: { "content-type": "application/json" },
-    body: JSON.stringify({ text, voice, locale: VOICE_CATALOG.find((item) => item.id === voice)?.locale, rate }),
-    signal,
-    cache: "no-store",
-  });
+const BATCH_MAX_CHARS = 5000;
+
+const MESSAGES: Record<string, string> = {
+  text_too_long: "The script is longer than 5,000 characters.",
+  rate_limited: "Too many requests. Wait a minute and try again.",
+  quota_exhausted: "The speech service has reached its daily limit.",
+  busy: "The speech service is busy. Try again shortly.",
+  empty_text: "Write the script before generating audio.",
+  verification_failed: "Please complete the verification check to generate audio.",
+  verification_required: "Please complete the verification check to generate audio.",
+};
+
+const BATCH_MESSAGES: Record<string, string> = {
+  ...MESSAGES,
+  text_too_long: "The combined total of all parts is limited to 5,000 characters. Shorten the text and try again.",
+  too_many_parts: "Too many parts. Generate fewer parts at a time.",
+};
+
+function speechBody(text: string, voice: CatalogVoice, rate: string) {
+  return { text, voice: voice.id, locale: voice.locale, rate };
+}
+
+async function readAudio(response: Response, messages: Record<string, string>) {
   if (!response.ok) {
     const data = (await response.json().catch(() => ({}))) as { error?: string };
-    const messages: Record<string, string> = {
-      text_too_long: "The script is longer than 5,000 characters.",
-      rate_limited: "Too many requests. Wait a minute and try again.",
-      quota_exhausted: "The speech service has reached its daily limit.",
-      busy: "The speech service is busy. Try again shortly.",
-      empty_text: "Write the script before generating audio.",
-    };
     throw new Error(messages[data.error || ""] || "Audio could not be generated. Try again.");
   }
   const blob = new Blob([await response.blob()], { type: "audio/mpeg" });
   if (blob.size < 100) throw new Error("The generated file was empty.");
   return blob;
+}
+
+async function synthesize(text: string, voice: CatalogVoice, rate: string, signal: AbortSignal) {
+  return readAudio(await requestSpeech(speechBody(text, voice, rate), signal), MESSAGES);
+}
+
+async function synthesizeBatch(texts: string[], voice: CatalogVoice, rate: string, signal: AbortSignal) {
+  if (texts.reduce((total, text) => total + text.length, 0) > BATCH_MAX_CHARS) {
+    throw new Error(BATCH_MESSAGES.text_too_long);
+  }
+  const responses = await requestSpeechBatch(texts.map((text) => speechBody(text, voice, rate)), signal);
+  const blobs: Blob[] = [];
+  for (const response of responses) {
+    blobs.push(await readAudio(response, BATCH_MESSAGES));
+  }
+  return blobs;
 }
 
 function digitsToWords(text: string) {
@@ -119,6 +146,12 @@ export default function TimedVoiceover({
   const controller = useRef<AbortController | null>(null);
   const urls = useRef<string[]>([]);
   const audio = useRef<HTMLAudioElement | null>(null);
+  const catalog = useVoiceCatalog();
+  const voices = useMemo(() => catalog === VOICE_CATALOG ? ENGLISH_VOICES : catalog.filter(english), [catalog]);
+  const selected = voices.find((item) => item.id === voice) || VOICE_CATALOG[0];
+  useEffect(() => {
+    if (selected.id !== voice) setVoice(selected.id);
+  }, [selected.id, voice]);
 
   useEffect(() => {
     const currentUrls = urls.current;
@@ -147,19 +180,22 @@ export default function TimedVoiceover({
     try {
       if (mode === "youtube") {
         const next: Record<number, Result> = {};
-        const blobs: Blob[] = [];
-        for (const scene of scenes) {
-          if (!scene.text.trim()) continue;
-          const blob = await synthesize(scene.text.trim(), voice, rate, request.signal);
-          blobs.push(blob);
+        const spoken = scenes.filter((scene) => scene.text.trim());
+        if (!spoken.length) throw new Error("Write narration for at least one scene.");
+        const blobs = await synthesizeBatch(spoken.map((scene) => scene.text.trim()), selected, rate, request.signal);
+        for (let index = 0; index < spoken.length; index++) {
+          if (request.signal.aborted) throw new DOMException("Aborted", "AbortError");
+          const scene = spoken[index];
+          const blob = blobs[index];
           next[scene.id] = { url: keep(blob), blob, duration: await durationOf(blob), text: scene.text.trim(), voice };
         }
-        if (!blobs.length) throw new Error("Write narration for at least one scene.");
         const all = new Blob(blobs, { type: "audio/mpeg" });
+        const duration = await durationOf(all);
+        if (request.signal.aborted) throw new DOMException("Aborted", "AbortError");
         setSceneResults(next);
-        setCombined({ url: keep(all), blob: all, duration: await durationOf(all), text: scenes.map((scene) => scene.text.trim()).join(" "), voice });
+        setCombined({ url: keep(all), blob: all, duration, text: scenes.map((scene) => scene.text.trim()).join(" "), voice });
       } else {
-        const blob = await synthesize(text.trim(), voice, rate, request.signal);
+        const blob = await synthesize(text.trim(), selected, rate, request.signal);
         setResult({ url: keep(blob), blob, duration: await durationOf(blob), text: text.trim(), voice });
       }
       trackTool({ name: "audio_source", source: "generation" });
@@ -307,7 +343,7 @@ export default function TimedVoiceover({
               trackTool({ name: "preset_selected", preset: event.target.value });
             }}
           >
-            {ENGLISH_VOICES.map((item) => <MenuItem key={item.id} value={item.id}>{voiceLabel(item)}</MenuItem>)}
+            {voices.map((item) => <MenuItem key={item.id} value={item.id}>{voiceLabel(item)}</MenuItem>)}
           </Select>
         </FormControl>
         <FormControl size="small" sx={{ minWidth: 180 }}>

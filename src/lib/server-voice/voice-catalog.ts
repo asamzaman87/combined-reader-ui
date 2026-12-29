@@ -1,6 +1,5 @@
 /**
- * Display details for voices accepted by /api/speech.
- * IDs and locales come from voice-registry.ts on the server; voice-catalog.test checks that they match.
+ * Display details for voices accepted by the speech service.
  */
 
 export type CatalogVoice = {

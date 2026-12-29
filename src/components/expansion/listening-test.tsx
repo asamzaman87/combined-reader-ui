@@ -18,6 +18,7 @@ import {
 import Link from "next/link";
 import { trackTool } from "@/app/analytics";
 import { VOICE_BY_ID, voiceLabel } from "@/lib/server-voice/voice-catalog";
+import { requestSpeech, requestSpeechBatch } from "@/lib/speech-client";
 
 export type ListeningOption = {
   key: string;
@@ -47,8 +48,30 @@ const ERRORS: Record<string, string> = {
   timeout: "The speech service took too long. Try a shorter passage.",
   unsupported_voice: "That voice is not available. Choose another voice.",
   unsupported_style: "That speaking style is not available for this voice.",
+  verification_failed: "Please complete the verification check to generate audio.",
+  verification_required: "Please complete the verification check to generate audio.",
   disabled: "Online speech generation is turned off right now.",
 };
+
+const BATCH_MAX_CHARS = 5000;
+const BATCH_LOADING = "__batch__";
+
+const BATCH_ERRORS: Record<string, string> = {
+  ...ERRORS,
+  text_too_long: "Each reading counts toward the combined limit of 5,000 characters. Shorten the text or generate one reading at a time.",
+  too_many_parts: "Too many parts. Generate fewer parts at a time.",
+};
+
+function speechBody(option: ListeningOption, text: string) {
+  return {
+    text,
+    voice: option.voice,
+    locale: VOICE_BY_ID.get(option.voice)?.locale,
+    rate: option.rate || "1",
+    ...(option.style ? { style: option.style } : {}),
+    ...(option.pitch ? { pitch: option.pitch } : {}),
+  };
+}
 
 function formatTime(seconds: number) {
   if (!Number.isFinite(seconds)) return "0:00";
@@ -117,6 +140,7 @@ export default function ListeningTest({
   const [text, setText] = useState(initialText);
   const [clips, setClips] = useState<Record<string, Clip>>({});
   const [loading, setLoading] = useState("");
+  const [batchError, setBatchError] = useState("");
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [playing, setPlaying] = useState("");
   const [match, setMatch] = useState(matchLoudnessDefault);
@@ -152,8 +176,40 @@ export default function ListeningTest({
     }
   });
 
+  const accept = useCallback(async (option: ListeningOption, value: string, response: Response, signal: AbortSignal, play: boolean, messages: Record<string, string>) => {
+    if (!response.ok) {
+      const data = (await response.json().catch(() => ({}))) as { error?: string };
+      setErrors((current) => ({ ...current, [option.key]: messages[data.error || ""] || "Audio could not be generated. Try again." }));
+      trackTool({ name: "tool_error", reason: data.error === "quota_exhausted" ? "quota_exhausted" : "provider_failed" });
+      return;
+    }
+    const blob = await response.blob();
+    if (!(response.headers.get("content-type") || "").includes("audio/mpeg") || blob.size < 100) {
+      setErrors((current) => ({ ...current, [option.key]: "The generated file could not be played." }));
+      return;
+    }
+    if (signal.aborted) return;
+    const measured = await measure(blob);
+    if (signal.aborted) return;
+    const url = URL.createObjectURL(new Blob([blob], { type: "audio/mpeg" }));
+    urls.current.push(url);
+    setClips((current) => ({
+      ...current,
+      [option.key]: { url, blob, text: value, duration: measured.duration, rms: measured.rms, size: blob.size },
+    }));
+    trackTool({ name: "audio_source", source: "generation" });
+    trackTool({ name: "preset_selected", preset: option.key });
+    if (play) {
+      window.setTimeout(() => {
+        const audio = players.current[option.key];
+        if (audio) void audio.play().catch(() => undefined);
+      }, 50);
+    }
+  }, []);
+
   const generate = useCallback(async (option: ListeningOption, play: boolean) => {
     const value = text.trim();
+    setBatchError("");
     setErrors((current) => ({ ...current, [option.key]: "" }));
     if (!value) {
       setErrors((current) => ({ ...current, [option.key]: ERRORS.empty_text }));
@@ -164,47 +220,8 @@ export default function ListeningTest({
     requests.current[option.key] = controller;
     setLoading(option.key);
     try {
-      const response = await fetch("/api/speech", {
-        method: "POST",
-        headers: { "content-type": "application/json" },
-        body: JSON.stringify({
-          text: value,
-          voice: option.voice,
-          locale: VOICE_BY_ID.get(option.voice)?.locale,
-          rate: option.rate || "1",
-          ...(option.style ? { style: option.style } : {}),
-          ...(option.pitch ? { pitch: option.pitch } : {}),
-        }),
-        signal: controller.signal,
-        cache: "no-store",
-      });
-      if (!response.ok) {
-        const data = (await response.json().catch(() => ({}))) as { error?: string };
-        setErrors((current) => ({ ...current, [option.key]: ERRORS[data.error || ""] || "Audio could not be generated. Try again." }));
-        trackTool({ name: "tool_error", reason: data.error === "quota_exhausted" ? "quota_exhausted" : "provider_failed" });
-        return;
-      }
-      const blob = await response.blob();
-      if (!(response.headers.get("content-type") || "").includes("audio/mpeg") || blob.size < 100) {
-        setErrors((current) => ({ ...current, [option.key]: "The generated file could not be played." }));
-        return;
-      }
-      if (controller.signal.aborted) return;
-      const measured = await measure(blob);
-      const url = URL.createObjectURL(new Blob([blob], { type: "audio/mpeg" }));
-      urls.current.push(url);
-      setClips((current) => ({
-        ...current,
-        [option.key]: { url, blob, text: value, duration: measured.duration, rms: measured.rms, size: blob.size },
-      }));
-      trackTool({ name: "audio_source", source: "generation" });
-      trackTool({ name: "preset_selected", preset: option.key });
-      if (play) {
-        window.setTimeout(() => {
-          const audio = players.current[option.key];
-          if (audio) void audio.play().catch(() => undefined);
-        }, 50);
-      }
+      const response = await requestSpeech(speechBody(option, value), controller.signal);
+      await accept(option, value, response, controller.signal, play, ERRORS);
     } catch (failure) {
       if ((failure as Error)?.name !== "AbortError") {
         setErrors((current) => ({ ...current, [option.key]: "Audio could not be generated. Check your connection and try again." }));
@@ -215,7 +232,7 @@ export default function ListeningTest({
         setLoading((current) => (current === option.key ? "" : current));
       }
     }
-  }, [text]);
+  }, [accept, text]);
 
   function download(option: ListeningOption) {
     const clip = clips[option.key];
@@ -232,8 +249,44 @@ export default function ListeningTest({
   }
 
   async function generateAll() {
-    for (const option of options) {
-      await generate(option, false);
+    const value = text.trim();
+    const keys = options.map((option) => option.key);
+    setBatchError("");
+    if (!keys.length) return;
+    setErrors((current) => ({ ...current, ...Object.fromEntries(keys.map((key) => [key, ""])) }));
+    if (!value) {
+      setBatchError(BATCH_ERRORS.empty_text);
+      return;
+    }
+    if (value.length * options.length > BATCH_MAX_CHARS) {
+      setBatchError(BATCH_ERRORS.text_too_long);
+      return;
+    }
+    keys.forEach((key) => requests.current[key]?.abort());
+    const controller = new AbortController();
+    keys.forEach((key) => { requests.current[key] = controller; });
+    setLoading(BATCH_LOADING);
+    try {
+      const responses = await requestSpeechBatch(options.map((option) => speechBody(option, value)), controller.signal);
+      if (controller.signal.aborted) return;
+      const failed = responses.find((response) => !response.ok);
+      if (failed) {
+        const data = (await failed.json().catch(() => ({}))) as { error?: string };
+        setBatchError(BATCH_ERRORS[data.error || ""] || "Audio could not be generated. Try again.");
+        trackTool({ name: "tool_error", reason: data.error === "quota_exhausted" ? "quota_exhausted" : "provider_failed" });
+        return;
+      }
+      for (let index = 0; index < options.length; index++) {
+        if (controller.signal.aborted) return;
+        await accept(options[index], value, responses[index], controller.signal, false, BATCH_ERRORS);
+      }
+    } catch (failure) {
+      if ((failure as Error)?.name !== "AbortError" && !controller.signal.aborted) {
+        setBatchError("Audio could not be generated. Check your connection and try again.");
+      }
+    } finally {
+      keys.forEach((key) => { if (requests.current[key] === controller) delete requests.current[key]; });
+      setLoading((current) => (current === BATCH_LOADING ? "" : current));
     }
   }
 
@@ -262,6 +315,7 @@ export default function ListeningTest({
           Pause
         </Button>
       </Stack>
+      {batchError && <Alert severity="warning">{batchError}</Alert>}
       <Box sx={{ display: "grid", gap: 2, gridTemplateColumns: { xs: "1fr", md: options.length > 1 ? "1fr 1fr" : "1fr" } }}>
         {options.map((option) => {
           const clip = clips[option.key];
@@ -272,7 +326,7 @@ export default function ListeningTest({
               {option.note && <Typography variant="body2" color="text.secondary" gutterBottom>{option.note}</Typography>}
               <Stack direction="row" spacing={1} flexWrap="wrap" useFlexGap sx={{ mb: 1 }}>
                 <Button size="small" variant="outlined" onClick={() => void generate(option, true)} disabled={Boolean(loading) || !text.trim()}>
-                  {loading === option.key ? "Generating…" : clip ? "Generate again" : "Generate and play"}
+                  {loading === option.key || loading === BATCH_LOADING ? "Generating…" : clip ? "Generate again" : "Generate and play"}
                 </Button>
                 <Button size="small" variant="outlined" onClick={() => download(option)} disabled={!clip || Boolean(stale)}>
                   Download MP3
