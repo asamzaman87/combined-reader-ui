@@ -36,11 +36,11 @@ export default function RecordedSamples({
     <Stack spacing={2}>
       <Typography variant="caption">Playback speed for these recordings: {rate.toFixed(1)}x</Typography>
       <Slider aria-label="Recording playback speed" min={0.5} max={2} step={0.1} value={rate} onChange={(_, value) => setRate(value as number)} />
-      <Stack direction={{ xs: "column", md: compact ? "column" : "row" }} spacing={2}>
+      <Stack direction={{ xs: "column", md: compact ? "column" : "row" }} spacing={2} useFlexGap flexWrap="wrap">
         {slugs.map((slug) => {
           const preview = EXTENSION_PREVIEWS[slug];
           return (
-            <Box key={slug} sx={{ flex: 1, minWidth: 0, p: compact ? 0 : 2, border: compact ? 0 : 1, borderColor: "divider", borderRadius: 2 }}>
+            <Box key={slug} sx={{ flex: compact ? 1 : { xs: 1, md: "1 1 260px" }, minWidth: 0, p: compact ? 0 : 2, border: compact ? 0 : 1, borderColor: "divider", borderRadius: 2 }}>
               {!compact && <Typography component="h3" variant="h6" gutterBottom>{labels?.[slug] || preview.platformName}</Typography>}
               <Stack spacing={1.5}>
                 {preview.samples.map((sample) => {

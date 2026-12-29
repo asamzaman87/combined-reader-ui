@@ -266,10 +266,10 @@ export default function TimedVoiceover({
         <Stack spacing={2}>
           {scenes.map((scene, index) => (
             <Box key={scene.id} component="section" aria-label={`Scene ${index + 1}`} sx={{ p: 2, border: 1, borderColor: "divider", borderRadius: 2 }}>
-              <Stack direction={{ xs: "column", sm: "row" }} spacing={1}>
-                <TextField label={`Scene ${index + 1} name`} size="small" value={scene.name} onChange={(event) => updateScene(scene.id, { name: event.target.value })} />
-                <TextField label="Scene length in seconds" size="small" type="number" value={scene.slot} inputProps={{ min: 1, max: 600 }} onChange={(event) => updateScene(scene.id, { slot: Math.max(1, Number(event.target.value) || 1) })} />
-                <Button size="small" color="inherit" onClick={() => setScenes((current) => current.filter((item) => item.id !== scene.id))} disabled={scenes.length === 1}>Remove scene</Button>
+              <Stack direction={{ xs: "column", sm: "row" }} spacing={1} flexWrap="wrap" useFlexGap>
+                <TextField label={`Scene ${index + 1} name`} size="small" sx={{ flex: { sm: "1 1 200px" } }} value={scene.name} onChange={(event) => updateScene(scene.id, { name: event.target.value })} />
+                <TextField label="Scene length in seconds" size="small" type="number" value={scene.slot} sx={{ flex: { sm: "1 1 230px" } }} inputProps={{ min: 1, max: 600 }} onChange={(event) => updateScene(scene.id, { slot: Math.max(1, Number(event.target.value) || 1) })} />
+                <Button size="small" color="inherit" sx={{ flexShrink: 0 }} onClick={() => setScenes((current) => current.filter((item) => item.id !== scene.id))} disabled={scenes.length === 1}>Remove scene</Button>
               </Stack>
               <TextField label="Visual instruction (not spoken)" size="small" fullWidth value={scene.visual} onChange={(event) => updateScene(scene.id, { visual: event.target.value })} sx={{ mt: 1 }} />
               <TextField label="Spoken narration" multiline minRows={2} fullWidth value={scene.text} onChange={(event) => updateScene(scene.id, { text: event.target.value })} sx={{ mt: 1 }} />
@@ -346,7 +346,7 @@ export default function TimedVoiceover({
             {voices.map((item) => <MenuItem key={item.id} value={item.id}>{voiceLabel(item)}</MenuItem>)}
           </Select>
         </FormControl>
-        <FormControl size="small" sx={{ minWidth: 180 }}>
+        <FormControl size="small" sx={{ minWidth: 210, flexShrink: 0 }}>
           <InputLabel id={`${mode}-rate`}>Generation speed</InputLabel>
           <Select labelId={`${mode}-rate`} label="Generation speed" value={rate} onChange={(event) => setRate(event.target.value)}>
             <MenuItem value="0.75">0.75x</MenuItem>

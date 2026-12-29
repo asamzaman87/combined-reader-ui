@@ -626,6 +626,9 @@ export const getLandingPageTheme = (mode: PaletteMode): ThemeOptions => {
           root: ({ theme }) => ({
             paddingRight: 6,
             paddingLeft: 6,
+            whiteSpace: "normal",
+            overflowWrap: "anywhere",
+            lineHeight: 1.4,
             color: gray[700],
             fontSize: "0.875rem",
             fontWeight: 500,

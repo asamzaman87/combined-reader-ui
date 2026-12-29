@@ -20,7 +20,9 @@
 .reader-local summary{cursor:pointer;font-weight:600}
 .reader-local .MuiButton-root{white-space:normal;text-transform:none;min-height:44px}
 .reader-local .MuiFormControl-root{max-width:100%;min-width:0}
+@media (min-width:600px){.reader-local .MuiFormControl-root:has(.MuiSelect-select){min-width:9rem}}
 .reader-local .MuiSelect-select{white-space:normal}
+body:has(.reader-local) .MuiMenuItem-root{white-space:normal;overflow-wrap:anywhere}
 .reader-local details{margin:1rem 0}
 .reader-local .samples{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem}
 .reader-local .samples audio{width:100%;display:block}

@@ -330,7 +330,7 @@ export default function Dialogue() {
       {sameVoice && <Alert severity="info">Both speakers use the same voice. Choose a different voice for Speaker B to hear the change.</Alert>}
       {lines.map((line, index) => (
         <Stack key={index} direction={{ xs: "column", sm: "row" }} spacing={1} sx={{ p: 1, borderRadius: 1, bgcolor: current === index ? "action.selected" : "transparent" }}>
-          <FormControl size="small" sx={{ minWidth: 130 }}>
+          <FormControl size="small" sx={{ minWidth: { xs: 0, sm: 210 }, flexShrink: 0 }}>
             <InputLabel id={`speaker-${index}`}>Speaker for line {index + 1}</InputLabel>
             <Select
               labelId={`speaker-${index}`}
@@ -349,7 +349,7 @@ export default function Dialogue() {
             value={line.text}
             onChange={(event) => setLines(lines.map((item, i) => i === index ? { ...item, text: event.target.value.slice(0, 500) } : item))}
           />
-          <Button aria-label={`Remove line ${index + 1}`} onClick={() => setLines(lines.filter((_, i) => i !== index))}>Remove</Button>
+          <Button sx={{ flexShrink: 0 }} aria-label={`Remove line ${index + 1}`} onClick={() => setLines(lines.filter((_, i) => i !== index))}>Remove</Button>
         </Stack>
       ))}
       <Button variant="outlined" sx={{ alignSelf: "flex-start" }} disabled={lines.length >= 12} onClick={() => setLines([...lines, { speaker: lines.length % 2 ? "B" : "A", text: "" }])}>Add line</Button>

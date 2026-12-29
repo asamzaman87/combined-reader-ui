@@ -30,6 +30,8 @@ export function ThemeProvider({
         "body": { overflowWrap: "anywhere" },
         "h1, h2, h3": { textWrap: "balance" },
         "audio": { maxWidth: "100%" },
+        // Tables scroll inside their wrappers, so keep words intact instead of splitting them.
+        "table": { overflowWrap: "break-word" },
         ".MuiGrid-item, .MuiStack-root > :not(.MuiFormControl-root)": { minWidth: 0 },
         ".MuiButton-root": { maxWidth: "100%", overflowWrap: "anywhere" },
         ".MuiTypography-body2": { fontWeight: 500, lineHeight: 1.6 },

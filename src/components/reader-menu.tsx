@@ -77,7 +77,7 @@ export default function ReaderMenu({ groups, brand, extras = [] }: {
               }}>
               <summary>{group.label}</summary>
               <Box component="ul" sx={{
-                position: { xs: "static", lg: "absolute" }, right: 0, zIndex: 30,
+                position: { xs: "static", lg: "absolute" }, insetInlineEnd: 0, zIndex: 30,
                 border: 1, borderColor: "divider", bgcolor: "background.paper",
                 borderRadius: 2, boxShadow: { lg: 4 }, listStyle: "none", p: 1,
                 width: { lg: 295 }, maxHeight: "65dvh", overflowY: "auto",

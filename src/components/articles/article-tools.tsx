@@ -16,10 +16,10 @@ function SpeedCalculator() {
   const seconds = Math.round((minutes - whole) * 60);
   return (
     <Stack spacing={2} component="section" aria-label="Listening time calculator">
-      <Stack direction={{ xs: "column", sm: "row" }} spacing={2}>
-        <TextField label="Word count" type="number" value={words} onChange={(event) => setWords(event.target.value)} inputProps={{ min: 1 }} />
-        <TextField label="Speaking rate (words per minute)" type="number" value={wpm} onChange={(event) => setWpm(event.target.value)} inputProps={{ min: 1 }} />
-        <TextField select label="Playback speed" value={speed} onChange={(event) => setSpeed(event.target.value)} sx={{ minWidth: 160 }}>
+      <Stack direction={{ xs: "column", sm: "row" }} spacing={2} flexWrap="wrap" useFlexGap>
+        <TextField sx={{ flex: { sm: "1 1 140px" } }} label="Word count" type="number" value={words} onChange={(event) => setWords(event.target.value)} inputProps={{ min: 1 }} />
+        <TextField sx={{ flex: { sm: "1 1 240px" } }} label="Speaking rate (words per minute)" type="number" value={wpm} onChange={(event) => setWpm(event.target.value)} inputProps={{ min: 1 }} />
+        <TextField select label="Playback speed" value={speed} onChange={(event) => setSpeed(event.target.value)} sx={{ flex: { sm: "1 1 240px" } }}>
           {["0.75", "1", "1.25", "1.5", "2"].map((value) => <MenuItem key={value} value={value}>{value}×</MenuItem>)}
         </TextField>
       </Stack>
@@ -45,10 +45,10 @@ function FileSizeCalculator() {
   const megabytes = valid ? (rate * duration) / 8000 : 0;
   return (
     <Stack spacing={2} component="section" aria-label="MP3 file size calculator">
-      <Stack direction={{ xs: "column", sm: "row" }} spacing={2}>
-        <TextField label="Minutes" type="number" value={minutes} onChange={(event) => setMinutes(event.target.value)} inputProps={{ min: 0 }} />
-        <TextField label="Seconds" type="number" value={seconds} onChange={(event) => setSeconds(event.target.value)} inputProps={{ min: 0, max: 59 }} />
-        <TextField label="Bitrate (kbps)" type="number" value={bitrate} onChange={(event) => setBitrate(event.target.value)} inputProps={{ min: 1 }} />
+      <Stack direction={{ xs: "column", sm: "row" }} spacing={2} flexWrap="wrap" useFlexGap>
+        <TextField sx={{ flex: { sm: "1 1 150px" } }} label="Minutes" type="number" value={minutes} onChange={(event) => setMinutes(event.target.value)} inputProps={{ min: 0 }} />
+        <TextField sx={{ flex: { sm: "1 1 150px" } }} label="Seconds" type="number" value={seconds} onChange={(event) => setSeconds(event.target.value)} inputProps={{ min: 0, max: 59 }} />
+        <TextField sx={{ flex: { sm: "1 1 150px" } }} label="Bitrate (kbps)" type="number" value={bitrate} onChange={(event) => setBitrate(event.target.value)} inputProps={{ min: 1 }} />
       </Stack>
       <Typography role="status">
         {valid ? `Estimated file size: ${megabytes.toFixed(2)} MB (${Math.round(megabytes * 1000).toLocaleString()} kB).` : "Enter a duration and bitrate greater than zero."}

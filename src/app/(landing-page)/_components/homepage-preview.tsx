@@ -75,7 +75,7 @@ export default function HomepagePreview() {
         ))}
       </Box>
       <Stack direction={{ xs: "column", sm: "row" }} spacing={1} alignItems={{ sm: "center" }}>
-        <Button variant="outlined" disabled={!playing} onClick={() => Object.values(players.current).forEach((audio) => audio?.pause())} sx={{ alignSelf: { xs: "flex-start", sm: "center" } }}>Pause</Button>
+        <Button variant="outlined" disabled={!playing} onClick={() => Object.values(players.current).forEach((audio) => audio?.pause())} sx={{ alignSelf: { xs: "flex-start", sm: "center" }, flexShrink: 0 }}>Pause</Button>
         <Button component={Link} href={`/compare-voices?a=gpt-reader&b=gemini-reader&voices=${first},${second}`}>Compare recorded voices from the extensions</Button>
         <Button component={Link} href="/voices">Hear more voices reading this sentence</Button>
       </Stack>
