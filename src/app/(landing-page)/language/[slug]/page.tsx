@@ -92,6 +92,7 @@ export default function LanguagePage({ params }: { params: { slug: string } }) {
             Choose a {language.languageName} voice and a speed, edit the passage, and generate audio. This is live synthesis: audio is created from the text currently in the editor when you request it. It is separate from recorded clips on extension product pages, which are English samples.
           </Typography>
           <LanguageSpeechPreview
+            key={language.slug}
             initialText={language.samples[0].text}
             voices={previewVoices}
             direction={direction}
@@ -121,6 +122,7 @@ export default function LanguagePage({ params }: { params: { slug: string } }) {
           <Typography sx={{ unicodeBidi: "plaintext" }}><strong>Rewrite:</strong> <span dir={direction} lang={tag}>{language.edgeCase.rewritten}</span></Typography>
           <Typography>{language.edgeCase.explanation}</Typography>
           <LanguageSpeechPreview
+            key={language.slug}
             initialText={language.edgeCase.rewritten}
             voices={previewVoices}
             direction={direction}
@@ -217,6 +219,7 @@ export default function LanguagePage({ params }: { params: { slug: string } }) {
         <LanguagePlayer samples={samples} options={options} direction={direction} lang={tag} slug={language.slug} />
         <Typography component="h3" variant="subtitle1">Choose a voice and playback speed</Typography>
         <LanguageSpeechPreview
+          key={language.slug}
           initialText={language.samples[0].text}
           voices={previewVoices}
           direction={direction}

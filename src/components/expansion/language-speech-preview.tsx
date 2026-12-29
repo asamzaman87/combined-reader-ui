@@ -74,6 +74,9 @@ export default function LanguageSpeechPreview({
     };
   }, []);
 
+  const request = useRef<AbortController | null>(null);
+  useEffect(() => () => request.current?.abort(), []);
+
   async function generate() {
     const value = text.trim();
     setError("");
@@ -85,15 +88,19 @@ export default function LanguageSpeechPreview({
       setError(labels?.error || "No Microsoft voice is listed for this language.");
       return;
     }
+    request.current?.abort();
+    const controller = new AbortController();
+    request.current = controller;
     setLoading(true);
     try {
-      const response = await requestSpeech({ text: value, voice: selected.id, locale: selected.locale, rate });
+      const response = await requestSpeech({ text: value, voice: selected.id, locale: selected.locale, rate }, controller.signal);
       if (!response.ok) {
         const data = (await response.json().catch(() => ({}))) as { error?: string };
         setError(ERRORS[data.error || ""] || labels?.error || "Audio could not be generated. Try again, or use the device voice preview.");
         return;
       }
       const blob = await response.blob();
+      if (controller.signal.aborted) return;
       if (!(response.headers.get("content-type") || "").includes("audio/mpeg") || blob.size < 100) {
         setError(labels?.error || "The generated file could not be played.");
         return;
@@ -104,9 +111,13 @@ export default function LanguageSpeechPreview({
       setClip({ url, blob, text: value, voice: selected.id, rate });
       window.setTimeout(() => void audio.current?.play().catch(() => undefined), 50);
     } catch {
+      if (controller.signal.aborted) return;
       setError(labels?.error || "Audio could not be generated. Check your connection and try again, or use the device voice preview.");
     } finally {
-      setLoading(false);
+      if (request.current === controller) {
+        request.current = null;
+        setLoading(false);
+      }
     }
   }
 

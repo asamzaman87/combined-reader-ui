@@ -6,6 +6,7 @@ import { LOCALES, LOCALE_NAMES, LOCALE_TAGS, localizedPath, isExcludedPath, LEGA
 import routes from "@/data/i18n/routes.json";
 
 const knownPaths = new Set(routes.map((route) => route.path));
+const SITE = "https://www.ai-readers.com";
 
 const LABELS: Record<Locale | "en", string> = {
   en: "Language",
@@ -56,6 +57,31 @@ export default function LanguageSwitcher({ currentPath, currentLocale, available
     window.addEventListener("hashchange", update);
     return () => window.removeEventListener("hashchange", update);
   }, [base]);
+
+  useEffect(() => {
+    const missing = new Set(coverage.filter((group) => group.missing.includes(base)).flatMap((group) => group.locales));
+    const shown = knownPaths.has(base) && !isExcludedPath(base) && !LEGAL_PATHS.includes(base);
+    const wanted: [string, string][] = shown
+      ? [["en", SITE + base], ["x-default", SITE + base], ...available.filter((locale): locale is Locale => isLocale(locale) && !missing.has(locale)).map((locale): [string, string] => [LOCALE_TAGS[locale], SITE + localizedPath(locale, base)])]
+      : [];
+    const existing = Array.from(document.head.querySelectorAll<HTMLLinkElement>('link[rel="alternate"][hreflang]'));
+    const kept = new Set<string>();
+    for (const link of existing) {
+      const language = link.getAttribute("hreflang") || "";
+      const match = wanted.find(([tag]) => tag === language);
+      if (!match || kept.has(language)) { link.remove(); continue; }
+      kept.add(language);
+      link.setAttribute("href", match[1]);
+    }
+    for (const [language, href] of wanted) {
+      if (kept.has(language)) continue;
+      const link = document.createElement("link");
+      link.setAttribute("rel", "alternate");
+      link.setAttribute("hreflang", language);
+      link.setAttribute("href", href);
+      document.head.appendChild(link);
+    }
+  }, [base, available, coverage]);
 
   if (isExcludedPath(base) || !knownPaths.has(base)) return null;
 

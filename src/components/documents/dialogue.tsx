@@ -40,6 +40,7 @@ export default function Dialogue() {
   const [error, setError] = useState("");
   const [downloadUrl, setDownloadUrl] = useState("");
   const [downloadSize, setDownloadSize] = useState(0);
+  const [paused, setPaused] = useState(false);
   const [generatedFor, setGeneratedFor] = useState("");
   const run = useRef(0);
   const audio = useRef<HTMLAudioElement | null>(null);
@@ -125,6 +126,7 @@ export default function Dialogue() {
       audio.current.currentTime = 0;
     }
     setPlaying(false);
+    setPaused(false);
     setGenerating(false);
     setCurrent(-1);
   }
@@ -260,7 +262,8 @@ export default function Dialogue() {
   function replayGenerated() {
     if (!audio.current || !downloadUrl) return;
     setError("");
-    audio.current.currentTime = 0;
+    const element = audio.current;
+    if (!element.paused || element.ended) element.currentTime = 0;
     audio.current.playbackRate = rate;
     void audio.current.play().catch((failure: Error) => {
       if (failure?.name !== "AbortError") setError("The dialogue audio was generated. Press Play dialogue again to listen.");
@@ -380,7 +383,7 @@ export default function Dialogue() {
         {engine === "server" && playing && (
           <Button variant="outlined" onClick={() => audio.current?.pause()}>Pause</Button>
         )}
-        <Button variant="outlined" onClick={stop} disabled={!playing && !generating}>Stop</Button>
+        <Button variant="outlined" onClick={stop} disabled={!playing && !generating && !paused}>Stop</Button>
         {engine === "server" && (
           <Button
             variant="outlined"
@@ -405,10 +408,18 @@ export default function Dialogue() {
         onLoadedMetadata={(event) => { event.currentTarget.playbackRate = rate; }}
         onPlay={() => {
           setPlaying(true);
+          setPaused(false);
           trackTool({ name: "tool_play_success", engine: "server" });
         }}
-        onPause={() => setPlaying(false)}
-        onEnded={() => setPlaying(false)}
+        onPause={(event) => {
+          const element = event.currentTarget;
+          setPlaying(false);
+          setPaused(element.currentTime > 0 && !element.ended);
+        }}
+        onEnded={() => {
+          setPlaying(false);
+          setPaused(false);
+        }}
       />
       <Typography variant="body2">
         Download other passages on the <Link href="/text-to-mp3">text to MP3 page</Link>. To save audio from an extension, see <Link href="/gpt-reader">ChatGPT Reader</Link>. Compare recordings on <Link href="/compare-voices">the voice comparison page</Link>.

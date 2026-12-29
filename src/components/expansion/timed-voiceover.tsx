@@ -22,7 +22,7 @@ type Mode = "voiceover" | "voicemail" | "youtube";
 
 export type Scene = { id: number; name: string; visual: string; text: string; slot: number };
 
-type Result = { url: string; blob: Blob; duration: number; text: string; voice: string };
+type Result = { url: string; blob: Blob; duration: number; text: string; voice: string; rate: string };
 
 const INITIAL: Record<Mode, string> = {
   voiceover:
@@ -70,6 +70,8 @@ function save(blob: Blob, name: string) {
 }
 
 const BATCH_MAX_CHARS = 5000;
+const MAX_SCENES = 30;
+const sceneScript = (scenes: Scene[]) => JSON.stringify(scenes.filter((scene) => scene.text.trim()).map((scene) => [scene.id, scene.text.trim()]));
 
 const MESSAGES: Record<string, string> = {
   text_too_long: "The script is longer than 5,000 characters.",
@@ -187,16 +189,16 @@ export default function TimedVoiceover({
           if (request.signal.aborted) throw new DOMException("Aborted", "AbortError");
           const scene = spoken[index];
           const blob = blobs[index];
-          next[scene.id] = { url: keep(blob), blob, duration: await durationOf(blob), text: scene.text.trim(), voice };
+          next[scene.id] = { url: keep(blob), blob, duration: await durationOf(blob), text: scene.text.trim(), voice, rate };
         }
         const all = new Blob(blobs, { type: "audio/mpeg" });
         const duration = await durationOf(all);
         if (request.signal.aborted) throw new DOMException("Aborted", "AbortError");
         setSceneResults(next);
-        setCombined({ url: keep(all), blob: all, duration, text: scenes.map((scene) => scene.text.trim()).join(" "), voice });
+        setCombined({ url: keep(all), blob: all, duration, text: sceneScript(scenes), voice, rate });
       } else {
         const blob = await synthesize(text.trim(), selected, rate, request.signal);
-        setResult({ url: keep(blob), blob, duration: await durationOf(blob), text: text.trim(), voice });
+        setResult({ url: keep(blob), blob, duration: await durationOf(blob), text: text.trim(), voice, rate });
       }
       trackTool({ name: "audio_source", source: "generation" });
     } catch (failure) {
@@ -238,7 +240,9 @@ export default function TimedVoiceover({
   const count = words(mode === "youtube" ? scenes.map((scene) => scene.text).join(" ") : text);
   const longDraft = "Welcome to Harbor Desk, the simple planning board for small creative teams. Bring your notes, deadlines and shared files into one calm workspace, see what is due this week, and keep every project moving without searching through old messages. Start your free workspace today and plan your next project with Harbor Desk.";
   const estimate = count / (2.5 * Number(rate));
-  const stale = result && (result.text !== text.trim() || result.voice !== voice);
+  const changed = (item: Result | null, script: string) => Boolean(item && (item.text !== script || item.voice !== voice || item.rate !== rate));
+  const stale = changed(result, text.trim());
+  const scenesStale = mode === "youtube" && changed(combined, sceneScript(scenes));
 
   function fit(duration: number, slot: number) {
     if (!duration) return "";
@@ -289,14 +293,16 @@ export default function TimedVoiceover({
                   <Typography variant="caption" component="p" color="text.secondary">
                     Audio lasts {sceneResults[scene.id].duration.toFixed(1)} s. {sceneResults[scene.id].duration > scene.slot ? `It runs ${(sceneResults[scene.id].duration - scene.slot).toFixed(1)} s past this scene.` : `It leaves ${(scene.slot - sceneResults[scene.id].duration).toFixed(1)} s of this scene without narration.`}
                   </Typography>
-                  <Button size="small" onClick={() => download(sceneResults[scene.id], `scene-${index + 1}.mp3`)}>Download scene-{index + 1}.mp3</Button>
+                  {changed(sceneResults[scene.id], scene.text.trim()) && <Typography variant="caption" component="p" color="warning.main">This scene, the voice or the speed changed. Generate again before downloading.</Typography>}
+                  <Button size="small" disabled={changed(sceneResults[scene.id], scene.text.trim())} onClick={() => download(sceneResults[scene.id], `scene-${index + 1}.mp3`)}>Download scene-{index + 1}.mp3</Button>
                 </Box>
               )}
             </Box>
           ))}
-          <Button variant="outlined" sx={{ alignSelf: "flex-start" }} onClick={() => setScenes((current) => [...current, { id: Math.max(...current.map((scene) => scene.id)) + 1, name: `Scene ${current.length + 1}`, visual: "", text: "", slot: 5 }])}>
+          <Button variant="outlined" sx={{ alignSelf: "flex-start" }} disabled={scenes.length >= MAX_SCENES} onClick={() => setScenes((current) => current.length >= MAX_SCENES ? current : [...current, { id: Math.max(...current.map((scene) => scene.id)) + 1, name: `Scene ${current.length + 1}`, visual: "", text: "", slot: 5 }])}>
             Add scene
           </Button>
+          {scenes.length >= MAX_SCENES && <Typography role="status" variant="body2">You can add up to 30 scenes. Remove a scene to add another.</Typography>}
         </Stack>
       ) : (
         <>
@@ -378,8 +384,8 @@ export default function TimedVoiceover({
             Measured duration: {result.duration.toFixed(1)} seconds · {result.blob.size.toLocaleString()} bytes · MP3, audio/mpeg.
           </Typography>
           <Typography>{fit(result.duration, target)}</Typography>
-          {stale && <Alert severity="info" sx={{ mt: 1 }}>The script or voice changed. Generate again before downloading.</Alert>}
-          <Button variant="outlined" sx={{ mt: 1 }} disabled={Boolean(stale)} onClick={() => download(result, mode === "voicemail" ? "voicemail-greeting.mp3" : "voiceover.mp3")}>
+          {stale && <Alert severity="info" sx={{ mt: 1 }}>The script, voice or speed changed. Generate again before downloading.</Alert>}
+          <Button variant="outlined" sx={{ mt: 1 }} disabled={stale} onClick={() => download(result, mode === "voicemail" ? "voicemail-greeting.mp3" : "voiceover.mp3")}>
             Download {mode === "voicemail" ? "voicemail-greeting.mp3" : "voiceover.mp3"}
           </Button>
         </Box>
@@ -422,9 +428,10 @@ export default function TimedVoiceover({
             }}
           />
           <Typography role="status">Combined narration: {combined.duration.toFixed(1)} seconds · {combined.blob.size.toLocaleString()} bytes · MP3.</Typography>
+          {scenesStale && <Alert severity="info" sx={{ mt: 1 }}>The scenes, voice or speed changed. Generate again before downloading.</Alert>}
           <Stack direction="row" spacing={1} flexWrap="wrap" useFlexGap sx={{ mt: 1 }}>
-            <Button variant="outlined" onClick={() => download(combined, "youtube-narration.mp3")}>Download youtube-narration.mp3</Button>
-            <Button variant="outlined" onClick={exportSceneList}>Download scene list (CSV)</Button>
+            <Button variant="outlined" disabled={scenesStale} onClick={() => download(combined, "youtube-narration.mp3")}>Download youtube-narration.mp3</Button>
+            <Button variant="outlined" disabled={scenesStale} onClick={exportSceneList}>Download scene list (CSV)</Button>
           </Stack>
           <Typography variant="body2" color="text.secondary" sx={{ mt: 1 }}>
             Import the MP3 files into the audio track of your video editor and place each scene file at the start time in the scene list.

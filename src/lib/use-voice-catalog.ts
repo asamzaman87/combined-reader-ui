@@ -15,8 +15,22 @@ for (const voice of VOICE_CATALOG) {
   if (!byPrefix.has(key)) byPrefix.set(key, voice.language);
 }
 
+function readableLocale(voice: LiveVoice) {
+  if (voice.localeName && !voice.localeName.includes(voice.locale)) return voice.localeName;
+  try {
+    const region = new Intl.Locale(voice.locale).region;
+    const language = new Intl.DisplayNames("en", { type: "language" }).of(voice.locale.split("-")[0]);
+    if (language && language !== voice.locale) {
+      return region ? `${language} (${new Intl.DisplayNames("en", { type: "region" }).of(region)})` : language;
+    }
+  } catch {
+    /* Keep the value sent by the speech service. */
+  }
+  return voice.localeName || voice.locale;
+}
+
 function toCatalogVoice(voice: LiveVoice): CatalogVoice {
-  const localeName = voice.localeName || voice.locale;
+  const localeName = readableLocale(voice);
   const language = byLocale.get(voice.locale) || byPrefix.get(prefix(voice.locale)) || localeName.split("(")[0].trim() || localeName;
   return {
     id: voice.id,

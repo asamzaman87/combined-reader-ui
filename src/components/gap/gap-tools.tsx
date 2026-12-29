@@ -342,7 +342,8 @@ function ConversionEditor() {
       <Box component="pre" sx={{ m: 0, p: 2, bgcolor: "action.hover", borderRadius: 1, whiteSpace: "pre-wrap", fontFamily: "inherit" }}>{example.before}</Box>
       <TextField label="Text after rewriting" multiline minRows={3} value={text} onChange={(event) => setText(event.target.value)} />
       <Stack direction="row" spacing={1} flexWrap="wrap" useFlexGap>
-        <Button variant="outlined" onClick={() => { speech.stop(); speech.speak(example.before); }}>Play the text before rewriting</Button>
+        <Button variant="outlined" onClick={() => { document.querySelectorAll("audio").forEach((item) => item.pause()); speech.stop(); speech.speak(example.before); }}>Play the text before rewriting</Button>
+        <Button variant="outlined" onClick={speech.stop} disabled={!speech.speaking}>Stop</Button>
         <Button onClick={() => setText(example.after)}>Restore the rewritten example</Button>
       </Stack>
       <SpeechControls speech={speech} text={text} label="Play the rewritten text" filename="rewritten-text.mp3" />
