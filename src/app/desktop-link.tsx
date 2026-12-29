@@ -2,12 +2,13 @@
 
 import { useState } from "react";
 import { Button, Stack, Typography } from "@mui/material";
+import { localeFromPath, localizedPath } from "@/lib/i18n/locales";
 
 export default function DesktopLink({ path }: { path: string }) {
   const [fallback, setFallback] = useState("");
   const [copied, setCopied] = useState(false);
   async function copyLink() {
-    const url = new URL(path, location.origin).href;
+    const url = new URL(localizedPath(localeFromPath(location.pathname), path), location.origin).href;
     try {
       await navigator.clipboard.writeText(url);
       setCopied(true);

@@ -11,9 +11,9 @@ function SpeedCalculator() {
   const rate = Number(wpm);
   const factor = Number(speed);
   const valid = count > 0 && rate > 0 && factor > 0;
-  const minutes = valid ? count / (rate * factor) : 0;
-  const whole = Math.floor(minutes);
-  const seconds = Math.round((minutes - whole) * 60);
+  const totalSeconds = valid ? Math.round((count / (rate * factor)) * 60) : 0;
+  const whole = Math.floor(totalSeconds / 60);
+  const seconds = totalSeconds % 60;
   return (
     <Stack spacing={2} component="section" aria-label="Listening time calculator">
       <Stack direction={{ xs: "column", sm: "row" }} spacing={2} flexWrap="wrap" useFlexGap>
@@ -25,7 +25,7 @@ function SpeedCalculator() {
       </Stack>
       <Typography role="status">
         {valid
-          ? `Estimated listening time: ${whole} minutes and ${seconds === 60 ? 0 : seconds} seconds.`
+          ? `Estimated listening time: ${whole} minutes and ${seconds} seconds.`
           : "Enter a word count and speaking rate greater than zero."}
       </Typography>
       <Typography variant="body2" color="text.secondary">
@@ -41,7 +41,7 @@ function FileSizeCalculator() {
   const [bitrate, setBitrate] = useState("128");
   const duration = Number(minutes) * 60 + Number(seconds);
   const rate = Number(bitrate);
-  const valid = duration > 0 && rate > 0;
+  const valid = Number(minutes) >= 0 && Number(seconds) >= 0 && duration > 0 && rate > 0;
   const megabytes = valid ? (rate * duration) / 8000 : 0;
   return (
     <Stack spacing={2} component="section" aria-label="MP3 file size calculator">

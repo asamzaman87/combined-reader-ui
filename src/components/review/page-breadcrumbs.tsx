@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Box, Container } from "@mui/material";
+import { stripLocale } from "@/lib/i18n/locales";
 
 const SITE = "https://www.ai-readers.com";
 
@@ -46,8 +47,10 @@ const PARENTS: Record<string, { href: string; label: string }> = {
 };
 
 export default function PageBreadcrumbs({ path, label, schemaOnly = false }: { path?: string; label?: string; schemaOnly?: boolean }) {
-  const current = usePathname();
-  const pathname = (path || current || "/").replace(/\/$/, "") || "/";
+  const current = usePathname() || "/";
+  // Server rendering of a rewritten locale route can report the internal path.
+  const visible = current.startsWith("/localized/") ? current.slice("/localized".length) : current;
+  const pathname = (path || stripLocale(visible)).replace(/\/$/, "") || "/";
   const name = label || LABELS[pathname];
   if (!name || pathname === "/") return null;
   const items = [{ href: "/", label: "Home" }];

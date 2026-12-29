@@ -128,7 +128,7 @@ function UninstallFormInner() {
       }
       setSubmitted(true);
     } catch (err) {
-      setError(err instanceof Error ? err.message : "Something went wrong.");
+      setError(err instanceof Error && !(err instanceof TypeError) ? err.message : "Something went wrong while sending your feedback. Please try again.");
     } finally {
       setLoading(false);
     }

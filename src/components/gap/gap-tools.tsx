@@ -203,6 +203,33 @@ const SIGN_IN: Record<string, string> = {
   "clipchamp-reader": "Use the Clipchamp account on app.clipchamp.com.",
 };
 
+function CopyStoreLink({ url }: { url: string }) {
+  const [status, setStatus] = useState("");
+  const [fallback, setFallback] = useState(false);
+  return (
+    <Stack spacing={1} alignItems="flex-start">
+      <Button
+        variant="outlined"
+        size="small"
+        onClick={async () => {
+          try {
+            await navigator.clipboard.writeText(url);
+            setFallback(false);
+            setStatus("Desktop link copied.");
+          } catch {
+            setFallback(true);
+            setStatus("Copy the link below.");
+          }
+        }}
+      >
+        Copy desktop link
+      </Button>
+      {fallback && <TextField label="Desktop link" value={url} InputProps={{ readOnly: true }} fullWidth size="small" onFocus={(event) => event.target.select()} />}
+      {status && <Typography role="status" variant="caption">{status}</Typography>}
+    </Stack>
+  );
+}
+
 function InstallChooser() {
   const [slug, setSlug] = useState("google-reader");
   const [browser, setBrowser] = useState("chrome");
@@ -236,10 +263,13 @@ function InstallChooser() {
           </Select>
         </FormControl>
       </Stack>
-      {device === "mobile" ? (
+      {device === "mobile" && (
         <Alert severity="info">
           These reader extensions install in desktop browsers. On a phone or tablet, listen with the <Link href="/free-text-to-speech">free text to speech player</Link>, or copy the desktop store link and open it on a computer.
         </Alert>
+      )}
+      {device === "mobile" && listing ? (
+        <CopyStoreLink key={listing} url={listing} />
       ) : listing ? (
         <Stack spacing={1}>
           <Typography>{extension.name} listing for {browser === "edge" ? "Microsoft Edge" : browser === "firefox" ? "Firefox" : "Chrome"}:</Typography>

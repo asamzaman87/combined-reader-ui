@@ -18,6 +18,11 @@ export async function POST(request: Request) {
     return NextResponse.json({ message: "Invalid request payload." }, { status: 400 });
   }
 
+  const fields = ["feedback", "email", "browser", "extension", "extensionSlug"] as const;
+  if (!body || typeof body !== "object" || Array.isArray(body) || fields.some((field) => body[field] != null && typeof body[field] !== "string")) {
+    return NextResponse.json({ message: "Invalid request payload." }, { status: 400 });
+  }
+
   const feedback = (body.feedback ?? "").trim();
   const email = (body.email ?? "").trim();
   const browser = (body.browser ?? "unknown").trim() || "unknown";

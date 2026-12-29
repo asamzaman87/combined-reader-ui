@@ -9,6 +9,7 @@ import SampleVoices from "@/app/(landing-page)/_components/sample-voices";
 import StoreInstallButtons from "@/app/(landing-page)/_components/store-install-buttons";
 import { stopSampleVoice } from "@/app/(landing-page)/_components/sample-voice-player";
 import RecordedSamples from "@/components/growth/recorded-samples";
+import { localeFromPath, localizedPath } from "@/lib/i18n/locales";
 
 const allowed = new Set(EXTENSIONS.map((item) => item.slug));
 
@@ -40,6 +41,7 @@ export default function VoiceComparison({
     stopSampleVoice();
     const next = pair.map((item, i) => (i === index ? provider : item));
     setPair(next);
+    setCopied("");
     trackTool({ name: "provider_selected", provider });
     if (shareable) {
       const url = new URL(window.location.href);
@@ -50,7 +52,7 @@ export default function VoiceComparison({
   }
 
   async function copyLink() {
-    const url = new URL("/compare-voices", window.location.origin);
+    const url = new URL(localizedPath(localeFromPath(window.location.pathname), "/compare-voices"), window.location.origin);
     url.searchParams.set("a", pair[0]);
     url.searchParams.set("b", pair[1]);
     try {

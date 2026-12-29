@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { Button, Stack, Typography } from "@mui/material";
+import { localeFromPath, localizedPath } from "@/lib/i18n/locales";
 
 export default function CopyDesktopLink({ path = "/#browse-extensions" }: { path?: string }) {
   const [status, setStatus] = useState("");
@@ -13,7 +14,9 @@ export default function CopyDesktopLink({ path = "/#browse-extensions" }: { path
         variant="outlined"
         size="small"
         onClick={async () => {
-          const url = new URL(path, "https://www.ai-readers.com").href;
+          const locale = localeFromPath(window.location.pathname);
+          const target = locale !== "en" && path.startsWith("/#") ? `/${locale}${path.slice(1)}` : localizedPath(locale, path);
+          const url = new URL(target, "https://www.ai-readers.com").href;
           try {
             await navigator.clipboard.writeText(url);
             setStatus("Desktop link copied.");

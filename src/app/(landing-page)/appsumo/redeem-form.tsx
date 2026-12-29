@@ -48,7 +48,7 @@ export default function AppsumoRedeemForm() {
     try {
       await action();
     } catch (err) {
-      setError(err instanceof Error ? err.message : "Something went wrong");
+      setError(err instanceof Error && !(err instanceof TypeError) ? err.message : "Something went wrong. Please check your connection and try again.");
     } finally {
       setLoading(false);
     }
