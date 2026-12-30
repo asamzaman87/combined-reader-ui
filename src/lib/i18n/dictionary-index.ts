@@ -44,3 +44,26 @@ DICTIONARIES.ar.templates = DICTIONARIES.ar.templates?.map((item) => ({
 for (const [locale, strings] of Object.entries(BROKEN_STRINGS)) {
   Object.assign(DICTIONARIES[locale].strings, strings);
 }
+
+// Hand-written replacements for damaged machine translations in the other languages.
+// Applied last, so they also win over the generated labels and headings above.
+const CORRECTIONS: Record<string, { strings: Record<string, string>; templates: Record<string, string> }> = {
+  "de": require("@/data/i18n/german-corrections.json"),
+  "es": require("@/data/i18n/spanish-corrections.json"),
+  "fr": require("@/data/i18n/french-corrections.json"),
+  "id": require("@/data/i18n/indonesian-corrections.json"),
+  "it": require("@/data/i18n/italian-corrections.json"),
+  "nl": require("@/data/i18n/dutch-corrections.json"),
+  "pt-br": require("@/data/i18n/brazilian-portuguese-corrections.json"),
+  "ru": require("@/data/i18n/russian-corrections.json"),
+  "tr": require("@/data/i18n/turkish-corrections.json"),
+};
+
+for (const [locale, corrections] of Object.entries(CORRECTIONS)) {
+  const dictionary = DICTIONARIES[locale];
+  Object.assign(dictionary.strings, corrections.strings);
+  dictionary.templates = dictionary.templates?.map((item) => ({
+    ...item,
+    target: corrections.templates[item.source] ?? item.target,
+  }));
+}

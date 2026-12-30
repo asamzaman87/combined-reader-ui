@@ -363,6 +363,12 @@ export function translateProps(type: unknown, props: Record<string, unknown> | n
   if (lang && type !== "html" && (!lang.toLowerCase().startsWith("en") || type === "p" || type === "div" || type === "span")) {
     const next = { ...props };
     if (typeof next.href === "string") next.href = localizeHref(next.href);
+    // A sample language on the input should not keep the field's own labels in English.
+    if (typeof props.lang !== "string") {
+      for (const key of ["label", "helperText"]) {
+        if (typeof next[key] === "string") next[key] = translateText(next[key] as string);
+      }
+    }
     return next;
   }
 

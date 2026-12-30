@@ -13,3 +13,6 @@ html[dir="rtl"] .MuiTypography-root, html[dir="rtl"] p, html[dir="rtl"] li { tex
 html[dir="rtl"] body { overflow-x: clip; }
 .reader-language-switcher summary { font-weight: 500; }
 html[dir="rtl"] { overflow-x: clip; }
+/* MUI gives button icons left and right margins, so set them by reading direction. */
+html[dir="rtl"] .MuiButton-startIcon { margin-inline: -4px 8px; }
+html[dir="rtl"] .MuiButton-endIcon { margin-inline: 8px -4px; }
