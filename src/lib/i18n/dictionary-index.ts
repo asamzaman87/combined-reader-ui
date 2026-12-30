@@ -32,6 +32,15 @@ export const DICTIONARIES: Record<string, Dictionary> = {
   "zh-tw": require("@/data/i18n/dictionaries/zh-tw.json"),
 };
 
+// Hand-written Arabic that replaces damaged machine translations in ar.json.
+const ARABIC_CORRECTIONS: { strings: Record<string, string>; templates: Record<string, string> } = require("@/data/i18n/arabic-corrections.json");
+
+Object.assign(DICTIONARIES.ar.strings, ARABIC_CORRECTIONS.strings);
+DICTIONARIES.ar.templates = DICTIONARIES.ar.templates?.map((item) => ({
+  ...item,
+  target: ARABIC_CORRECTIONS.templates[item.source] ?? item.target,
+}));
+
 for (const [locale, strings] of Object.entries(BROKEN_STRINGS)) {
   Object.assign(DICTIONARIES[locale].strings, strings);
 }
