@@ -7,7 +7,7 @@ import { Box, Typography } from "@mui/material";
 
 export default function PrivacyPolicyPage() {
   return (
-    <LegalPageShell title="Privacy Policy" effectiveDate="August 13, 2026">
+    <LegalPageShell title="Privacy Policy" effectiveDate="December 30, 2026">
       <section>
         <Typography component="h2">1. Introduction</Typography>
         <Typography>
@@ -93,6 +93,11 @@ export default function PrivacyPolicyPage() {
           <li>UI / overlay open-closed state for relevant origins</li>
           <li>Announcement or banner IDs you have already seen</li>
           <li>Feature preferences and similar product settings</li>
+          <li>Pinned voices and pronunciation rules you add</li>
+          <li>
+            Reading progress for webpages: the page address, your position and a
+            short text snippet used to find that position again
+          </li>
         </Box>
         <Typography sx={{ mt: 2, mb: 1 }}>
           <strong>4.3 Content you ask an Extension to process</strong>
@@ -103,6 +108,13 @@ export default function PrivacyPolicyPage() {
           relevant third-party AI platform. That content is processed for the
           purpose of providing the feature you requested and is subject to the
           third-party platform&apos;s own terms and privacy practices.
+        </Typography>
+        <Typography sx={{ mt: 2 }}>
+          When you use Microsoft voices in an Extension, the text to be spoken is
+          sent to Microsoft&apos;s speech service to generate the audio. If you
+          listen to a webpage or document, this includes the text of that page
+          or document, or the part you selected. The text is sent when you
+          choose to listen or download.
         </Typography>
         <Typography sx={{ mt: 2 }}>
           On this website, the recommended Microsoft neural voice sends the text you
@@ -150,7 +162,8 @@ export default function PrivacyPolicyPage() {
             services), solely to perform services on our behalf
           </li>
           <li>
-            <strong>Third-party AI platforms</strong> when you intentionally use
+            <strong>Third-party AI platforms and speech services</strong>,
+            including Microsoft&apos;s speech service, when you intentionally use
             an Extension feature that sends content to those platforms to
             generate speech or related output
           </li>

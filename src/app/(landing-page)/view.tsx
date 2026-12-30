@@ -37,15 +37,15 @@ const SITES: Record<string, string> = {
 };
 
 const SIGN_IN: Record<string, string> = {
-  "gpt-reader": "ChatGPT sign-in",
+  "gpt-reader": "ChatGPT account for ChatGPT voices and transcription",
   "google-reader": "Sign-in for paid membership and promo codes",
-  "gemini-reader": "Gemini account on gemini.google.com",
-  "claude-reader": "Claude sign-in",
+  "gemini-reader": "Google account for Gemini voices",
+  "claude-reader": "Claude account for Claude voices",
   "grok-reader": "Sign-in for account features such as upgrading",
-  "qwen-reader": "Qwen account on chat.qwen.ai",
-  "pi-reader": "Pi account on pi.ai",
-  "mistral-reader": "Mistral account on chat.mistral.ai",
-  "clipchamp-reader": "Clipchamp account on app.clipchamp.com",
+  "qwen-reader": "Qwen account for Qwen voices",
+  "pi-reader": "Pi account for Pi voices",
+  "mistral-reader": "Mistral account for Mistral voices",
+  "clipchamp-reader": "No account needed to listen",
 };
 
 const FAQS = [
@@ -57,7 +57,7 @@ const FAQS = [
   },
   {
     question: "Do I need an account?",
-    answer: "The free text to speech tool on this site does not need an account. ChatGPT Reader asks you to log in to ChatGPT, and Claude Reader asks you to log in to Claude. Gemini Reader uses the Gemini account signed in on gemini.google.com, and Clipchamp Reader uses the Clipchamp account on app.clipchamp.com. Google Reader and Grok Reader use sign-in for account features such as upgrading. The comparison table above lists the sign-in details for each extension.",
+    answer: "The free text to speech tool on this site does not need an account. Clipchamp Reader and Google Reader do not need one to listen. In the other extensions, the voices of an AI service need an account with that service, such as a ChatGPT account for ChatGPT voices or a Claude account for Claude voices. Upgrading to a paid plan also needs a sign-in. The comparison table above lists the sign-in details for each extension.",
     href: "/free-text-to-speech",
     label: "Free text to speech without an account",
   },

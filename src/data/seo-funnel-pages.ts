@@ -51,7 +51,7 @@ const TASK_FAQS: Record<string, { question: string; answer: string }[]> = {
   ],
   "claude-text-to-speech": [
     { question: "How do I omit code from a Claude answer?", answer: "Select only the prose around the code block and send that selection to Claude Reader, or paste the answer and delete the code before playing." },
-    { question: "Does Claude Reader need a login?", answer: "Yes. Claude Reader asks you to log in to Claude to use it." },
+    { question: "Does Claude Reader need a login?", answer: "Yes, for the Claude voices. Log in to Claude before you use them." },
   ],
   "gemini-text-to-speech": [
     { question: "How do accent and language differ in Gemini Reader?", answer: "English (United States), English (United Kingdom) and English (Australia) are accent choices for English. Choosing another language offers voices for that language and does not translate the text." },

@@ -93,15 +93,15 @@ function ArticleReader() {
 }
 
 const DETAILS: Record<string, { site: string; account: string; voices: string; formats: string; documents: string; transcription: boolean }> = {
-  "gpt-reader": { site: "chatgpt.com", account: "ChatGPT sign-in", voices: "Orbit, Breeze, Cove, Ember, Fathom, Rivage, Miko, Neer, Rindo, Hanul, Faro, Arrullo, Rio", formats: "MP3, AAC or Opus", documents: "PDF, DOCX, TXT and EPUB", transcription: true },
+  "gpt-reader": { site: "chatgpt.com", account: "ChatGPT account for ChatGPT voices and transcription", voices: "Orbit, Breeze, Cove, Ember, Fathom, Rivage, Miko, Neer, Rindo, Hanul, Faro, Arrullo, Rio", formats: "MP3, AAC or Opus", documents: "PDF, DOCX, TXT and EPUB", transcription: true },
   "google-reader": { site: "Web pages and uploaded documents", account: "Sign-in for paid membership and promo codes", voices: "Google AI voices, including Achernar, Puck and Kore in the samples", formats: "Audio download from the extension", documents: "PDFs, articles and documents", transcription: false },
-  "gemini-reader": { site: "gemini.google.com", account: "Gemini account on gemini.google.com", voices: "English (US), English (UK) and English (Australia) in the samples", formats: "AAC", documents: "Document uploads", transcription: false },
-  "claude-reader": { site: "claude.ai", account: "Claude sign-in", voices: "Buttery, Airy, Mellow, Glassy and Rounded", formats: "Audio download from the extension", documents: "PDF, DOCX, TXT and EPUB", transcription: false },
+  "gemini-reader": { site: "gemini.google.com", account: "Google account for Gemini voices", voices: "English (US), English (UK) and English (Australia) in the samples", formats: "AAC", documents: "Document uploads", transcription: false },
+  "claude-reader": { site: "claude.ai", account: "Claude account for Claude voices", voices: "Buttery, Airy, Mellow, Glassy and Rounded", formats: "Audio download from the extension", documents: "PDF, DOCX, TXT and EPUB", transcription: false },
   "grok-reader": { site: "grok.com", account: "Sign-in for account features such as upgrading", voices: "Leo, Rex and Sal in the samples", formats: "MP3 shown in the store screenshot", documents: "Document uploads", transcription: false },
-  "qwen-reader": { site: "chat.qwen.ai", account: "Qwen account on chat.qwen.ai", voices: "Cherry, Dylan, Peter, Moon and Eric", formats: "Audio download from the extension", documents: "Document uploads", transcription: false },
-  "pi-reader": { site: "pi.ai and hey.pi.ai", account: "Pi account on pi.ai", voices: "Pi 1 through Pi 8", formats: "MP3 shown in the store screenshot", documents: "Document uploads", transcription: false },
-  "mistral-reader": { site: "chat.mistral.ai", account: "Mistral account on chat.mistral.ai", voices: "One fixed voice, Mistral", formats: "Audio download from the extension", documents: "Document uploads", transcription: false },
-  "clipchamp-reader": { site: "app.clipchamp.com", account: "Clipchamp account on app.clipchamp.com", voices: "Microsoft neural voices, including Ava, Andrew and Emma in the samples", formats: "MP3", documents: "Document uploads", transcription: false },
+  "qwen-reader": { site: "chat.qwen.ai", account: "Qwen account for Qwen voices", voices: "Cherry, Dylan, Peter, Moon and Eric", formats: "Audio download from the extension", documents: "Document uploads", transcription: false },
+  "pi-reader": { site: "pi.ai and hey.pi.ai", account: "Pi account for Pi voices", voices: "Pi 1 through Pi 8", formats: "MP3 shown in the store screenshot", documents: "Document uploads", transcription: false },
+  "mistral-reader": { site: "chat.mistral.ai", account: "Mistral account for Mistral voices", voices: "One fixed voice, Mistral", formats: "Audio download from the extension", documents: "Document uploads", transcription: false },
+  "clipchamp-reader": { site: "app.clipchamp.com", account: "No account needed to listen", voices: "Microsoft neural voices, including Ava, Andrew and Emma in the samples", formats: "MP3", documents: "Document uploads", transcription: false },
 };
 
 function ExtensionMatrix() {
@@ -195,12 +195,12 @@ const SIGN_IN: Record<string, string> = {
   "gpt-reader": "Open chatgpt.com and sign in to ChatGPT if the extension asks you to log in.",
   "google-reader": "Signing in is required before upgrading to a paid membership or redeeming a promo code.",
   "gemini-reader": "Use the Gemini account signed in on gemini.google.com.",
-  "claude-reader": "Claude Reader asks you to log in to Claude.",
+  "claude-reader": "Log in to Claude to use the Claude voices.",
   "grok-reader": "The panel has a Sign In button for account features such as upgrading.",
   "qwen-reader": "Use the Qwen account on chat.qwen.ai.",
   "pi-reader": "Use the Pi account on pi.ai.",
   "mistral-reader": "Use the Mistral account on chat.mistral.ai.",
-  "clipchamp-reader": "Use the Clipchamp account on app.clipchamp.com.",
+  "clipchamp-reader": "You do not need an account to listen.",
 };
 
 function CopyStoreLink({ url }: { url: string }) {

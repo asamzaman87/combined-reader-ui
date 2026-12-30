@@ -165,7 +165,7 @@ const guides: Record<string, ReviewSection[]> = {
         {
           type: "list",
           items: [
-            "If playback stops, check that you are still logged in to Claude. Claude Reader asks you to log in to Claude to use it.",
+            "If playback stops, check that you are still logged in to Claude. The Claude voices need a Claude login.",
             "Refresh claude.ai and reopen Claude Reader.",
             "Paste the paragraph where playback stopped, starting from the beginning of that paragraph, and play it again.",
             "If Claude reports a usage limit, wait and retry, or paste the text into the [free text to speech tool](/free-text-to-speech).",
@@ -398,7 +398,7 @@ const guides: Record<string, ReviewSection[]> = {
       title: "Questions about Clipchamp narration",
       blocks: [
         { type: "p", text: "**Which export works?** Clipchamp Reader downloads narration as MP3." },
-        { type: "p", text: "**Which account do I use?** Open app.clipchamp.com with the account you use for Clipchamp, then open the extension." },
+        { type: "p", text: "**Do I need an account?** You do not need to sign in to listen. Open app.clipchamp.com, then open the extension." },
         { type: "p", text: "**Can I hear the voices first?** Play Ava, Andrew and Emma on the [Clipchamp Reader page](/clipchamp-reader)." },
       ],
     },
@@ -629,7 +629,7 @@ const tools: Record<string, ReviewSection[]> = {
             "Longer answers: split a long answer at its headings and listen to one section at a time. " + FREE_LIMIT,
           ],
         },
-        { type: "p", text: "Claude Reader asks you to log in to Claude. ChatGPT Reader asks you to log in to ChatGPT if you are signed out." },
+        { type: "p", text: "The Claude voices need a Claude login. ChatGPT Reader asks you to log in to ChatGPT if you are signed out." },
       ],
     },
   ],
@@ -781,16 +781,16 @@ Object.assign(AI_REVIEW, {
     selectionAlt: "Context menu on selected text with Read Aloud Using Claude Reader and Send selected text to Claude Reader",
     stores: "Chrome, Firefox and Microsoft Edge",
     site: "claude.ai",
-    signIn: "Claude Reader asks you to log in to Claude: “log in to Claude to use Claude Reader.” Voice previews also ask for a Claude login.",
+    signIn: "The Claude voices need a Claude login, and so do their previews.",
     firstUse: [
       "Install Claude Reader and open claude.ai.",
       "Log in to Claude.",
       "Select a paragraph of a Claude answer that does not include code, and choose Send selected text to Claude Reader.",
       "Choose a voice such as Mellow and press Play Voice.",
     ],
-    limitation: "Claude Reader needs a Claude login before it can be used. Without an account, use the [free text to speech tool](/free-text-to-speech) to listen to pasted text with Microsoft neural voices.",
+    limitation: "The Claude voices need a Claude login. Without an account, use the [free text to speech tool](/free-text-to-speech) to listen to pasted text with Microsoft neural voices.",
     objection: "Can I use Claude Reader without a Claude account?",
-    answer: "No. The extension asks you to log in to Claude to use it. If you do not have a Claude account and only want to hear text, use the browser tool on this site.",
+    answer: "The Claude voices need a Claude account. Versions of the extension that include Microsoft voices can read with those voices without one. You can also use the browser tool on this site.",
   }),
 
   "/grok-reader": product({
@@ -901,7 +901,7 @@ Object.assign(AI_REVIEW, {
     selectionAlt: "Context menu on selected text with Read Aloud Using Clipchamp Reader and Send selected text to Clipchamp Reader",
     stores: "Chrome, Firefox and Microsoft Edge",
     site: "app.clipchamp.com",
-    signIn: "Clipchamp Reader runs on app.clipchamp.com. Open that site and use the account you normally use for Clipchamp.",
+    signIn: "Clipchamp Reader opens on app.clipchamp.com. You do not need to sign in to listen.",
     firstUse: [
       "Install Clipchamp Reader and open app.clipchamp.com.",
       "Paste a short narration: “Welcome to the harbour walk. Our tour starts at the old pier.”",
