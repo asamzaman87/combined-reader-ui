@@ -1,4 +1,5 @@
 import type { Dictionary } from "@/lib/i18n/translate-core";
+import { BROKEN_STRINGS } from "./broken-strings";
 
 const dictionary0: Dictionary = require("@/data/i18n/dictionaries/ar.json");
 const dictionary1: Dictionary = require("@/data/i18n/dictionaries/de.json");
@@ -30,3 +31,7 @@ export const DICTIONARIES: Record<string, Dictionary> = {
   "zh-cn": require("@/data/i18n/dictionaries/zh-cn.json"),
   "zh-tw": require("@/data/i18n/dictionaries/zh-tw.json"),
 };
+
+for (const [locale, strings] of Object.entries(BROKEN_STRINGS)) {
+  Object.assign(DICTIONARIES[locale].strings, strings);
+}

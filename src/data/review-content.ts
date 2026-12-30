@@ -33,26 +33,24 @@ const voiceLinks = {
   ],
 };
 
-const shot = (slug: string, name: string, alt: string, selection = false) => ({
+const shot = (slug: string, src: "webpage" | "voices", alt: string, caption: string) => ({
   type: "image" as const,
-  src: `/images/store/${slug}${selection ? "-selection" : ""}.jpg`,
+  src: `/images/store/${slug}-${src}.jpg`,
   alt,
-  caption: `Chrome Web Store screenshot of ${name}, checked December 20, 2026.`,
+  caption,
   width: 1280,
   height: 800,
 });
 
-const FREE_LIMIT = "The extension’s text says free text-to-speech downloads are limited to around 5 minutes of audio.";
+const FREE_LIMIT = "Short audio downloads are free.";
 
-const DOC_INPUTS = "The document upload panel lists PDF, DOC, DOCX, TXT and EPUB.";
+const DOC_INPUTS = "Webpages, selected text, pasted text, PDF, DOC, DOCX, TXT and EPUB";
 
 function product(options: {
   slug: string;
   name: string;
   strengthTitle: string;
   strength: string[];
-  screenAlt: string;
-  selectionAlt: string;
   stores: string;
   site: string;
   signIn: string;
@@ -71,8 +69,8 @@ function product(options: {
     {
       title: `${options.name} on screen`,
       blocks: [
-        shot(options.slug, options.name, options.screenAlt),
-        shot(options.slug, options.name, options.selectionAlt, true),
+        shot(options.slug, "webpage", `${options.name} playing a web article, with the player bar at the bottom and the spoken words highlighted`, `Listening to a webpage with ${options.name}.`),
+        shot(options.slug, "voices", `Voices list in ${options.name} with Microsoft voices, a language filter, a search box and pinned voices`, `Choosing a Microsoft voice in ${options.name}.`),
       ],
     },
     {
@@ -86,6 +84,7 @@ function product(options: {
             ["Browser stores", options.stores],
             ["Where it runs", options.site],
             ["Sign-in", options.signIn],
+            ["Microsoft voices", "Included. No account needed."],
             ["Input", DOC_INPUTS],
             ["Free downloads", FREE_LIMIT],
           ],
@@ -95,6 +94,20 @@ function product(options: {
     {
       title: "First successful use",
       blocks: [{ type: "steps", items: options.firstUse }],
+    },
+    {
+      title: "Listen to a webpage",
+      blocks: [{
+        type: "steps",
+        items: [
+          "Open an article in your browser.",
+          options.slug === "clipchamp-reader"
+            ? "Select the extension’s icon in the toolbar and choose Listen on this page."
+            : "Select the extension’s icon in the toolbar and choose Microsoft Voices.",
+          "The player opens on the page and highlights the words as it reads.",
+          "Open Voices to try another Microsoft voice. Your place in the article is kept.",
+        ],
+      }],
     },
     {
       title: "One limitation",
@@ -285,7 +298,7 @@ const guides: Record<string, ReviewSection[]> = {
       blocks: [
         { type: "p", text: "**Which parts of a thread are spoken?** Everything in the text sent to Grok Reader is read, including usernames and links that remain in it." },
         { type: "p", text: "**Should I keep speaker names?** Keep a short name before each turn if you want to know who is speaking. Remove repeated usernames inside the replies." },
-        { type: "p", text: "**Which voices does Grok Reader offer?** The recorded samples on the [Grok Reader page](/grok-reader) are Leo, Rex and Sal, and the store screenshot shows the voice Ara." },
+        { type: "p", text: "**Which voices does Grok Reader offer?** The Grok voices are Ara, Eve, Leo, Rex, Sal and Gork. Microsoft voices are included and need no account. Recorded samples of Leo, Rex and Sal are on the [Grok Reader page](/grok-reader)." },
       ],
     },
   ],
@@ -307,7 +320,7 @@ const guides: Record<string, ReviewSection[]> = {
       blocks: [
         { type: "p", text: "**Which scripts work in Qwen Reader?** The recorded samples on the [Qwen Reader page](/qwen-reader) are English. Test a short passage containing the other language before relying on a long note." },
         { type: "p", text: "**What should I do if a word is mispronounced?** Rewrite the word phonetically, or replace it with a word in the main language of the note." },
-        { type: "p", text: "**Can I choose the voice?** Yes. The store screenshot shows Cherry selected and lists Dylan, Peter, Moon and Eric." },
+        { type: "p", text: "**Can I choose the voice?** Yes. The Qwen voices include Cherry, Dylan, Peter, Moon and Eric. Microsoft voices are included and need no account." },
       ],
     },
   ],
@@ -353,7 +366,7 @@ const guides: Record<string, ReviewSection[]> = {
     {
       title: "Questions about Mistral Reader",
       blocks: [
-        { type: "p", text: "**Can the voice change?** Mistral Reader uses one fixed voice, Mistral. The store screenshot shows the upload panel without a voice selector." },
+        { type: "p", text: "**Can the voice change?** There is one fixed Mistral voice. To hear a different voice, switch to Microsoft Voices in the extension." },
         { type: "p", text: "**How can I hear the voice first?** Play the Mistral sample on the [Mistral Reader page](/mistral-reader). It lasts about 34 seconds." },
         { type: "p", text: "**Can I compare other voices?** Use [voice comparison](/compare-voices) to hear recordings from the other reader extensions." },
       ],
@@ -606,10 +619,11 @@ const tools: Record<string, ReviewSection[]> = {
           caption: "ChatGPT Reader and Gemini Reader comparison",
           headers: ["Item", "ChatGPT Reader", "Gemini Reader"],
           rows: [
-            ["Site", "chatgpt.com", "gemini.google.com"],
-            ["Account", "Asks you to log in to ChatGPT if signed out", "Uses the Gemini session on gemini.google.com"],
+            ["Works on", "Webpages and chatgpt.com", "Webpages and gemini.google.com"],
+            ["Account", "ChatGPT account for ChatGPT voices and transcription", "Google account for Gemini voices"],
+            ["Microsoft voices", "Included. No account needed.", "Included. No account needed."],
             ["Accent choices in samples", "Breeze, Cove and Ember", "English (US), English (UK) and English (Australia)"],
-            ["Download format", "MP3, AAC or Opus; MP3 is the default", "AAC"],
+            ["Download format", "MP3, AAC or Opus; MP3 is the default", "AAC, or MP3 with Microsoft voices"],
             ["Browsers", "Chrome, Firefox, Edge", "Chrome, Firefox, Edge"],
           ],
         },
@@ -676,24 +690,22 @@ Object.assign(AI_REVIEW, {
     name: "ChatGPT Reader",
     strengthTitle: "Where ChatGPT Reader fits among the nine extensions",
     strength: [
-      "ChatGPT Reader is the extension in this catalog that runs on chatgpt.com and includes transcription. Its store listing is titled “ChatGPT Reader/Transcriber: Free AI Text to Speech/Speech to Text (TTS/STT)”. The other eight extensions on AI Readers are for listening to text.",
+      "ChatGPT Reader is the extension in this catalog that includes transcription. ChatGPT Reader reads webpages, pasted text and uploaded documents with ChatGPT voices or Microsoft voices. The other eight extensions on AI Readers are for listening to text.",
       "Its voice list includes Orbit, Breeze, Cove, Ember, Fathom, Rivage, Miko, Neer, Rindo, Hanul, Faro, Arrullo and Rio, with Cove as the default. The recorded samples above are Breeze, Cove and Ember.",
       "For installation steps and troubleshooting on chatgpt.com, use the [GPT Reader installation guide](https://www.gpt-reader.com/install). To turn a recording into text, use [audio transcription in GPT Reader](https://www.gpt-reader.com/transcribe-audio-chrome).",
     ],
-    screenAlt: "ChatGPT Reader panel on chatgpt.com with the Text to Speech mode, the voice Fathom, Play Voice, and uploads for PDF, DOCX, TXT and EPUB",
-    selectionAlt: "Context menu on selected text with Read Aloud Using GPT Reader and Send selected text to GPT Reader",
     stores: "Chrome, Firefox and Microsoft Edge",
-    site: "chatgpt.com",
-    signIn: "The extension asks you to log in to ChatGPT if you are signed out: “Log in to ChatGPT first, then click Activate again.”",
+    site: "Webpages and chatgpt.com",
+    signIn: "The ChatGPT voices need a ChatGPT login.",
     firstUse: [
       "Install ChatGPT Reader from the Chrome, Firefox or Edge store.",
       "Open chatgpt.com and sign in to ChatGPT.",
       "Open the extension, paste “The last ferry left the island at dusk.” and choose a voice.",
       "Press Play Voice and listen to the sentence.",
     ],
-    limitation: "ChatGPT Reader depends on chatgpt.com and your ChatGPT session. If ChatGPT reports a usage limit, playback can stop until the limit resets. The [free text to speech tool](/free-text-to-speech) on this site works without a ChatGPT account and uses Microsoft neural voices or device voices.",
+    limitation: "The ChatGPT voices depend on chatgpt.com and your ChatGPT session. If ChatGPT reports a usage limit, switch to Microsoft Voices or wait until the limit resets. The [free text to speech tool](/free-text-to-speech) on this site works without a ChatGPT account and uses Microsoft neural voices or device voices.",
     objection: "Do I need a paid ChatGPT plan to try it?",
-    answer: "The extension has a free tier and uses your ChatGPT session. Free audio downloads are limited to around 5 minutes, and playback speeds above 1.5x require the extension’s premium plan. ChatGPT’s own plan and the extension’s premium plan are separate.",
+    answer: "The extension has a free tier. Short audio downloads are free, and speeds above 1.5x require premium. ChatGPT’s own plan and the extension’s premium plan are separate.",
     extra: [
       {
         title: "Compare with the other extensions in the catalog",
@@ -703,15 +715,15 @@ Object.assign(AI_REVIEW, {
             caption: "Browser stores for the nine reader extensions",
             headers: ["Extension", "Chrome", "Firefox", "Edge", "Runs on"],
             rows: [
-              ["[ChatGPT Reader](/gpt-reader)", "Yes", "Yes", "Yes", "chatgpt.com"],
-              ["[Google Reader](/google-reader)", "Yes", "Yes", "No Edge listing", "Web pages, through the context menu"],
-              ["[Gemini Reader](/gemini-reader)", "Yes", "Yes", "Yes", "gemini.google.com"],
-              ["[Claude Reader](/claude-reader)", "Yes", "Yes", "Yes", "claude.ai"],
-              ["[Grok Reader](/grok-reader)", "Yes", "Yes", "Yes", "grok.com"],
-              ["[Qwen Reader](/qwen-reader)", "Yes", "Yes", "Yes", "chat.qwen.ai"],
-              ["[Pi Reader](/pi-reader)", "Yes", "Yes", "Yes", "pi.ai"],
-              ["[Mistral Reader](/mistral-reader)", "Yes", "Yes", "Yes", "chat.mistral.ai"],
-              ["[Clipchamp Reader](/clipchamp-reader)", "Yes", "Yes", "Yes", "app.clipchamp.com"],
+              ["[ChatGPT Reader](/gpt-reader)", "Yes", "Yes", "Yes", "Webpages and chatgpt.com"],
+              ["[Google Reader](/google-reader)", "Yes", "Yes", "No Edge listing", "Webpages and Google’s text to speech page"],
+              ["[Gemini Reader](/gemini-reader)", "Yes", "Yes", "Yes", "Webpages and gemini.google.com"],
+              ["[Claude Reader](/claude-reader)", "Yes", "Yes", "Yes", "Webpages and claude.ai"],
+              ["[Grok Reader](/grok-reader)", "Yes", "Yes", "Yes", "Webpages and grok.com"],
+              ["[Qwen Reader](/qwen-reader)", "Yes", "Yes", "Yes", "Webpages and chat.qwen.ai"],
+              ["[Pi Reader](/pi-reader)", "Yes", "Yes", "Yes", "Webpages and pi.ai"],
+              ["[Mistral Reader](/mistral-reader)", "Yes", "Yes", "Yes", "Webpages and chat.mistral.ai"],
+              ["[Clipchamp Reader](/clipchamp-reader)", "Yes", "Yes", "Yes", "Webpages and app.clipchamp.com"],
             ],
           },
           { type: "p", text: "If you use Edge and want Google voices, Gemini Reader has an Edge listing. If you want to compare the recorded voices before installing, open [voice comparison](/compare-voices?a=gpt-reader&b=gemini-reader)." },
@@ -725,14 +737,12 @@ Object.assign(AI_REVIEW, {
     name: "Google Reader",
     strengthTitle: "Google Reader for checking PDF reading order",
     strength: [
-      "Google Reader reads PDFs, articles and documents with Google AI voices. Its store screenshot shows the label “Chirp 3: HD Voices” and the language “English (United States)”, with the voice Achernar selected. The recorded samples above are Achernar, Puck and Kore.",
+      "Google Reader reads webpages, pasted text and uploaded documents with Google AI voices or Microsoft voices. The recorded samples above are Achernar, Puck and Kore.",
       "The name Google Reader here refers to this voice extension. It is unrelated to the Google Reader RSS feed reader that Google discontinued in 2013.",
       "PDF text is extracted in the order stored in the file. A two-column page whose text was stored row by row can come out with the columns interleaved. The example on the [Google text to speech guide](/google-text-to-speech) shows that order and a way to fix it.",
     ],
-    screenAlt: "Google Reader panel showing Chirp 3: HD Voices, English (United States), the voice Achernar, a Sign In button and Upgrade Membership",
-    selectionAlt: "Context menu on selected text with Read Aloud Using Google Reader and Send selected text to Google Reader",
     stores: "Chrome and Firefox. This catalog has no Edge listing for Google Reader.",
-    site: "Web pages, through the context menu on selected text, and documents uploaded in the extension panel",
+    site: "Webpages and Google’s text to speech page",
     signIn: "The panel shows a Sign In button. Signing in is required before upgrading to a paid membership or redeeming a promo code.",
     firstUse: [
       "Install Google Reader for Chrome or Firefox.",
@@ -750,14 +760,12 @@ Object.assign(AI_REVIEW, {
     name: "Gemini Reader",
     strengthTitle: "Gemini Reader voices for US, UK and Australian English",
     strength: [
-      "Gemini Reader runs on gemini.google.com. Its voice selector groups voices by language and region, and the recorded samples above are labelled English (US), English (UK) and English (Australia). Play all three to compare the same kind of clip across the three accents.",
+      "Gemini Reader reads webpages, pasted text and uploaded documents with Gemini voices or Microsoft voices. Its voice selector groups voices by language and region, and the recorded samples above are labelled English (US), English (UK) and English (Australia). Play all three to compare the same kind of clip across the three accents.",
       "The language selected in the voice picker decides which voice set is offered. An accent choice, such as English (Australia), changes how English is pronounced. Choosing a different language changes the language the voice is meant to read. The [Gemini text to speech guide](/gemini-text-to-speech) explains that difference with a matching phrase.",
     ],
-    screenAlt: "Gemini Reader panel with a voice selector set to English (United States) and document upload options",
-    selectionAlt: "Context menu on selected text with Read Aloud Using Gemini Reader and Send selected text to Gemini Reader",
     stores: "Chrome, Firefox and Microsoft Edge",
-    site: "gemini.google.com",
-    signIn: "Gemini Reader runs inside gemini.google.com. Use the Gemini account that is signed in on that site.",
+    site: "Webpages and gemini.google.com",
+    signIn: "The Gemini voices need a Google account. Use the Gemini account signed in on gemini.google.com.",
     firstUse: [
       "Install Gemini Reader for Chrome, Firefox or Edge.",
       "Open gemini.google.com and open the Gemini Reader panel.",
@@ -774,13 +782,11 @@ Object.assign(AI_REVIEW, {
     name: "Claude Reader",
     strengthTitle: "Claude Reader for long explanations that contain code",
     strength: [
-      "Claude Reader runs on claude.ai and reads Claude answers, pasted text and uploaded documents. Its voice menu lists Buttery, described as “Crisp and direct”, Airy, “Soft and gentle”, Mellow, “Rich and steady”, Glassy, “Bright and airy”, and Rounded. The recorded samples above are Buttery, Airy and Mellow.",
+      "Claude Reader reads webpages, pasted text and uploaded documents with Claude voices or Microsoft voices. Its voice menu lists Buttery, described as “Crisp and direct”, Airy, “Soft and gentle”, Mellow, “Rich and steady”, Glassy, “Bright and airy”, and Rounded. The recorded samples above are Buttery, Airy and Mellow.",
       "Long technical answers often include code blocks. To hear only the explanation, select the prose around the code and send that selection to the reader. The [Claude text to speech guide](/claude-text-to-speech) shows an explanation with a code block removed.",
     ],
-    screenAlt: "Claude Reader panel showing the voice Airy, Play Voice, Text Settings and uploads for PDF, DOCX, TXT and EPUB",
-    selectionAlt: "Context menu on selected text with Read Aloud Using Claude Reader and Send selected text to Claude Reader",
     stores: "Chrome, Firefox and Microsoft Edge",
-    site: "claude.ai",
+    site: "Webpages and claude.ai",
     signIn: "The Claude voices need a Claude login, and so do their previews.",
     firstUse: [
       "Install Claude Reader and open claude.ai.",
@@ -788,9 +794,9 @@ Object.assign(AI_REVIEW, {
       "Select a paragraph of a Claude answer that does not include code, and choose Send selected text to Claude Reader.",
       "Choose a voice such as Mellow and press Play Voice.",
     ],
-    limitation: "The Claude voices need a Claude login. Without an account, use the [free text to speech tool](/free-text-to-speech) to listen to pasted text with Microsoft neural voices.",
+    limitation: "The Claude voices need a Claude login. Without an account, listen with the Microsoft voices in the extension or the [free text to speech tool](/free-text-to-speech).",
     objection: "Can I use Claude Reader without a Claude account?",
-    answer: "The Claude voices need a Claude account. Versions of the extension that include Microsoft voices can read with those voices without one. You can also use the browser tool on this site.",
+    answer: "The Claude voices need a Claude account. Microsoft voices are included and need no account. You can also use the browser tool on this site.",
   }),
 
   "/grok-reader": product({
@@ -798,14 +804,12 @@ Object.assign(AI_REVIEW, {
     name: "Grok Reader",
     strengthTitle: "Grok Reader for threads with links and usernames",
     strength: [
-      "Grok Reader runs on grok.com. Its store screenshot shows the voice Ara selected and an MP3 download format. The recorded samples above are Leo, Rex and Sal.",
+      "Grok Reader reads webpages, pasted text and uploaded documents with Grok voices or Microsoft voices. The recorded samples above are Leo, Rex and Sal.",
       "A Grok thread can include usernames beginning with @ and full web addresses. If those are included in the text sent to the reader, they are part of what gets read. The [Grok text to speech guide](/grok-text-to-speech) shows a thread excerpt before and after removing links and usernames.",
     ],
-    screenAlt: "Grok Reader panel showing the voice Ara, MP3 format and a Sign In button",
-    selectionAlt: "Context menu on selected text with Read Aloud Using Grok Reader and Send selected text to Grok Reader",
     stores: "Chrome, Firefox and Microsoft Edge",
-    site: "grok.com",
-    signIn: "The panel shows a Sign In button, which is used for account features such as upgrading. When a usage limit is reached, the extension suggests logging in to another Grok account to reset the limit.",
+    site: "Webpages and grok.com",
+    signIn: "The Grok voices need a Grok login. When a usage limit is reached, the extension suggests logging in to another Grok account to reset the limit.",
     firstUse: [
       "Install Grok Reader and open grok.com.",
       "Select the text of one reply in a Grok conversation.",
@@ -822,14 +826,12 @@ Object.assign(AI_REVIEW, {
     name: "Qwen Reader",
     strengthTitle: "Qwen Reader for notes that mix languages",
     strength: [
-      "Qwen Reader runs on chat.qwen.ai. Its store screenshot shows the voice Cherry selected and a voice list that includes Dylan, Peter, Moon and Eric. The recorded samples above are Eric, Ryan and Lenn, and they last about 7 to 17 seconds.",
+      "Qwen Reader reads webpages, pasted text and uploaded documents with Qwen voices or Microsoft voices. The Qwen voices include Cherry, Dylan, Peter, Moon and Eric. The recorded samples above are Eric, Ryan and Lenn, and they last about 7 to 17 seconds.",
       "Notes that mix English with another script can be read with Qwen Reader. Check names and words in the second script by listening to a short passage first. The [Qwen text to speech guide](/qwen-text-to-speech) gives a mixed-language note to test.",
     ],
-    screenAlt: "Qwen Reader panel showing the voice Cherry and a voice list with Dylan, Peter, Moon and Eric",
-    selectionAlt: "Context menu on selected text with Read Aloud Using Qwen Reader and Send selected text to Qwen Reader",
     stores: "Chrome, Firefox and Microsoft Edge",
-    site: "chat.qwen.ai",
-    signIn: "When a usage limit is reached, the extension suggests logging in to another Qwen account to reset the limit.",
+    site: "Webpages and chat.qwen.ai",
+    signIn: "The Qwen voices need a Qwen login. When a usage limit is reached, the extension suggests logging in to another Qwen account to reset the limit.",
     firstUse: [
       "Install Qwen Reader and open chat.qwen.ai.",
       "Paste one sentence that mixes English with a second language.",
@@ -838,7 +840,7 @@ Object.assign(AI_REVIEW, {
     ],
     limitation: "The recorded samples on this page are English clips. They do not show how Qwen Reader pronounces other languages, so test a short passage in the language you need.",
     objection: "Which voice should I start with?",
-    answer: "Cherry is the voice selected in the store screenshot and is the default in the extension. Play the recorded Eric, Ryan and Lenn samples here, then compare them with Cherry in the extension.",
+    answer: "Cherry is the default in the extension. Play the recorded Eric, Ryan and Lenn samples here, then compare them with Cherry in the extension.",
   }),
 
   "/pi-reader": product({
@@ -846,14 +848,12 @@ Object.assign(AI_REVIEW, {
     name: "Pi Reader",
     strengthTitle: "Pi Reader for conversational voices",
     strength: [
-      "Pi Reader runs on pi.ai. Its voices are named Pi 1 through Pi 8, and each has a short description in the voice picker. The recorded samples above are Pi 1, Pi 2 and Pi 3. The store screenshot shows Pi 1 selected with MP3 as the format.",
+      "Pi Reader reads webpages, pasted text and uploaded documents with Pi voices or Microsoft voices. The Pi voices are named Pi 1 through Pi 8, and each has a short description in the voice picker. The recorded samples above are Pi 1, Pi 2 and Pi 3.",
       "One voice reads the whole passage. If you want a short exchange read by two different voices, assign a voice to each speaker in the [two-voice dialogue tool](/voice-dialogue). The [Pi text to speech guide](/pi-text-to-speech) explains how to change the Pi voice between parts of an exchange.",
     ],
-    screenAlt: "Pi Reader panel showing the voice Pi 1, MP3 format and document upload options",
-    selectionAlt: "Context menu on selected text with Read Aloud Using Pi Reader and Send selected text to Pi Reader",
     stores: "Chrome, Firefox and Microsoft Edge",
-    site: "pi.ai and hey.pi.ai",
-    signIn: "When a usage limit is reached, the extension suggests logging in to another Pi account to reset the limit.",
+    site: "Webpages and pi.ai",
+    signIn: "The Pi voices need a Pi login. When a usage limit is reached, the extension suggests logging in to another Pi account to reset the limit.",
     firstUse: [
       "Install Pi Reader and open pi.ai.",
       "Paste a short exchange, such as “Did the last ferry leave already?” followed by “Yes, at dusk.”",
@@ -870,23 +870,21 @@ Object.assign(AI_REVIEW, {
     name: "Mistral Reader",
     strengthTitle: "Mistral Reader for technical notes with acronyms",
     strength: [
-      "Mistral Reader runs on chat.mistral.ai. The extension uses a single fixed voice named Mistral, and its store screenshot shows the document upload panel without a voice selector. The recorded Mistral sample above lasts about 34 seconds, which is long enough to hear how the voice handles a longer passage.",
+      "Mistral Reader reads webpages, pasted text and uploaded documents with the Mistral voice or Microsoft voices. The recorded Mistral sample above lasts about 34 seconds, which is long enough to hear how the voice handles a longer passage.",
       "Acronyms in technical notes can be read as words or spelled out letter by letter. The [Mistral text to speech guide](/mistral-text-to-speech) compares an acronym written normally with the same acronym spaced out.",
     ],
-    screenAlt: "Mistral Reader panel showing document upload options without a voice selector",
-    selectionAlt: "Context menu on selected text with Read Aloud Using Mistral Reader and Send selected text to Mistral Reader",
     stores: "Chrome, Firefox and Microsoft Edge",
-    site: "chat.mistral.ai",
-    signIn: "When a usage limit is reached, the extension suggests logging in to another Mistral account to reset the limit.",
+    site: "Webpages and chat.mistral.ai",
+    signIn: "The Mistral voices need a Mistral login. When a usage limit is reached, the extension suggests logging in to another Mistral account to reset the limit.",
     firstUse: [
       "Install Mistral Reader and open chat.mistral.ai.",
       "Paste “The API returns a JSON file, and the URL points to the PDF.”",
       "Press play and listen to how API, JSON, URL and PDF are read.",
       "If an acronym sounds wrong, rewrite it with spaces between the letters and play it again.",
     ],
-    limitation: "Mistral Reader has one voice. If you want to choose among several voices, compare the other extensions on [voice comparison](/compare-voices).",
+    limitation: "There is one fixed Mistral voice. To hear a different voice, switch to Microsoft Voices in the extension or compare the other extensions on [voice comparison](/compare-voices).",
     objection: "Can I change the Mistral voice?",
-    answer: "Mistral Reader uses one fixed voice, Mistral. You can still change playback speed and edit the text, for example by spacing out acronyms.",
+    answer: "There is one fixed Mistral voice. To hear a different voice, switch to Microsoft Voices in the extension. You can still change playback speed and edit the text, for example by spacing out acronyms.",
   }),
 
   "/clipchamp-reader": product({
@@ -894,14 +892,12 @@ Object.assign(AI_REVIEW, {
     name: "Clipchamp Reader",
     strengthTitle: "Clipchamp Reader for turning a short narration into audio",
     strength: [
-      "Clipchamp Reader runs on app.clipchamp.com. Its store screenshot shows English (United States) and the voice Brandon. The recorded samples above are the Microsoft neural voices Ava, Andrew and Emma.",
+      "Clipchamp Reader reads webpages, pasted text and uploaded documents with Microsoft voices. The recorded samples above are the Microsoft neural voices Ava, Andrew and Emma.",
       "The extension creates narration audio from text and can download it. It is separate from the editing features of the Clipchamp video editor, such as arranging clips on a timeline. The [Clipchamp text to speech guide](/clipchamp-text-to-speech) separates the extension steps from editor steps.",
     ],
-    screenAlt: "Clipchamp Reader panel showing English (United States) and the voice Brandon",
-    selectionAlt: "Context menu on selected text with Read Aloud Using Clipchamp Reader and Send selected text to Clipchamp Reader",
     stores: "Chrome, Firefox and Microsoft Edge",
-    site: "app.clipchamp.com",
-    signIn: "Clipchamp Reader opens on app.clipchamp.com. You do not need to sign in to listen.",
+    site: "Webpages and app.clipchamp.com",
+    signIn: "You do not need to sign in to listen.",
     firstUse: [
       "Install Clipchamp Reader and open app.clipchamp.com.",
       "Paste a short narration: “Welcome to the harbour walk. Our tour starts at the old pier.”",

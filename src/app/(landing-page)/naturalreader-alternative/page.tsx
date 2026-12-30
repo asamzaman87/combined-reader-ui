@@ -41,7 +41,7 @@ export default function NaturalReaderAlternativePage() {
             <li>Extract text from a text-based PDF locally with the tool below.</li>
             <li>Open a DRM-free <Link href="/epub-reader-aloud">EPUB</Link> and move between chapters.</li>
             <li>Hear recorded extension voices on <Link href="/compare-voices">the comparison page</Link>.</li>
-            <li>Save audio through a reader extension. ChatGPT Reader, Google Reader and Claude Reader limit free downloads to about five minutes.</li>
+            <li>Save audio through a reader extension. Short audio downloads are free.</li>
           </ul>
         </Typography>
         <Typography>NaturalReader’s paid plans include OCR. The PDF tool on this site does not perform optical character recognition, so scanned pages need OCR elsewhere first. If you need MP3 conversion from a web editor or image OCR, a NaturalReader subscription may fit that task better.</Typography>

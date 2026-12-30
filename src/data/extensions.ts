@@ -16,7 +16,7 @@ export const EXTENSIONS: ReaderExtension[] = [
     slug: "gpt-reader",
     name: "ChatGPT Reader",
     shortBlurb:
-      "ChatGPT-powered voices for reading aloud and downloading speech.",
+      "Free text to speech for webpages and documents, with ChatGPT voices and Microsoft voices.",
     tagline: "Listen to Text Like Never Before with ChatGPT-Powered Voices",
     longDescription:
       "Looking for a revolutionary way to listen to text? ChatGPT Reader combines the power of ChatGPT's premium voices with user-friendly features to create an unparalleled text-to-speech experience. Whether you're typing, uploading documents, or exploring ideas, ChatGPT Reader lets you enjoy rich AI-powered voices—for free. With dark/light mode, adjustable playback speeds, pause and resume, and a full-screen UI, it's never been easier to turn text into an immersive listening experience.",
@@ -31,7 +31,7 @@ export const EXTENSIONS: ReaderExtension[] = [
     slug: "google-reader",
     name: "Google Reader",
     shortBlurb:
-      "Natural Google AI voices for PDFs, articles, and documents.",
+      "Free text to speech for webpages and documents, with Google AI voices and Microsoft voices.",
     tagline: "Listen to Text Like Never Before with Google-Powered Voices",
     longDescription:
       "Looking for a revolutionary way to listen to text? Google Reader combines the power of Google's premium voices with user-friendly features to create an unparalleled text-to-speech experience. Whether you're typing, uploading documents, or just exploring ideas, Google Reader lets you enjoy the richness of Google's AI-powered voices—without any cost! With added features like dark/light mode, adjustable playback speeds, pause and resume, and a full-screen UI, it's never been easier to turn text into an immersive listening experience.",
@@ -46,7 +46,7 @@ export const EXTENSIONS: ReaderExtension[] = [
     slug: "gemini-reader",
     name: "Gemini Reader",
     shortBlurb:
-      "Gemini AI text to speech for PDFs, articles, and docs.",
+      "Free text to speech for webpages and documents, with Gemini voices and Microsoft voices.",
     tagline: "Listen to Text Like Never Before with Gemini-Powered Voices",
     longDescription:
       "Looking for a revolutionary way to listen to text? Gemini Reader combines Gemini's natural AI voices with user-friendly features to create an unparalleled text-to-speech experience. Whether you're typing, uploading documents, or exploring ideas, Gemini Reader lets you enjoy high-quality AI-powered voices—for free. With dark/light mode, adjustable playback speeds, pause and resume, and a full-screen UI, it's never been easier to turn text into an immersive listening experience.",
@@ -62,7 +62,7 @@ export const EXTENSIONS: ReaderExtension[] = [
     slug: "claude-reader",
     name: "Claude Reader",
     shortBlurb:
-      "Claude's natural AI voices for reading aloud and downloads.",
+      "Free text to speech for webpages and documents, with Claude voices and Microsoft voices.",
     tagline: "Listen to Text Like Never Before with Claude-Powered Voices",
     longDescription:
       "Looking for a revolutionary way to listen to text? Claude Reader brings Claude's natural AI voices to your text or documents—instantly read aloud or download high-quality speech for free. Whether you're typing, uploading documents, or exploring ideas, Claude Reader delivers a smooth, customizable listening experience with dark/light mode, adjustable playback speeds, pause and resume, and a full-screen UI.",
@@ -76,7 +76,7 @@ export const EXTENSIONS: ReaderExtension[] = [
   {
     slug: "grok-reader",
     name: "Grok Reader",
-    shortBlurb: "Free AI text to speech with Grok's natural voices.",
+    shortBlurb: "Free text to speech for webpages and documents, with Grok voices and Microsoft voices.",
     tagline: "Listen to Text Like Never Before with Grok-Powered Voices",
     longDescription:
       "Looking for a revolutionary way to listen to text? Grok Reader brings Grok's natural AI voices to your text or documents—instantly read aloud or download high-quality speech for free. Whether you're typing, uploading documents, or exploring ideas, Grok Reader delivers a smooth, customizable listening experience with dark/light mode, adjustable playback speeds, pause and resume, and a full-screen UI.",
@@ -90,7 +90,7 @@ export const EXTENSIONS: ReaderExtension[] = [
   {
     slug: "qwen-reader",
     name: "Qwen Reader",
-    shortBlurb: "Free AI text to speech with Qwen's natural voices.",
+    shortBlurb: "Free text to speech for webpages and documents, with Qwen voices and Microsoft voices.",
     tagline: "Listen to Text Like Never Before with Qwen-Powered Voices",
     longDescription:
       "Looking for a revolutionary way to listen to text? Qwen Reader brings Qwen's natural AI voices to your text or documents—instantly read aloud or download high-quality speech for free. Whether you're typing, uploading documents, or exploring ideas, Qwen Reader delivers a smooth, customizable listening experience with dark/light mode, adjustable playback speeds, pause and resume, and a full-screen UI.",
@@ -104,7 +104,7 @@ export const EXTENSIONS: ReaderExtension[] = [
   {
     slug: "pi-reader",
     name: "Pi Reader",
-    shortBlurb: "Free AI text to speech with Pi.ai's natural voices.",
+    shortBlurb: "Free text to speech for webpages and documents, with Pi voices and Microsoft voices.",
     tagline: "Listen to Text Like Never Before with Pi-Powered Voices",
     longDescription:
       "Looking for a revolutionary way to listen to text? Pi Reader brings Pi.ai's natural AI voices to your text or documents—instantly read aloud or download high-quality speech for free. Whether you're typing, uploading documents, or exploring ideas, Pi Reader delivers a smooth, customizable listening experience with dark/light mode, adjustable playback speeds, pause and resume, and a full-screen UI.",
@@ -118,7 +118,7 @@ export const EXTENSIONS: ReaderExtension[] = [
   {
     slug: "mistral-reader",
     name: "Mistral Reader",
-    shortBlurb: "Free AI text to speech with Mistral's natural voice.",
+    shortBlurb: "Free text to speech for webpages and documents, with the Mistral voice and Microsoft voices.",
     tagline: "Listen to Text Like Never Before with Mistral-Powered Voices",
     longDescription:
       "Looking for a revolutionary way to listen to text? Mistral Reader brings Mistral AI's natural voice to your text or documents—instantly read aloud or download high-quality speech for free. Whether you're typing, uploading documents, or exploring ideas, Mistral Reader delivers a smooth, customizable listening experience with dark/light mode, adjustable playback speeds, pause and resume, and a full-screen UI.",
@@ -132,7 +132,7 @@ export const EXTENSIONS: ReaderExtension[] = [
   {
     slug: "clipchamp-reader",
     name: "Clipchamp Reader",
-    shortBlurb: "Free AI text to speech with natural voices for Clipchamp.",
+    shortBlurb: "Free text to speech for webpages and documents, with Microsoft voices.",
     tagline: "Listen to Text Like Never Before with Clipchamp-Powered Voices",
     longDescription:
       "Clipchamp Reader brings natural AI voices to your text or documents—instantly read aloud or download high-quality speech for free. Whether you're typing, uploading documents, or exploring ideas, Clipchamp Reader delivers a smooth listening experience with dark/light mode, adjustable playback speeds, pause and resume, and a full-screen UI.",

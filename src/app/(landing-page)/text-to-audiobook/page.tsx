@@ -30,7 +30,7 @@ export default function AudiobookPage() {
         <Typography>Your position is stored only if you select “Remember my chapter and text in this browser”. Clearing that option removes the saved copy.</Typography>
       </Section>
       <Section title="Saving audio">
-        <Typography>A chapter generated with a Microsoft neural voice can be downloaded as an MP3 from the controls above. Playback with a browser voice cannot be downloaded as a file. Reader extensions such as <Link href="/gpt-reader">ChatGPT Reader</Link> can also save audio, and their free downloads are limited to about five minutes of audio.</Typography>
+        <Typography>A chapter generated with a Microsoft neural voice can be downloaded as an MP3 from the controls above. Playback with a browser voice cannot be downloaded as a file. Reader extensions such as <Link href="/gpt-reader">ChatGPT Reader</Link> can also save audio. Short audio downloads are free.</Typography>
       </Section>
     <ReviewSections sections={reviewFor("/text-to-audiobook")} />
     </GrowthPage>

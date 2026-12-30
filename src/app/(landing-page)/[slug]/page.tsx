@@ -31,9 +31,9 @@ export function generateMetadata({
       "claude-reader": "Claude Reader: Claude Read Aloud Extension | AI Readers",
     };
     const descriptions: Record<string, string> = {
-      "google-reader": "Google Reader is a browser extension that reads PDFs, articles and documents aloud with Google AI voices. It is separate from the discontinued Google Reader RSS service.",
-      "gemini-reader": "Gemini Reader is a browser extension for listening to PDFs, articles and documents with Gemini voices. Hear recorded samples and install it for Chrome, Firefox or Edge.",
-      "claude-reader": "Claude Reader is a browser extension for reading Claude answers, documents and pasted text aloud. Hear recorded samples and see installation options.",
+      "google-reader": "Google Reader is a browser extension that reads webpages, PDFs and documents aloud with Google AI voices and Microsoft voices. It is separate from the discontinued Google Reader RSS service.",
+      "gemini-reader": "Gemini Reader is a browser extension for listening to webpages, PDFs and documents with Gemini voices and Microsoft voices. Hear recorded samples and install it for Chrome, Firefox or Edge.",
+      "claude-reader": "Claude Reader is a browser extension for reading webpages, Claude answers and documents aloud with Claude voices and Microsoft voices. Hear recorded samples and see installation options.",
     };
     return pageMetadata(
       `/${params.slug}`, titles[params.slug] ?? `${extension.name}: Free AI Text to Speech | AI Readers`,

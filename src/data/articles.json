@@ -1345,8 +1345,8 @@
     "path": "/blog/text-to-speech-without-an-account",
     "group": "Devices and browsers",
     "title": "Can I use text to speech without an account?",
-    "description": "Some web text to speech tools and browser extensions can be used without creating an account, while other features may require sign-in. Check the tool’s page and installation instructions for the feature you need. Requirements can differ between playback, downloads and account-specific features.",
-    "answer": "Some web text to speech tools and browser extensions can be used without creating an account, while other features may require sign-in. Check the tool’s page and installation instructions for the feature you need. Requirements can differ between playback, downloads and account-specific features.",
+    "description": "Some web text to speech tools and browser extensions can be used without creating an account, while other features may require sign-in. Check the tool’s page and installation instructions for the feature you need. Requirements can differ between playback, downloads and account-specific features. All nine AI Readers extensions include Microsoft voices, which need no account.",
+    "answer": "Some web text to speech tools and browser extensions can be used without creating an account, while other features may require sign-in. Check the tool’s page and installation instructions for the feature you need. Requirements can differ between playback, downloads and account-specific features. All nine AI Readers extensions include Microsoft voices, which need no account.",
     "exampleTitle": "Exercise: map the requirement for one task",
     "example": "Write down the task: “Listen to a pasted paragraph” or “Download an MP3”. Open the relevant tool and note whether it asks you to sign in before that action. Record the result for the web tool and for any extension you compare.",
     "steps": [

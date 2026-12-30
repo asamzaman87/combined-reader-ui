@@ -25,15 +25,15 @@ const TASKS = [
 ];
 
 const SITES: Record<string, string> = {
-  "gpt-reader": "chatgpt.com",
-  "google-reader": "Web pages, through the context menu",
-  "gemini-reader": "gemini.google.com",
-  "claude-reader": "claude.ai",
-  "grok-reader": "grok.com",
-  "qwen-reader": "chat.qwen.ai",
-  "pi-reader": "pi.ai",
-  "mistral-reader": "chat.mistral.ai",
-  "clipchamp-reader": "app.clipchamp.com",
+  "gpt-reader": "Webpages and chatgpt.com",
+  "google-reader": "Webpages and Google’s text to speech page",
+  "gemini-reader": "Webpages and gemini.google.com",
+  "claude-reader": "Webpages and claude.ai",
+  "grok-reader": "Webpages and grok.com",
+  "qwen-reader": "Webpages and chat.qwen.ai",
+  "pi-reader": "Webpages and pi.ai",
+  "mistral-reader": "Webpages and chat.mistral.ai",
+  "clipchamp-reader": "Webpages and app.clipchamp.com",
 };
 
 const SIGN_IN: Record<string, string> = {
@@ -41,7 +41,7 @@ const SIGN_IN: Record<string, string> = {
   "google-reader": "Sign-in for paid membership and promo codes",
   "gemini-reader": "Google account for Gemini voices",
   "claude-reader": "Claude account for Claude voices",
-  "grok-reader": "Sign-in for account features such as upgrading",
+  "grok-reader": "Grok account for Grok voices",
   "qwen-reader": "Qwen account for Qwen voices",
   "pi-reader": "Pi account for Pi voices",
   "mistral-reader": "Mistral account for Mistral voices",
@@ -51,19 +51,25 @@ const SIGN_IN: Record<string, string> = {
 const FAQS = [
   {
     question: "Which extension should I install?",
-    answer: "Choose the extension that matches the AI service you use: ChatGPT Reader for chatgpt.com, Gemini Reader for gemini.google.com, Claude Reader for claude.ai, and so on. The comparison table above lists the site for each extension. Listen to the recorded samples on each card before you install.",
+    answer: "All nine extensions read webpages and documents and include Microsoft voices. Choose the one whose AI voices you like: ChatGPT Reader for ChatGPT voices, Gemini Reader for Gemini voices, Claude Reader for Claude voices, and so on. Listen to the recorded samples on each card before you install.",
     href: "/#browse-extensions",
     label: "Browse the nine extensions",
   },
   {
     question: "Do I need an account?",
-    answer: "The free text to speech tool on this site does not need an account. Clipchamp Reader and Google Reader do not need one to listen. In the other extensions, the voices of an AI service need an account with that service, such as a ChatGPT account for ChatGPT voices or a Claude account for Claude voices. Upgrading to a paid plan also needs a sign-in. The comparison table above lists the sign-in details for each extension.",
+    answer: "The free text to speech tool on this site does not need an account. Microsoft voices need no account in any of the nine extensions. Google Reader and Clipchamp Reader do not need one to listen. In the other extensions, the voices of an AI service need an account with that service, such as a ChatGPT account for ChatGPT voices or a Claude account for Claude voices. Upgrading to a paid plan also needs a sign-in. The comparison table above lists the sign-in details for each extension.",
     href: "/free-text-to-speech",
     label: "Free text to speech without an account",
   },
   {
+    question: "Can the extensions read webpages?",
+    answer: "Yes. Open an article, select the extension’s icon in the toolbar and choose Microsoft Voices. In Clipchamp Reader, choose Listen on this page. The player opens on the page and highlights the words as it reads. You can also right-click selected text to listen to it.",
+    href: "/read-webpages-aloud",
+    label: "Read web pages aloud",
+  },
+  {
     question: "What is free?",
-    answer: "You can generate speech in the free text to speech tool, and each extension has a free tier. Free text-to-speech downloads in the extensions are limited to around 5 minutes of audio, and paid plans support longer downloads.",
+    answer: "You can generate speech in the free text to speech tool, and each extension has a free tier. Short audio downloads are free, and paid plans support longer downloads.",
     href: "/text-to-mp3",
     label: "Download text as MP3",
   },
@@ -156,7 +162,7 @@ const HomePage = () => {
             fontWeight={400}
             sx={{ fontSize: { xs: "1rem", sm: "1.15rem" }, lineHeight: 1.55 }}
           >
-            Compare voices, listen to PDFs, EPUBs, Word documents and notes, and choose one of nine reader extensions for Chrome and Firefox. Selected readers also support Edge.
+            Listen to webpages, PDFs, EPUBs, Word documents and notes with AI voices and Microsoft voices. Choose one of nine reader extensions for Chrome and Firefox. Selected readers also support Edge.
           </Typography>
           <Stack direction={{ xs: "column", sm: "row" }} spacing={1.5} justifyContent="center" alignItems="center" mt={2.5}>
             <Button component={Link} href="/compare-voices" variant="contained" size="large">
@@ -280,8 +286,8 @@ const HomePage = () => {
                     <td>{["Chrome", "Firefox", ...(ext.edge ? ["Edge"] : [])].join(", ")}</td>
                     <td>{SITES[ext.slug]}</td>
                     <td>{SIGN_IN[ext.slug]}</td>
-                    <td>Pasted text, selected text, PDF, DOCX, TXT, EPUB</td>
-                    <td>Audio download; free downloads limited to around 5 minutes</td>
+                    <td>Webpages, selected text, pasted text, PDF, DOC, DOCX, TXT, EPUB</td>
+                    <td>Audio download; short downloads are free</td>
                     <td>Play a recorded sample on its card</td>
                   </tr>
                 ))}
@@ -289,7 +295,7 @@ const HomePage = () => {
             </Box>
           </Box>
           <Typography variant="caption" color="text.secondary" component="p" sx={{ mt: 1 }}>
-            Browser availability comes from the store listings linked on each card. Input types, download limits and sign-in details come from each extension.
+            Microsoft voices are included in all nine extensions and need no account. Browser availability comes from the store listings linked on each card. Input types, download limits and sign-in details come from each extension.
           </Typography>
         </Box>
 
@@ -298,7 +304,7 @@ const HomePage = () => {
             From preview to first success with ChatGPT Reader
           </Typography>
           <Typography sx={{ mb: 2 }}>
-            Example: select the sentence “The last ferry left the island at dusk.” on a web page, send it to the reader, choose a voice and press Play Voice.
+            Example: open an article, start the player on the page and listen with a Microsoft voice. For a ChatGPT voice, send the text to ChatGPT Reader on chatgpt.com.
           </Typography>
           <Grid container spacing={2}>
             {[
@@ -310,18 +316,18 @@ const HomePage = () => {
                 caption: "1. Install the extension and pin it from the Chrome extensions menu.",
               },
               {
-                src: "/images/extension/webreader.png",
-                width: 1684,
-                height: 796,
-                alt: "Context menu on selected text showing Read Aloud Using GPT Reader, with Send selected text to GPT Reader",
-                caption: "2. Select text on a page, right-click, open Read Aloud Using GPT Reader and choose Send selected text to GPT Reader.",
+                src: "/images/store/gpt-reader-webpage.jpg",
+                width: 1280,
+                height: 800,
+                alt: "GPT Reader playing a web article, with the player bar at the bottom and the spoken words highlighted",
+                caption: "2. Open an article, select the extension’s icon in the toolbar and choose Microsoft Voices.",
               },
               {
-                src: "/images/extension/upload-docs-chrome.png",
-                width: 2880,
-                height: 1800,
-                alt: "GPT Reader panel with Play Voice, the voice Ember, MP3 format, and uploads for PDF, DOCX, TXT and EPUB",
-                caption: "3. Choose a voice, then press Play Voice. You can also upload a PDF, DOCX, TXT or EPUB file.",
+                src: "/images/store/gpt-reader-voices.jpg",
+                width: 1280,
+                height: 800,
+                alt: "Voices list in GPT Reader with Microsoft voices, a language filter, a search box and pinned voices",
+                caption: "3. Open Voices to choose another Microsoft voice. Your place in the article is kept.",
               },
             ].map((shot) => (
               <Grid item xs={12} md={4} key={shot.src}>

@@ -47,8 +47,8 @@ export default function ClaudeVsChatGptPage() {
         <CodeExample source={SOURCE} />
       </Section>
       <Section title="Accounts, limits and failures">
-        <Typography>ChatGPT Reader runs on ChatGPT and can ask you to sign in. ChatGPT usage limits can pause generation; the help guidance suggests waiting and trying again.</Typography>
-        <Typography>The extension text for both ChatGPT Reader and Claude Reader says free text-to-speech downloads are limited to around five minutes. Paid plans support longer downloads.</Typography>
+        <Typography>The ChatGPT voices need a ChatGPT login, and the Claude voices need a Claude login. Microsoft voices are included and need no account. ChatGPT usage limits can pause generation; the help guidance suggests waiting and trying again.</Typography>
+        <Typography>Short audio downloads are free. Paid plans support longer downloads.</Typography>
         <Typography>If playback stops, refresh the provider page, check that you are signed in, and retry a shorter passage. Use <Link href="/free-text-to-speech">browser speech</Link> if you need to listen while the provider is unavailable.</Typography>
       </Section>
     <ReviewSections sections={reviewFor("/claude-vs-chatgpt-read-aloud")} />

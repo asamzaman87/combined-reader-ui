@@ -48,6 +48,29 @@ function snapshotTitle(path: string) {
   return snapshots.find((route) => route.path === path)?.path || path;
 }
 
+const BRAND_SUFFIX = / \| ((?:AI Readers|GPT Reader)[^|]*)$/;
+
+/** Translates metadata text and removes placeholder letters that machine translation left after some names ("ReaderQX"). */
+function translateMeta(source: string) {
+  return translateText(source).replace(/((?:AI Readers|GPT Reader(?: & Transcriber)?))[QX]+(?![A-Za-z])/g, "$1").replace(/\s+/g, " ").trim();
+}
+
+/** Restores the " | Brand" ending where machine translation damaged or dropped the separator. */
+function translateTitle(source: string) {
+  const translated = translateMeta(source);
+  const brand = BRAND_SUFFIX.exec(source)?.[1];
+  // These symbols only appear where translation replaced the "|" separator.
+  const damaged = source.includes(" | ") ? translated.search(/ [β▪⁇Δ] /) : -1;
+  if (damaged > 0) {
+    return brand ? `${translated.slice(0, damaged)} | ${brand}` : translated.replace(/ [β▪⁇Δ] /g, " | ");
+  }
+  if (!brand || translated === source || translated.includes(" | ") || !translated.endsWith(brand)) return translated;
+  // Skip titles where the only remaining brand name belongs to the sentence itself.
+  if (translated.split(brand).length < source.split(brand).length) return translated;
+  const name = translated.slice(0, -brand.length).replace(/(?:[\s.,:;/·•▪▸¤®°⁇–-]|\s(?:[βΔγåв]|PP|TM|lo)(?=\s))+$/, "");
+  return name ? `${name} | ${brand}` : translated;
+}
+
 export async function generateMetadata({ params, searchParams }: Props): Promise<Metadata> {
   const path = requestedPath(params.path);
   if (!isLocale(params.locale) || !resolvePage(path) || isExcludedPath(path)) return {};
@@ -72,8 +95,8 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
   }
 
   const edition = isEdition(locale)?editionMeta(locale,path):null;
-  const title = edition?.title || translateText(titleSource);
-  const description = edition?.description || translateText(descriptionSource);
+  const title = edition?.title || translateTitle(titleSource);
+  const description = edition?.description || translateMeta(descriptionSource);
   const images = source.openGraph?.images || ["/images/ai-readers-logo.png"];
   return {
     title,

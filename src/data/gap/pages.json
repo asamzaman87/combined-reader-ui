@@ -397,7 +397,7 @@
             "headers": ["Feature", "AI Readers voice over generator", "Reader extensions", "ElevenLabs"],
             "rows": [
               ["Input", "A narration script entered on the page", "Text, selections or documents, depending on the extension", "Text entered in ElevenLabs text to speech"],
-              ["Voices", "Microsoft neural voices", "Voices from the selected reader’s provider", "Voices offered by ElevenLabs"],
+              ["Voices", "Microsoft neural voices", "Voices of the AI service and Microsoft voices", "Voices offered by ElevenLabs"],
               ["Editing", "Edit the script and generate the narration again", "Edit the text before playback", "Use the editing options in the ElevenLabs studio"],
               ["Export", "Download the generated audio", "Download audio from the extension, subject to its limits", "Use the export options offered by ElevenLabs"]
             ]
@@ -447,11 +447,11 @@
             "headers": ["Topic", "Where to go"],
             "rows": [
               ["Website tools", "[Free text to speech](/free-text-to-speech), [PDF reader](/pdf-reader-aloud), [EPUB reader](/epub-reader-aloud) and [text to MP3](/text-to-mp3)"],
-              ["Provider websites", "[Nine reader extensions](/text-to-speech-chrome-extensions), with the site where each extension runs"],
+              ["Provider websites", "[Nine reader extensions](/text-to-speech-chrome-extensions), with the sites where each extension works"],
               ["Browser stores", "[Install a reader](/install) and choose Chrome, Firefox or Microsoft Edge"],
               ["Permissions", "Review the permissions shown by the browser during installation. Microphone questions for transcription are covered in [GPT Reader microphone help](https://www.gpt-reader.com/help/microphone-permission)."],
               ["Accounts", "The extension comparison lists the sign-in details for each reader."],
-              ["Downloads", "[Text to MP3](/text-to-mp3). Free extension downloads are limited to about five minutes, and paid plans support longer downloads."],
+              ["Downloads", "[Text to MP3](/text-to-mp3). Short audio downloads are free, and paid plans support longer downloads."],
               ["Privacy", "[Privacy policy](/privacy-policy)"],
               ["Playback problems", "[Text to speech is not working](/help/text-to-speech-not-working)"]
             ]
@@ -531,8 +531,8 @@
             "caption": "Extension playback problems",
             "headers": ["Problem", "What to try"],
             "rows": [
-              ["The extension asks you to sign in", "Sign in to the provider named by the extension. ChatGPT Reader asks for ChatGPT sign-in, and Claude Reader asks for Claude sign-in."],
-              ["A usage limit is reported", "Wait and try again later. Some extensions suggest signing in to another provider account when a limit is reached."],
+              ["The extension asks you to sign in", "Sign in to the provider named by the extension, or choose Microsoft Voices, which need no account. ChatGPT Reader asks for ChatGPT sign-in, and Claude Reader asks for Claude sign-in."],
+              ["A usage limit is reported", "Switch to Microsoft Voices, or wait and try again later. Some extensions suggest signing in to another provider account when a limit is reached."],
               ["Playback stops", "Refresh the provider page, check that you are signed in, and retry a shorter passage."],
               ["The extension is missing from Edge", "Google Reader has no Edge listing in this catalog. Use Chrome or Firefox, or choose an extension with an Edge listing."],
               ["A document has no text", "A scanned PDF needs optical character recognition before it can be read aloud."]
@@ -549,7 +549,7 @@
     ],
     "faqs": [
       { "question": "Why can I hear a recording but not generated speech?", "answer": "Check which speech engine is selected. A Microsoft neural voice needs a connection, while a device voice depends on voices installed in the browser or system." },
-      { "question": "Does the extension use the same voices as the website?", "answer": "The website uses Microsoft neural voices or browser voices. Each extension uses voices from its own provider." },
+      { "question": "Does the extension use the same voices as the website?", "answer": "The website uses Microsoft neural voices or browser voices. Every extension includes Microsoft voices, and most also have the voices of their AI service." },
       { "question": "What should I do if transcription is not working?", "answer": "Transcription is handled by GPT Reader. See its transcription troubleshooting guide." }
     ],
     "links": [
@@ -575,15 +575,15 @@
           {
             "type": "list",
             "items": [
-              "[ChatGPT Reader](/gpt-reader) runs on chatgpt.com.",
-              "[Google Reader](/google-reader) reads web pages and documents.",
-              "[Gemini Reader](/gemini-reader) runs on gemini.google.com.",
-              "[Claude Reader](/claude-reader) runs on claude.ai.",
-              "[Grok Reader](/grok-reader) runs on grok.com.",
-              "[Qwen Reader](/qwen-reader) runs on chat.qwen.ai.",
-              "[Pi Reader](/pi-reader) runs on pi.ai.",
-              "[Mistral Reader](/mistral-reader) runs on chat.mistral.ai.",
-              "[Clipchamp Reader](/clipchamp-reader) runs on app.clipchamp.com."
+              "[ChatGPT Reader](/gpt-reader) works on webpages and chatgpt.com.",
+              "[Google Reader](/google-reader) works on webpages and Google’s text to speech page.",
+              "[Gemini Reader](/gemini-reader) works on webpages and gemini.google.com.",
+              "[Claude Reader](/claude-reader) works on webpages and claude.ai.",
+              "[Grok Reader](/grok-reader) works on webpages and grok.com.",
+              "[Qwen Reader](/qwen-reader) works on webpages and chat.qwen.ai.",
+              "[Pi Reader](/pi-reader) works on webpages and pi.ai.",
+              "[Mistral Reader](/mistral-reader) works on webpages and chat.mistral.ai.",
+              "[Clipchamp Reader](/clipchamp-reader) works on webpages and app.clipchamp.com."
             ]
           },
           { "type": "p", "text": "Hear recorded samples on [Compare voices](/compare-voices) before choosing." }
@@ -772,7 +772,7 @@
     "title": "Read Aloud Extension Alternative for Web Pages | AI Readers",
     "description": "Compare the Read Aloud browser extension with AI Readers and Google Reader for an article that contains menus. Check text extraction, keyboard controls and permissions.",
     "h1": "Read Aloud extension alternative for web pages",
-    "intro": "Choose the article reader on this site if you want to paste an article, remove its menus and listen to the text you select. Choose Google Reader to read selected text on a web page from the context menu. Keep the Read Aloud extension if you prefer how it reads pages automatically.",
+    "intro": "Choose the article reader on this site if you want to paste an article, remove its menus and listen to the text you select. Choose Google Reader to listen on the web page itself. Keep the Read Aloud extension if you prefer how it reads pages automatically.",
     "crumb": "Read Aloud alternative",
     "action": { "href": "/read-webpages-aloud", "label": "Open the article reader" },
     "sections": [
@@ -783,7 +783,7 @@
             "type": "list",
             "items": [
               "Choose [read web pages aloud](/read-webpages-aloud) to clean an article in the browser and play only the text you want.",
-              "Choose [Google Reader](/google-reader) to select text on a web page and use “Read Aloud Using Google Reader” from the context menu.",
+              "Choose [Google Reader](/google-reader) to listen to a whole web page where it is, or only to the text you select.",
               "Keep the [Read Aloud extension](https://readaloud.app/) if you want it to read the page you have open using its own controls."
             ]
           },
@@ -805,7 +805,7 @@
             "caption": "Reading web pages aloud",
             "headers": ["Feature", "Article reader on AI Readers", "Google Reader", "Read Aloud extension"],
             "rows": [
-              ["Getting the text", "Paste the article or select part of the pasted text", "Select text on the page and use the context menu", "Reads text from the page using the extension"],
+              ["Getting the text", "Paste the article or select part of the pasted text", "Open the player on the page, or select text and right-click it", "Reads text from the page using the extension"],
               ["Menus", "Remove sample menu lines or select the article", "Leave menus out of the selection", "Depends on the text the extension reads from the page"],
               ["Keyboard", "Controls can be reached with the keyboard", "Context menu and extension controls", "Keyboard controls offered by the extension"],
               ["Installation", "No installation", "Chrome or Firefox extension", "Browser extension"],
@@ -842,9 +842,9 @@
   {
     "path": "/read-webpages-aloud",
     "title": "Read Web Pages Aloud: Listen to an Article Online | AI Readers",
-    "description": "Paste an article, remove navigation menus or select the paragraphs you want, and listen with a Microsoft neural voice or a browser voice. Includes context-menu steps for Google Reader.",
+    "description": "Paste an article, remove navigation menus or select the paragraphs you want, and listen with a Microsoft neural voice or a browser voice. Includes steps for listening on the page itself with Google Reader.",
     "h1": "Read web pages aloud",
-    "intro": "Paste the text of a web article into the reader below. Remove the menus, or select the part you want to hear, then play it. You can also select text directly on a page and send it to Google Reader from the context menu.",
+    "intro": "Paste the text of a web article into the reader below. Remove the menus, or select the part you want to hear, then play it. You can also listen on the page itself with a reader extension such as Google Reader.",
     "crumb": "Read web pages aloud",
     "tool": "article",
     "action": { "href": "/google-reader", "label": "See Google Reader for web pages" },
@@ -865,18 +865,19 @@
         ]
       },
       {
-        "title": "Use the context menu on a web page",
+        "title": "Listen on the web page itself",
         "blocks": [
           {
             "type": "steps",
             "items": [
               "Install [Google Reader](/google-reader) for Chrome or Firefox.",
-              "Open the article and select the text you want to hear, leaving out navigation and related links.",
-              "Right-click the selection and choose “Read Aloud Using Google Reader”, or “Send selected text to Google Reader” to edit it first.",
-              "Choose a voice and play the selection."
+              "Open the article, select the extension’s icon in the toolbar and choose Microsoft Voices. The player opens on the page and highlights the words as it reads.",
+              "To hear only a part, select the text you want to hear, leaving out navigation and related links.",
+              "Right-click the selection, open Google Reader and choose “Microsoft Voices · Listen to selection only”, or “Send selected text to Google Reader” to edit it first.",
+              "Open Voices to try another Microsoft voice. Your place in the article is kept."
             ]
           },
-          { "type": "p", "text": "Other reader extensions also offer context-menu options for selected text. See the [extension comparison](/text-to-speech-chrome-extensions)." }
+          { "type": "p", "text": "All nine reader extensions can read webpages and selected text aloud. See the [extension comparison](/text-to-speech-chrome-extensions)." }
         ]
       },
       {
@@ -889,7 +890,7 @@
     "faqs": [
       { "question": "Can I paste a URL?", "answer": "The reader does not fetch pages from URLs. Paste the article text instead." },
       { "question": "Can I listen to only one paragraph?", "answer": "Yes. Select that paragraph in the article box and choose Use selected text." },
-      { "question": "Which extension reads selected text on web pages?", "answer": "Google Reader reads selected text through the context menu on web pages." }
+      { "question": "Which extension reads selected text on web pages?", "answer": "All nine reader extensions do. Right-click the selected text to listen to it." }
     ],
     "links": [
       { "href": "/google-reader", "label": "Google Reader" },
@@ -914,8 +915,8 @@
           {
             "type": "list",
             "items": [
-              "Free: each extension has a free tier. Free audio downloads are limited to about five minutes, and paid plans support longer downloads. The website player works without an extension.",
-              "Best fit: choose by the site where you read, the documents you open and the browser you use. Google Reader reads web pages and documents. ChatGPT Reader includes transcription.",
+              "Free: each extension has a free tier. Short audio downloads are free, and paid plans support longer downloads. The website player works without an extension.",
+              "Best fit: choose by the AI voices you like and the browser you use. All nine extensions read webpages and documents and include Microsoft voices. ChatGPT Reader includes transcription.",
               "AI voices: each extension uses voices from its provider. Play the recordings on [Compare voices](/compare-voices)."
             ]
           }
@@ -930,7 +931,7 @@
     ],
     "faqs": [
       { "question": "Which extensions work in Microsoft Edge?", "answer": "Eight of the nine extensions have Edge listings. Google Reader has Chrome and Firefox listings." },
-      { "question": "Which extension includes transcription?", "answer": "ChatGPT Reader includes transcription and runs on chatgpt.com." },
+      { "question": "Which extension includes transcription?", "answer": "ChatGPT Reader includes transcription, which works on chatgpt.com." },
       { "question": "Do filters create separate pages?", "answer": "No. Filters change the table on this page and leave the address unchanged." },
       { "question": "Can I listen without installing anything?", "answer": "Yes. Use the free text to speech player on this site." }
     ],
@@ -999,7 +1000,7 @@
       {
         "title": "Duration, quotas and licensing",
         "blocks": [
-          { "type": "p", "text": "Longer scripts produce longer audio and may reach a length limit. Split a long script into sections if needed. Before publishing generated audio, review the terms of the service that produced it. Free audio downloads from the reader extensions are limited to about five minutes." }
+          { "type": "p", "text": "Longer scripts produce longer audio and may reach a length limit. Split a long script into sections if needed. Before publishing generated audio, review the terms of the service that produced it. Short audio downloads are free." }
         ]
       },
       {

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Box, Stack, Typography } from "@mui/material";
+import { prepareLocale } from "@/lib/i18n/translate";
 
 export type ReviewBlock =
   | { type: "p"; text: string }
@@ -20,13 +21,25 @@ export type ReviewSection = {
 
 const LINK = /\[([^\]]+)\]\(([^)\s]+)\)/g;
 
+/** Splits **bold** text into <strong> elements. */
+function bold(text: string, offset: number): React.ReactNode[] {
+  return text.split(/(\*\*[^*]+\*\*)/).filter(Boolean).map((chunk, index) => {
+    const match = /^\*\*([^*]+)\*\*$/.exec(chunk);
+    return match ? <strong key={`${offset}-${index}`}>{match[1]}</strong> : chunk;
+  });
+}
+
 function Inline({ text }: { text: string }) {
+  // Dictionary keys contain the raw ** markers and the translations omit them,
+  // so other languages must receive the unsplit text.
+  const english = prepareLocale() === "en";
+  const plain = (value: string, offset: number) => (english ? bold(value, offset) : [value]);
   const parts: React.ReactNode[] = [];
   let last = 0;
   let match: RegExpExecArray | null;
   LINK.lastIndex = 0;
   while ((match = LINK.exec(text))) {
-    if (match.index > last) parts.push(text.slice(last, match.index));
+    if (match.index > last) parts.push(...plain(text.slice(last, match.index), last));
     const href = match[2];
     parts.push(
       /^https?:/.test(href) ? (
@@ -39,7 +52,7 @@ function Inline({ text }: { text: string }) {
     );
     last = match.index + match[0].length;
   }
-  if (last < text.length) parts.push(text.slice(last));
+  if (last < text.length) parts.push(...plain(text.slice(last), last));
   return <>{parts}</>;
 }
 

@@ -130,8 +130,12 @@ export default function ExtensionDetail({
                 textAlign="left"
               >
                 {extension.shortBlurb} {guide?.intro[0]} Start with the free tier.
-                {" Free audio downloads are limited to about five minutes. Paid plans support longer downloads."}
+                {" Short audio downloads are free. Paid plans support longer downloads."}
                 {guide && <>{" "}<Link component={NextLink} href={"/" + guide.slug}>Read the setup guide</Link></>}
+              </Typography>
+
+              <Typography component="p" variant="subtitle2" color="text.secondary" textAlign="left" sx={{ mt: 1 }}>
+                Microsoft voices are included and need no account. Listen on the webpage you are reading, paste text, or upload PDF, DOC, DOCX, TXT and EPUB files.
               </Typography>
 
               <DesktopLink path={"/" + extension.slug} />

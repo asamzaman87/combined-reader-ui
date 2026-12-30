@@ -93,15 +93,15 @@ function ArticleReader() {
 }
 
 const DETAILS: Record<string, { site: string; account: string; voices: string; formats: string; documents: string; transcription: boolean }> = {
-  "gpt-reader": { site: "chatgpt.com", account: "ChatGPT account for ChatGPT voices and transcription", voices: "Orbit, Breeze, Cove, Ember, Fathom, Rivage, Miko, Neer, Rindo, Hanul, Faro, Arrullo, Rio", formats: "MP3, AAC or Opus", documents: "PDF, DOCX, TXT and EPUB", transcription: true },
-  "google-reader": { site: "Web pages and uploaded documents", account: "Sign-in for paid membership and promo codes", voices: "Google AI voices, including Achernar, Puck and Kore in the samples", formats: "Audio download from the extension", documents: "PDFs, articles and documents", transcription: false },
-  "gemini-reader": { site: "gemini.google.com", account: "Google account for Gemini voices", voices: "English (US), English (UK) and English (Australia) in the samples", formats: "AAC", documents: "Document uploads", transcription: false },
-  "claude-reader": { site: "claude.ai", account: "Claude account for Claude voices", voices: "Buttery, Airy, Mellow, Glassy and Rounded", formats: "Audio download from the extension", documents: "PDF, DOCX, TXT and EPUB", transcription: false },
-  "grok-reader": { site: "grok.com", account: "Sign-in for account features such as upgrading", voices: "Leo, Rex and Sal in the samples", formats: "MP3 shown in the store screenshot", documents: "Document uploads", transcription: false },
-  "qwen-reader": { site: "chat.qwen.ai", account: "Qwen account for Qwen voices", voices: "Cherry, Dylan, Peter, Moon and Eric", formats: "Audio download from the extension", documents: "Document uploads", transcription: false },
-  "pi-reader": { site: "pi.ai and hey.pi.ai", account: "Pi account for Pi voices", voices: "Pi 1 through Pi 8", formats: "MP3 shown in the store screenshot", documents: "Document uploads", transcription: false },
-  "mistral-reader": { site: "chat.mistral.ai", account: "Mistral account for Mistral voices", voices: "One fixed voice, Mistral", formats: "Audio download from the extension", documents: "Document uploads", transcription: false },
-  "clipchamp-reader": { site: "app.clipchamp.com", account: "No account needed to listen", voices: "Microsoft neural voices, including Ava, Andrew and Emma in the samples", formats: "MP3", documents: "Document uploads", transcription: false },
+  "gpt-reader": { site: "Webpages and chatgpt.com", account: "ChatGPT account for ChatGPT voices and transcription", voices: "Orbit, Breeze, Cove, Ember, Fathom, Rivage, Miko, Neer, Rindo, Hanul, Faro, Arrullo, Rio", formats: "MP3, AAC or Opus", documents: "PDF, DOC, DOCX, TXT and EPUB", transcription: true },
+  "google-reader": { site: "Webpages and Google’s text to speech page", account: "Sign-in for paid membership and promo codes", voices: "Google AI voices, including Achernar, Puck and Kore in the samples", formats: "Audio download from the extension", documents: "PDF, DOC, DOCX, TXT and EPUB", transcription: false },
+  "gemini-reader": { site: "Webpages and gemini.google.com", account: "Google account for Gemini voices", voices: "English (US), English (UK) and English (Australia) in the samples", formats: "AAC, or MP3 with Microsoft voices", documents: "PDF, DOC, DOCX, TXT and EPUB", transcription: false },
+  "claude-reader": { site: "Webpages and claude.ai", account: "Claude account for Claude voices", voices: "Buttery, Airy, Mellow, Glassy and Rounded", formats: "Audio download from the extension", documents: "PDF, DOC, DOCX, TXT and EPUB", transcription: false },
+  "grok-reader": { site: "Webpages and grok.com", account: "Grok account for Grok voices", voices: "Leo, Rex and Sal in the samples", formats: "MP3 or AAC", documents: "PDF, DOC, DOCX, TXT and EPUB", transcription: false },
+  "qwen-reader": { site: "Webpages and chat.qwen.ai", account: "Qwen account for Qwen voices", voices: "Cherry, Dylan, Peter, Moon and Eric", formats: "Audio download from the extension", documents: "PDF, DOC, DOCX, TXT and EPUB", transcription: false },
+  "pi-reader": { site: "Webpages and pi.ai", account: "Pi account for Pi voices", voices: "Pi 1 through Pi 8", formats: "MP3 or AAC", documents: "PDF, DOC, DOCX, TXT and EPUB", transcription: false },
+  "mistral-reader": { site: "Webpages and chat.mistral.ai", account: "Mistral account for Mistral voices", voices: "One fixed voice, Mistral", formats: "Audio download from the extension", documents: "PDF, DOC, DOCX, TXT and EPUB", transcription: false },
+  "clipchamp-reader": { site: "Webpages and app.clipchamp.com", account: "No account needed to listen", voices: "Microsoft neural voices, including Ava, Andrew and Emma in the samples", formats: "MP3", documents: "PDF, DOC, DOCX, TXT and EPUB", transcription: false },
 };
 
 function ExtensionMatrix() {
@@ -112,9 +112,6 @@ function ExtensionMatrix() {
     if (browser === "chrome" && !extension.chrome) return false;
     if (browser === "firefox" && !extension.firefox) return false;
     if (need === "transcription") return DETAILS[extension.slug]?.transcription;
-    if (need === "pdf") return extension.slug === "google-reader" || extension.slug === "gpt-reader" || extension.slug === "claude-reader";
-    if (need === "webpages") return extension.slug === "google-reader";
-    if (need === "no-provider") return false;
     return true;
   }), [browser, need]);
 
@@ -136,7 +133,7 @@ function ExtensionMatrix() {
           <Select labelId="matrix-need" label="Task" value={need} onChange={(event) => setNeed(event.target.value)}>
             <MenuItem value="all">All tasks</MenuItem>
             <MenuItem value="pdf">Upload a PDF</MenuItem>
-            <MenuItem value="webpages">Read web pages from the context menu</MenuItem>
+            <MenuItem value="webpages">Listen to webpages</MenuItem>
             <MenuItem value="transcription">Transcription</MenuItem>
             <MenuItem value="no-provider">Listen without a provider website</MenuItem>
           </Select>
@@ -148,9 +145,12 @@ function ExtensionMatrix() {
       </Typography>
       {need === "no-provider" && (
         <Alert severity="info">
-          The website player on <Link href="/free-text-to-speech">free text to speech</Link> reads pasted text without installing an extension or opening a provider website. It uses Microsoft neural voices or browser voices.
+          All nine extensions can read webpages with Microsoft voices, without opening a provider website. The website player on <Link href="/free-text-to-speech">free text to speech</Link> reads pasted text without installing an extension or opening a provider website. It uses Microsoft neural voices or browser voices.
         </Alert>
       )}
+      <Typography variant="body2">
+        The Voices column lists each service’s own voices. Microsoft voices are included in all nine extensions and need no account.
+      </Typography>
       {rows.length > 0 && (
         <Box sx={{ overflowX: "auto" }}>
           <Box component="table" sx={{ width: "100%", minWidth: 820, borderCollapse: "collapse", "& th, & td": { border: 1, borderColor: "divider", p: 1, textAlign: "left", verticalAlign: "top", fontSize: "0.9rem" } }}>
@@ -179,7 +179,7 @@ function ExtensionMatrix() {
                     <td>{detail.voices}</td>
                     <td>{detail.documents}</td>
                     <td>{detail.formats}</td>
-                    <td>Limited to about five minutes. Paid plans support longer downloads.</td>
+                    <td>Short audio downloads. Paid plans support longer downloads.</td>
                   </tr>
                 );
               })}
@@ -196,7 +196,7 @@ const SIGN_IN: Record<string, string> = {
   "google-reader": "Signing in is required before upgrading to a paid membership or redeeming a promo code.",
   "gemini-reader": "Use the Gemini account signed in on gemini.google.com.",
   "claude-reader": "Log in to Claude to use the Claude voices.",
-  "grok-reader": "The panel has a Sign In button for account features such as upgrading.",
+  "grok-reader": "Log in to Grok to use the Grok voices.",
   "qwen-reader": "Use the Qwen account on chat.qwen.ai.",
   "pi-reader": "Use the Pi account on pi.ai.",
   "mistral-reader": "Use the Mistral account on chat.mistral.ai.",
@@ -280,7 +280,7 @@ function InstallChooser() {
             <li>Review the permissions the browser shows before confirming the installation.</li>
             <li>Pin the extension if you want its icon to stay visible in the toolbar.</li>
             <li>{SIGN_IN[extension.slug]}</li>
-            <li>Open {DETAILS[extension.slug].site === "Web pages and uploaded documents" ? "a web page or upload a document" : DETAILS[extension.slug].site}, add a short sentence, and play it.</li>
+            <li>Open an article, select the extension’s icon in the toolbar and choose {extension.slug === "clipchamp-reader" ? "Listen on this page" : "Microsoft Voices"}.</li>
           </Box>
           <Typography variant="body2"><Link href={`/${extension.slug}`}>Read the {extension.name} guide</Link></Typography>
         </Stack>

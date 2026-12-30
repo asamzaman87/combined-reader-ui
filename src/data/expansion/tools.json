@@ -659,7 +659,7 @@
     "heading": "Outlook dictation and GPT Reader dictation",
     "paragraphs": [
      "Microsoft offers dictation in some versions of Outlook, including Outlook on the web and Microsoft 365 desktop apps. Availability depends on the Outlook version, account and subscription. When the Dictate control is available in a new message, it places spoken words in that message. Check Microsoft’s documentation for the version you use.",
-     "GPT Reader & Transcriber runs on chatgpt.com. Its content scripts run on https://chatgpt.com/*, and the extension does not add controls inside Outlook. Dictate in the extension on ChatGPT, correct the text, and copy it into Outlook."
+     "Dictation in GPT Reader & Transcriber works on chatgpt.com. The extension does not add dictation controls inside Outlook. Dictate in the extension on ChatGPT, correct the text, and copy it into Outlook."
     ]
    },
    {
@@ -698,7 +698,7 @@
   "faqs": [
    {
     "question": "Does GPT Reader add a dictation button inside Outlook?",
-    "answer": "No. GPT Reader & Transcriber runs on chatgpt.com. Dictate there, copy the corrected text and paste it into an Outlook message."
+    "answer": "No. Dictation works on chatgpt.com. Dictate there, copy the corrected text and paste it into an Outlook message."
    },
    {
     "question": "Can I use Outlook's built-in dictation instead?",
@@ -739,7 +739,7 @@
     "heading": "Word dictation and a recording transcript",
     "paragraphs": [
      "Microsoft 365 versions of Word include a Dictate feature that writes speech into the open document when microphone access is allowed. Availability depends on the Word version, platform and account. Consult Microsoft’s documentation for the version installed on your computer.",
-     "GPT Reader & Transcriber is useful when the words are already in a saved audio file. The extension runs on chatgpt.com and does not add controls inside Microsoft Word or insert text into a Word document. Copy the transcript from the extension and paste it into Word yourself."
+     "GPT Reader & Transcriber is useful when the words are already in a saved audio file. Transcription works on chatgpt.com and does not insert text into a Word document. Copy the transcript from the extension and paste it into Word yourself."
     ]
    },
    {
@@ -778,7 +778,7 @@
   "faqs": [
    {
     "question": "Can GPT Reader type directly into Microsoft Word?",
-    "answer": "No. The extension runs on chatgpt.com. Copy the transcript and paste it into your Word document."
+    "answer": "No. Transcription works on chatgpt.com. Copy the transcript and paste it into your Word document."
    },
    {
     "question": "Does Word have voice typing?",
@@ -1037,7 +1037,7 @@
    {
     "heading": "Differences between ChatGPT clients",
     "paragraphs": [
-     "GPT Reader & Transcriber runs as a browser extension on https://chatgpt.com/* in supported desktop browsers. ChatGPT’s mobile apps and desktop apps have their own interfaces and read-aloud controls, and the extension does not run inside those apps.",
+     "GPT Reader & Transcriber works on webpages and chatgpt.com in supported desktop browsers. ChatGPT’s mobile apps and desktop apps have their own interfaces and read-aloud controls, and the extension does not run inside those apps.",
      "Voice choices and read-aloud behavior in ChatGPT can differ between clients and can change over time. Check playback on chatgpt.com in the browser where you installed GPT Reader. The voice list in GPT Reader shows the voices available to the extension."
     ]
    },
@@ -1236,7 +1236,7 @@
     "heading": "Listen with Word Read Aloud or GPT Reader",
     "paragraphs": [
      "Microsoft Word includes a Read Aloud feature in its desktop and web versions that support it, under the Review tab where available. It reads the document open in Word with the voices offered by Word. Availability depends on your Word version.",
-     "GPT Reader reads text on chatgpt.com with the ChatGPT voices available in the extension. Paste the narration script into the extension’s text input on chatgpt.com, choose a voice and listen. You can also download the audio as MP3, AAC or Opus. Free text-to-speech downloads are limited to around five minutes.",
+     "GPT Reader reads text with ChatGPT voices or Microsoft voices. Paste the narration script into the extension’s text input on chatgpt.com, choose a voice and listen. You can also download the audio as MP3, AAC or Opus. Short audio downloads are free.",
      "Listen to the same script in both places and compare how headings, abbreviations and pauses sound. Keep the version that is clearer for your listeners."
     ]
    },
@@ -1254,7 +1254,7 @@
   "faqs": [
    {
     "question": "Does GPT Reader put the script into Word for me?",
-    "answer": "No. Copy the prepared script and paste it into your Word document. The extension runs on chatgpt.com."
+    "answer": "No. Copy the prepared script and paste it into your Word document. The extension does not type into Word."
    },
    {
     "question": "How do I add pauses to narration?",
@@ -1449,7 +1449,7 @@
    {
     "heading": "Formats, limits and permitted use",
     "paragraphs": [
-     "GPT Reader saves audio as MP3, AAC or Opus, according to the format selected in the extension settings. MP3 is the default. Free text-to-speech downloads are limited to around five minutes of audio.",
+     "GPT Reader saves audio as MP3, AAC or Opus, according to the format selected in the extension settings. MP3 is the default. Short audio downloads are free.",
      "Use narration you wrote or have permission to use. Check any sources cited in the original reply, and follow the terms that apply to ChatGPT output and to the place where you publish the audio."
     ]
    }
@@ -1469,7 +1469,7 @@
    },
    {
     "question": "Is there a limit on free audio downloads?",
-    "answer": "Free text-to-speech downloads are limited to around five minutes of audio."
+    "answer": "Short audio downloads are free."
    }
   ],
   "links": [
@@ -1533,7 +1533,7 @@
    {
     "heading": "Audio format and voicemail compatibility",
     "paragraphs": [
-     "GPT Reader saves audio as MP3, AAC or Opus, depending on the format chosen in its settings. MP3 is the default, and the saved filename ends with the chosen format. A short greeting fits within the free download limit of around five minutes.",
+     "GPT Reader saves audio as MP3, AAC or Opus, depending on the format chosen in its settings. MP3 is the default, and the saved filename ends with the chosen format. A short greeting fits within the free download limit.",
      "Voicemail services accept different audio formats and lengths. Check the requirements of your voicemail provider before uploading. If it requires another format, convert a copy of the downloaded file. After uploading, call your number and listen to the greeting. Compatibility with one provider does not mean every provider accepts the file."
     ]
    }
@@ -1703,7 +1703,7 @@
     "heading": "Align clips on the timeline",
     "paragraphs": [
      "Import the downloaded audio files into your video editor. Put each clip on an audio track at the start of its scene. Compare the clip length with the scene length, and adjust the scene or shorten the narration if the clip runs over.",
-     "Audio downloads use MP3, AAC or Opus, with MP3 as the default. Free text-to-speech downloads are limited to around five minutes. Check that your editor accepts the format you downloaded."
+     "Audio downloads use MP3, AAC or Opus, with MP3 as the default. Short audio downloads are free. Check that your editor accepts the format you downloaded."
     ]
    },
    {
@@ -1728,7 +1728,7 @@
    },
    {
     "question": "How long can a free download be?",
-    "answer": "Free text-to-speech downloads are limited to around five minutes of audio."
+    "answer": "Short audio downloads are free."
    }
   ],
   "links": [

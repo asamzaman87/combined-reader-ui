@@ -31,11 +31,11 @@ const funnel = (
   faqs: [
     {
       question: "What can I use for free?",
-      answer: "Try the browser tool without an account. The extension has a free tier, and free text-to-speech downloads are limited to around five minutes of audio. Paid plans support longer downloads.",
+      answer: "Try the browser tool without an account. The extension has a free tier. Short audio downloads are free. Paid plans support longer downloads.",
     },
     {
       question: "Which voice am I hearing?",
-      answer: "The samples here are recordings. The browser tool uses system voices, some of which send text to a speech service. The extension uses its own provider.",
+      answer: "The samples here are recordings. The browser tool uses system voices, some of which send text to a speech service. The extension uses online voices, including Microsoft voices.",
     },
     {
       question: "How do I listen to a PDF?",
@@ -51,7 +51,7 @@ const TASK_FAQS: Record<string, { question: string; answer: string }[]> = {
   ],
   "claude-text-to-speech": [
     { question: "How do I omit code from a Claude answer?", answer: "Select only the prose around the code block and send that selection to Claude Reader, or paste the answer and delete the code before playing." },
-    { question: "Does Claude Reader need a login?", answer: "Yes, for the Claude voices. Log in to Claude before you use them." },
+    { question: "Does Claude Reader need a login?", answer: "Yes, for the Claude voices. Log in to Claude before you use them. Microsoft voices are included and need no account." },
   ],
   "gemini-text-to-speech": [
     { question: "How do accent and language differ in Gemini Reader?", answer: "English (United States), English (United Kingdom) and English (Australia) are accent choices for English. Choosing another language offers voices for that language and does not translate the text." },
@@ -74,7 +74,7 @@ const TASK_FAQS: Record<string, { question: string; answer: string }[]> = {
     { question: "How many voices does Pi Reader have?", answer: "The voice picker lists Pi 1 through Pi 8." },
   ],
   "mistral-text-to-speech": [
-    { question: "Can the Mistral voice change?", answer: "Mistral Reader uses one fixed voice named Mistral." },
+    { question: "Can the Mistral voice change?", answer: "There is one fixed Mistral voice. To hear a different voice, switch to Microsoft Voices in the extension." },
     { question: "How can I make an acronym be spelled out?", answer: "Put spaces between its letters, for example “U R L”, and play the text again." },
   ],
   "clipchamp-text-to-speech": [

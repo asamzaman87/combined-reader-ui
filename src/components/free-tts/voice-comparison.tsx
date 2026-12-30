@@ -88,7 +88,7 @@ export default function VoiceComparison({
                 </Box>
               )}
               <Typography variant="body2" color="text.secondary">
-                {"Free audio downloads in this extension are limited to about five minutes. Paid plans support longer downloads."}
+                {"Short audio downloads are free. Paid plans support longer downloads."}
                 {reader.edge ? " Available for Chrome, Firefox and Edge." : " Available for Chrome and Firefox."}
               </Typography>
               <Link href={"/" + slug} textAlign="center">Explore {reader.name}</Link>
