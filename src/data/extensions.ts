@@ -25,7 +25,7 @@ export const EXTENSIONS: ReaderExtension[] = [
       "https://chromewebstore.google.com/detail/gpt-reader-free-ai-text-t/aeggkceabpfajnglgaeadofdmeboimml",
     firefox: "https://addons.mozilla.org/en-US/firefox/addon/gpt-reader/",
     edge: "https://microsoftedge.microsoft.com/addons/detail/oalnicbngdjhapmbjnoampbhioncjleo",
-    youtubeEmbed: "https://www.youtube.com/embed/PhJTcoShQ1M",
+    youtubeEmbed: "https://www.youtube.com/embed/NQgvE0PaV8Y",
   },
   {
     slug: "google-reader",
@@ -40,7 +40,7 @@ export const EXTENSIONS: ReaderExtension[] = [
       "https://chromewebstore.google.com/detail/google-reader-free-ai-tex/jdmmahggnlemcmcoljocaoejjlkjknld",
     firefox: "https://addons.mozilla.org/en-US/firefox/addon/google-reader/",
     youtubeEmbed:
-      "https://www.youtube.com/embed/JJVkg3LpDto?si=2AzI9h4OG1LE28U5",
+      "https://www.youtube.com/embed/atbRKT4l0SM?si=2AzI9h4OG1LE28U5",
   },
   {
     slug: "gemini-reader",
@@ -56,7 +56,7 @@ export const EXTENSIONS: ReaderExtension[] = [
     firefox: "https://addons.mozilla.org/en-US/firefox/addon/gemini-reader/",
     edge: "https://microsoftedge.microsoft.com/addons/detail/okghbabejcehhampoiadpillfmmbnnng",
     youtubeEmbed:
-      "https://www.youtube.com/embed/Aua7F_-EMpc?si=2AzI9h4OG1LE28U5",
+      "https://www.youtube.com/embed/vfQbqCLuUQY?si=2AzI9h4OG1LE28U5",
   },
   {
     slug: "claude-reader",
@@ -71,7 +71,7 @@ export const EXTENSIONS: ReaderExtension[] = [
       "https://chromewebstore.google.com/detail/claude-reader-free-ai-tex/aoclimlcmfknemigkhdemgalejakgcdb",
     firefox: "https://addons.mozilla.org/en-US/firefox/addon/claude-reader/",
     edge: "https://microsoftedge.microsoft.com/addons/detail/bobmnabaicplbcpnodlddhnlhnmodgbj",
-    youtubeEmbed: "https://www.youtube.com/embed/UhSit6XHvMw",
+    youtubeEmbed: "https://www.youtube.com/embed/R0PKtLAPvGw",
   },
   {
     slug: "grok-reader",
@@ -85,7 +85,7 @@ export const EXTENSIONS: ReaderExtension[] = [
       "https://chromewebstore.google.com/detail/grok-reader-free-ai-text/fjnogbndoomcjbphhjmgcocbpkbpcbca",
     firefox: "https://addons.mozilla.org/en-US/firefox/addon/grok-reader/",
     edge: "https://microsoftedge.microsoft.com/addons/detail/pfidahbbhgkgjeknmojobhkpjgpgjbnj",
-    youtubeEmbed: "https://www.youtube.com/embed/ORIssXydsUw",
+    youtubeEmbed: "https://www.youtube.com/embed/d_dC2SrQki0",
   },
   {
     slug: "qwen-reader",
@@ -99,7 +99,7 @@ export const EXTENSIONS: ReaderExtension[] = [
       "https://chromewebstore.google.com/detail/qwen-reader-free-ai-text/bdbgodefpempnenofmppdmpdhegnioam",
     firefox: "https://addons.mozilla.org/en-US/firefox/addon/qwen-reader/",
     edge: "https://microsoftedge.microsoft.com/addons/detail/nbnpllpcojcmcmnclgmfjjehcifajfmi",
-    youtubeEmbed: "https://www.youtube.com/embed/U11ukek9jLo",
+    youtubeEmbed: "https://www.youtube.com/embed/t9KY4yLKWtM",
   },
   {
     slug: "pi-reader",
@@ -113,7 +113,7 @@ export const EXTENSIONS: ReaderExtension[] = [
       "https://chromewebstore.google.com/detail/pi-reader-free-ai-text-to/ngnphdiiiilpdlljbiicaaeaceellapn",
     firefox: "https://addons.mozilla.org/en-US/firefox/addon/pi-reader-tts/",
     edge: "https://microsoftedge.microsoft.com/addons/detail/aefpgpieaihomjgjikllabcmceilmhjn",
-    youtubeEmbed: "https://www.youtube.com/embed/X3tWHlAzcXw",
+    youtubeEmbed: "https://www.youtube.com/embed/6Odlz7LfsY8",
   },
   {
     slug: "mistral-reader",
@@ -127,7 +127,7 @@ export const EXTENSIONS: ReaderExtension[] = [
       "https://chromewebstore.google.com/detail/mistral-reader-free-ai-te/dfdfdlaadogidgbpiepjnpilbcfbpjgp",
     firefox: "https://addons.mozilla.org/en-US/firefox/addon/mistral-reader/",
     edge: "https://microsoftedge.microsoft.com/addons/detail/anppodhbpambdmniabhjkoabbippgcbi",
-    youtubeEmbed: "https://www.youtube.com/embed/58kIejtF1FE",
+    youtubeEmbed: "https://www.youtube.com/embed/QuEDmYBd7_w",
   },
   {
     slug: "clipchamp-reader",
@@ -141,7 +141,7 @@ export const EXTENSIONS: ReaderExtension[] = [
       "https://chromewebstore.google.com/detail/clipchamp-reader-free-ai/ajophdmmeblpoaaomfkbpiiknigelbde",
     firefox: "https://addons.mozilla.org/en-US/firefox/addon/clipchamp-reader-free/",
     edge: "https://microsoftedge.microsoft.com/addons/detail/clipchamp-reader-free-ai/chimookekdfalnkhkpofcpcljjckgfoe",
-    youtubeEmbed: "https://www.youtube.com/embed/y-7nxsDdJbQ",
+    youtubeEmbed: "https://www.youtube.com/embed/cjHUF3JFTSk",
   },
 ];
 
