@@ -14,7 +14,7 @@ import { useState } from "react";
 import { stopSampleVoice } from "./sample-voice-player";
 
 const DEMO_EMBED =
-  "https://www.youtube.com/embed/1o0eG5Q71Ps?rel=0&autoplay=1";
+  "https://www.youtube.com/embed/eHTIRtRkUOA?rel=0&autoplay=1";
 
 export default function DemoVideoDialog() {
   const [open, setOpen] = useState(false);
